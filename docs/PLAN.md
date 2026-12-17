@@ -68,7 +68,7 @@ Native `<dialog>` (as decided in L3): scrim, slide-in and slide-out (duration/ba
 Needs: D7, D9, D10, L3, L4.
 **Check:** against `screen-02-side-panel.png` and `component-side-panel.png`: 440 width, 12 inset, radius/xl, Elevation/Panel; "About 10 a week" for TOY-1042; suggested quantities 32 / 36 / 20; Tab cycles inside the panel; focus returns to the row on close.
 
-### 9 · Mobile layout (< 1280)
+### 9 · Mobile layout (< 1280) (done 2026-12-17)
 
 App bar (sticky), 2×2 KPI grid (12 gap, 16 padding), stacked chart card (no legend, short x labels, tap tooltip), best seller full width, products card with a stacked header, full-width segmented control and `ProductListItem` list. The panel opens full width.
 Needs: D3, D4, D5, D14.

@@ -26,8 +26,36 @@
   padding: var(--space-4) var(--space-5);
 }
 
+.appBar {
+  display: none;
+}
+
+/* Mobile (Figma 03, 14:921): no inset; the app bar spans the full width and sticks to the
+   top (it's the wrapper that sticks, as the shell's direct child). The content has padding
+   16 and gap 16, and stops growing at 480px, centred (DECISIONS D3: the design is fluid
+   from 320 to 480). */
 @media (width < 1280px) {
+  .shell {
+    flex-direction: column;
+    gap: 0;
+    padding: 0;
+  }
+
+  .appBar {
+    position: sticky;
+    top: 0;
+    z-index: 1; /* above the page content as it scrolls underneath */
+    display: block;
+  }
+
   .sidebar {
     display: none;
+  }
+
+  .main {
+    width: 100%;
+    max-width: calc(480px + 2 * var(--space-4)); /* 480 content + the 16px padding */
+    margin-inline: auto;
+    padding: var(--space-4);
   }
 }
