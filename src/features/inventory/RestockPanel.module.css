@@ -1,0 +1,133 @@
+/* Figma 7:165: 440 wide, 12px from the top, right and bottom; radius/xl, Elevation/Panel.
+   It slides in from the right (ease-in) and out again (ease-out), over duration/base; the
+   scrim fades with it (Foundations · Motion). */
+.panel {
+  --slide-out: calc(100% + var(--space-3));
+
+  position: fixed;
+  inset: var(--space-3) var(--space-3) var(--space-3) auto;
+  width: 440px; /* panel width from Figma */
+  max-width: none;
+  height: auto;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  box-shadow: var(--elevation-panel);
+  translate: var(--slide-out) 0;
+  transition:
+    translate var(--duration-base) var(--ease-out),
+    display var(--duration-base) allow-discrete,
+    overlay var(--duration-base) allow-discrete;
+}
+
+.panel[open] {
+  display: flex;
+  translate: 0;
+  transition-timing-function: var(--ease-in);
+}
+
+@starting-style {
+  .panel[open] {
+    translate: var(--slide-out) 0;
+  }
+}
+
+.panel::backdrop {
+  background: transparent;
+  transition:
+    background-color var(--duration-base) var(--ease-out),
+    display var(--duration-base) allow-discrete,
+    overlay var(--duration-base) allow-discrete;
+}
+
+.panel[open]::backdrop {
+  background: var(--color-bg-scrim);
+  transition-timing-function: var(--ease-in);
+}
+
+@starting-style {
+  .panel[open]::backdrop {
+    background: transparent;
+  }
+}
+
+/* The page behind doesn't scroll while the panel is open. */
+:global(html):has(.panel[open]) {
+  overflow: hidden;
+}
+
+/* ── Layout: header and footer stay put, the body scrolls ─────────────── */
+.form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* Header (7:167): padding 20/24, gap 16, bottom border. */
+.header {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: var(--space-5) var(--space-6);
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.headerText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-0-5);
+  min-width: 0;
+}
+
+.meta {
+  color: var(--color-text-tertiary);
+}
+
+.description {
+  color: var(--color-text-secondary);
+}
+
+/* Body (7:183): padding 20/24, gap 20. */
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-6);
+  overflow-y: auto;
+}
+
+/* Two equal tiles, gap 12, same height. */
+.tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+/* Footer (7:238): padding 16/24, gap 8, right-aligned, top border. */
+.footer {
+  display: flex;
+  gap: var(--space-2);
+  justify-content: flex-end;
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--color-border-default);
+}
+
+/* Mobile (DECISIONS D5): a full-screen sheet, no inset or radius. */
+@media (width < 1280px) {
+  .panel {
+    --slide-out: 100%;
+
+    inset: 0;
+    width: 100%;
+    border: 0;
+    border-radius: 0;
+  }
+}

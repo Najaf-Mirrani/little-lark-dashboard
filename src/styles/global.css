@@ -10,6 +10,9 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  /* Keep the scrollbar's space even when the page can't scroll (the restock panel locks
+     scrolling), so the layout doesn't widen and shift under the panel. */
+  scrollbar-gutter: stable;
 }
 
 body {

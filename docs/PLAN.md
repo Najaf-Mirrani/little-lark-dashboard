@@ -62,7 +62,7 @@ Table card header + `SegmentedControl` (radio group, arrow keys, animated select
 Needs: D2, D16.
 **Check:** against `component-product-row.png`: column widths, right-aligned Stock and Price, the stock colours (0 in danger, 4 in warning with an alert icon), the selected 3px accent bar, the header row bg/subtle with top and bottom borders.
 
-### 8 · Restock side panel
+### 8 · Restock side panel (done 2026-12-17)
 
 Native `<dialog>` (as decided in L3): scrim, slide-in and slide-out (duration/base, ease-in to enter, ease-out to leave), header, `StatTile`s, `InputField` (suffix, helper, error), supplier `Select` (D7), footer buttons. Opens from a row with the product; the row stays selected; closes via ✕ / Cancel / Esc / scrim / Place reorder; focus returns to the row.
 Needs: D7, D9, D10, L3, L4.
