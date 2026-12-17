@@ -1,0 +1,177 @@
+/* Figma 18:936: y-axis column (32) + 8 gap + plot; x labels under the plot, 6 gap. */
+.chart {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 32px minmax(0, 1fr); /* y-axis width from Figma */
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-1-5) var(--space-2);
+  min-height: 0;
+}
+
+/* ── Y axis: labels centred on their gridline, right-aligned ──────────── */
+.yAxis {
+  position: relative;
+}
+
+.yLabel {
+  position: absolute;
+  right: 0;
+  color: var(--color-text-tertiary);
+  translate: 0 -50%;
+}
+
+/* ── Plot ─────────────────────────────────────────────────────────────── */
+.plot {
+  position: relative;
+  min-height: 356px; /* desktop plot height from Figma; the card grows it to fill */
+}
+
+.svg {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+
+.grid,
+.axis {
+  stroke-width: 1px;
+}
+
+.grid {
+  stroke: var(--color-chart-grid);
+}
+
+.axis {
+  stroke: var(--color-chart-axis);
+}
+
+.average {
+  stroke: var(--color-chart-average);
+  stroke-width: 1.5px;
+  stroke-dasharray: 4 3;
+}
+
+.area {
+  fill: var(--color-chart-area);
+  animation: fade-in var(--duration-slow) var(--ease-in) both;
+}
+
+/* First draw (DECISIONS D12): the line reveals left to right over duration/slow. */
+.line {
+  fill: none;
+  stroke: var(--color-chart-line);
+  stroke-width: 2.5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  animation: draw-line var(--duration-slow) var(--ease-in) both;
+}
+
+.point {
+  fill: var(--color-bg-surface);
+  stroke: var(--color-chart-line);
+  stroke-width: 2px;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fade-in var(--duration-slow) var(--ease-in) both;
+  transition: scale var(--duration-fast) var(--ease-in);
+}
+
+.currentPoint {
+  fill: var(--color-chart-line);
+  stroke: var(--color-bg-surface);
+  stroke-width: 2.5px;
+}
+
+/* Hovered or focused week: its point grows a little. */
+.activePoint {
+  scale: 1.5;
+}
+
+.currentPoint.activePoint {
+  scale: 1.2;
+}
+
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 1;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ── Week columns (interaction targets) ───────────────────────────────── */
+.weeks {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+
+.week {
+  flex: 1;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: none;
+  cursor: pointer;
+}
+
+/* The focus ring is drawn around the week's point (.focusRing) instead of the tall column. */
+.week:focus-visible {
+  outline: none;
+}
+
+.focusRing {
+  fill: none;
+  stroke: var(--focus-ring-color);
+  stroke-width: var(--focus-ring-width);
+}
+
+/* ── X axis: one label per column, centred ────────────────────────────── */
+.xAxis {
+  display: flex;
+  grid-column: 2;
+  color: var(--color-text-tertiary);
+}
+
+.xAxis > * {
+  flex: 1;
+  text-align: center;
+}
+
+.current {
+  color: var(--color-text-primary);
+}
+
+.mobileOnly {
+  display: none;
+}
+
+/* Mobile (Figma 18:1028): 26px y-axis, 158px plot, short week labels. */
+@media (width < 1280px) {
+  .chart {
+    flex: none;
+    grid-template-columns: 26px minmax(0, 1fr); /* y-axis width from Figma */
+  }
+
+  .plot {
+    height: 158px; /* mobile plot height from Figma */
+    min-height: 0;
+  }
+
+  .desktopOnly {
+    display: none;
+  }
+
+  .mobileOnly {
+    display: inline;
+  }
+}

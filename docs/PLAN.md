@@ -45,7 +45,7 @@ Set up Storybook (React + Vite) and write a story per component with every varia
 The KPI row (4 equal columns, 16 gap) built from `KpiCard`.
 **Check:** against `component-kpi-card.png` and the dashboard: 28px icon tile colours per tone, Metric/Large tabular numbers, 16/20 padding, card shadow. Same row height at 1280.
 
-### 5 · Sales chart
+### 5 · Sales chart (done 2026-12-17)
 
 `SalesChart` in custom SVG (or as decided in L1): scales for 250–450, gridlines, y and x labels, smooth line, area, dashed average at 346, points (W48 larger), legend. Keyboard-focusable weeks, tooltip on hover or focus (`role="tooltip"`, `aria-describedby`), first-draw animation (duration/slow). Resizes with the card.
 Needs: L1, D8, D12.

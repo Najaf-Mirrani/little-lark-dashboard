@@ -1,0 +1,26 @@
+/* Figma 6:300: padding 16/20, gap 12; the chart fills the remaining height. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+}
+
+/* Title group left, legend right (gap 16). */
+.header {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.subtitle {
+  color: var(--color-text-tertiary);
+}
+
+/* Mobile (14:1025): padding 16, no legend. */
+@media (width < 1280px) {
+  .card {
+    padding: var(--space-4);
+  }
+}

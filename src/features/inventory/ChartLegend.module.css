@@ -1,0 +1,35 @@
+/* Legend: items gap 16; swatch 16×4 + label, gap 6, Small/Medium text/secondary. */
+.legend {
+  display: flex;
+  gap: var(--space-4);
+  color: var(--color-text-secondary);
+  font: var(--type-small-medium);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1-5);
+}
+
+.swatch {
+  width: 16px; /* swatch size from Figma 23:971 */
+  height: 4px;
+}
+
+.solid {
+  stroke: var(--color-chart-line);
+  stroke-width: 2.5px;
+}
+
+.dashed {
+  stroke: var(--color-chart-average);
+  stroke-width: 1.5px;
+  stroke-dasharray: 3 2;
+}
+
+@media (width < 1280px) {
+  .legend {
+    display: none;
+  }
+}
