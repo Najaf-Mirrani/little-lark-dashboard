@@ -1,0 +1,24 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-0-5);
+}
+
+.subtitle {
+  color: var(--color-text-tertiary);
+}
+
+/* Desktop says "Last synced", mobile "Synced" (Figma 6:186 vs 14:950). */
+.mobileOnly {
+  display: none;
+}
+
+@media (width < 1280px) {
+  .desktopOnly {
+    display: none;
+  }
+
+  .mobileOnly {
+    display: inline;
+  }
+}

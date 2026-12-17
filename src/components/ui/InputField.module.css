@@ -1,0 +1,81 @@
+/* Figma "Input field" (4:106): label / control / helper, gap 6. */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+
+/* Control: 36 high, padding-x 12, gap 8, radius/md, 1px border/control.
+   The 2px focus and error borders are drawn as border + 1px inset shadow so the
+   layout doesn't shift between states. */
+.control {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: var(--size-control);
+  padding: 0 var(--space-3);
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-surface);
+  transition:
+    border-color var(--duration-fast) var(--ease-in),
+    box-shadow var(--duration-fast) var(--ease-in);
+}
+
+.control:focus-within {
+  border-color: var(--color-border-focus);
+  box-shadow: inset 0 0 0 1px var(--color-border-focus);
+}
+
+.control[data-invalid='true'] {
+  border-color: var(--color-border-danger);
+  box-shadow: inset 0 0 0 1px var(--color-border-danger);
+}
+
+.control[data-disabled='true'] {
+  background: var(--color-bg-muted);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-primary);
+  font: var(--type-body);
+}
+
+/* The control draws the focus state, not the input. */
+.input:focus-visible {
+  outline: none;
+}
+
+.input:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+/* Hide the number spinner; the design has a plain field with a unit suffix. */
+.input[type='number'] {
+  appearance: textfield;
+}
+
+.input::-webkit-inner-spin-button,
+.input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+.suffix {
+  color: var(--color-text-tertiary);
+  font: var(--type-body);
+}
+
+.helper {
+  color: var(--color-text-tertiary);
+}
+
+.error {
+  color: var(--color-text-danger);
+}

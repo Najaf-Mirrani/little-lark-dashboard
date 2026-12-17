@@ -1,0 +1,518 @@
+# Figma screen specs (generated from the Figma REST API, 2026-12-17)
+
+===== 01 · Inventory dashboard · 1440×1024 (6:3) =====
+frame "01 · Inventory dashboard · 1440×1024" (6:3) · 1440.0x1024.0 · @(120.0,184.0) · flex-row gap=12.0 pad=[12.0, 12.0, 12.0, 12.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED'] · bg=['#f6f6fa [color/bg/page]']
+  instance "Sidebar" (6:4) · 232.0x1000.0 · flex-col gap=2.0 pad=[16.0, 12.0, 16.0, 12.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FILL'] · radius=16.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> Sidebar
+    text "Little Lark" (I6:4;5:199) · 76.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Little Lark" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+    text "Kids store · Utrecht" (I6:4;5:200) · 102.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Kids store · Utrecht" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "Store" (I6:4;23:249) · 38.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Overline" · text="Store" font=Lato/700/11.0/16.0 ls=0.6599999999999999 case=UPPER color=['#686880 [color/text/tertiary]']
+      text "Label" (I6:4;5:203;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Overview" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+      text "Count label" (I6:4;5:203;3:121) · 0.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+      text "Label" (I6:4;5:218;3:139) · 121.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Inventory" font=Lato/700/14.0/20.0 color=['#1d4ed8 [color/text/accent]']
+      text "Count label" (I6:4;5:218;3:141) · 7.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="7" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+      text "Label" (I6:4;5:233;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Orders" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+      text "Count label" (I6:4;5:233;3:121) · 0.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+      text "Label" (I6:4;5:294;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Settings" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+      text "Count label" (I6:4;5:294;3:121) · 7.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="3" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+      text "Initials" (I6:4;23:312;3:111) · 16.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="RK" font=Lato/700/12.0/16.0 color=['#1d4ed8 [color/text/accent]']
+    text "Rosa Kramer" (I6:4;23:315) · 80.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Rosa Kramer" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+    text "Store manager" (I6:4;23:316) · 77.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Store manager" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+  frame "Main" (6:182) · 1172.0x1000.0 · flex-col gap=16.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+    frame "Page header" (6:183) · 1132.0x52.0 · flex-row gap=12.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+      frame "Title group" (6:184) · 1132.0x52.0 · flex-col gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+        text "Page title (h1)" (6:185) · 107.0x32.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Page" · text="Inventory" font=Playfair Display/600/24.0/32.0 color=['#16161f [color/text/primary]']
+        text "Subtitle" (6:186) · 239.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="128 products · Last synced today at 09:41" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    frame "KPI row" (6:219) · 1132.0x132.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      instance "KPI · Products" (6:220) · 271.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Accent
+        text "Label" (I6:220;5:158) · 193.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Products" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I6:220;5:159) · 49.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="128" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I6:220;5:160) · 229.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Across 4 categories" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Low stock" (6:242) · 271.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Warning
+        text "Label" (I6:242;5:170) · 193.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Low stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I6:242;5:171) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="7" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I6:242;5:172) · 229.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="At or below reorder point" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Out of stock" (6:263) · 271.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Danger
+        text "Label" (I6:263;5:182) · 193.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Out of stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I6:263;5:183) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="3" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I6:263;5:184) · 229.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Not available to sell" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Units sold this week" (23:953) · 271.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Accent
+        text "Label" (I23:953;5:158) · 193.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Units sold this week" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I23:953;5:159) · 49.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="412" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I23:953;5:160) · 229.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="+8% vs last week" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    frame "Chart row" (42:722) · 1132.0x466.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+      frame "Chart card · Units sold per week" (6:300) · 796.0x466.0 · flex-col gap=12.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+        frame "Card header" (6:553) · 754.0x42.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+          frame "Title group" (6:554) · 528.0x42.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+            text "Card title (h2)" (6:555) · 142.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Units sold per week" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+            text "Last 6 weeks · all categories" (6:556) · 158.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="Last 6 weeks · all categories" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+          frame "Legend" (23:969) · 210.0x18.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+            frame "Legend · Units sold" (23:970) · 80.0x18.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+              frame "Swatch" (23:971) · 16.0x4.0 · size(h,v)=['FIXED', 'FIXED']
+              text "Units sold" (23:973) · 58.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Units sold" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+            frame "Legend · 6-week average" (23:974) · 114.0x18.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+              frame "Swatch" (23:975) · 16.0x4.0 · size(h,v)=['FIXED', 'FIXED']
+              text "6-week average" (23:977) · 92.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="6-week average" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        frame "Chart · Line (auto layout)" (18:936) · 754.0x378.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+          frame "Plot row" (18:937) · 754.0x356.0 · flex-row gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+            frame "Y axis" (18:938) · 32.0x356.0 · size(h,v)=['FIXED', 'FILL']
+              text "Y 250" (18:949) · 32.0x16.0 · @(0.0,342.0) · textStyle="Caption/Regular" · text="250" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+              text "Y 350" (18:951) · 32.0x16.0 · @(0.0,171.0) · textStyle="Caption/Regular" · text="350" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+              text "Y 450" (18:953) · 32.0x16.0 · @(0.0,0.0) · textStyle="Caption/Regular" · text="450" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            frame "Lines" (18:939) · 714.0x356.0 · size(h,v)=['FILL', 'FILL']
+              rectangle "Grid 250" (18:950) · 714.0x1.0 · @(0.0,350.0) · bg=['#e2e2eb [color/chart/axis]']
+              rectangle "Grid 350" (18:952) · 714.0x1.0 · @(0.0,179.0) · bg=['#eeeef4 [color/chart/grid]']
+              rectangle "Grid 450" (18:954) · 714.0x1.0 · @(0.0,8.0) · bg=['#eeeef4 [color/chart/grid]']
+              frame "Area (decorative)" (18:955) · 714.0x356.0 · @(0.0,0.0)
+              frame "Line · units sold" (18:959) · 714.0x356.0 · @(0.0,0.0)
+              frame "Average line (346)" (23:983) · 714.0x1.7 · @(0.0,185.7)
+              frame "Points (one column per week)" (18:961) · 714.0x356.0 · @(0.0,0.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED']
+                frame "Week 43" (44:324) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (44:325) · 6.0x6.0 · @(56.5,306.0) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 44" (44:321) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (44:322) · 6.0x6.0 · @(56.5,223.9) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 45" (18:970) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (18:971) · 6.0x6.0 · @(56.5,179.4) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 46" (18:972) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (18:973) · 6.0x6.0 · @(56.5,199.9) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 47" (18:974) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (18:975) · 6.0x6.0 · @(56.5,123.0) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 48 (current)" (18:976) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point (current week)" (18:977) · 10.0x10.0 · @(54.5,68.0) · bg=['#2563eb [color/chart/line]'] · stroke=['#ffffff [color/bg/surface]'] w=2.5 OUTSIDE
+                  instance "Chart tooltip (hover/focus state on W48)" (18:978) · 141.0x52.0 · @(-67.0,6.0) · flex-col gap=2.0 pad=[8.0, 12.0, 8.0, 12.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#16161f [color/bg/inverse]'] · drop_shadow({'x': 0.0, 'y': 8.0},r=24.0,spread=-6.0) · drop_shadow({'x': 0.0, 'y': 2.0},r=6.0,spread=-2.0) · effectStyle="Elevation/Popover" · -> Chart tooltip
+                    text "Title" (I18:978;5:187) · 117.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Week 48 · 23–29 Nov" font=Lato/400/12.0/16.0 color=['#8f8fa3 [color/text/disabled]']
+                    text "Value" (I18:978;5:188) · 117.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="412 units sold · +8%" font=Lato/700/13.0/18.0 color=['#ffffff [color/text/inverse]']
+          frame "X labels" (18:940) · 754.0x16.0 · flex-row gap=0 pad=[0, 0, 0, 40.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+            text "X W43" (44:326) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W43" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W44" (44:323) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W44" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W45" (18:945) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W45" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W46" (18:946) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W46" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W47" (18:947) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W47" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W48" (18:948) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Medium" · text="W48 · this week" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+      instance "Best seller card" (42:723) · 320.0x466.0 · flex-col gap=12.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FILL'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Best seller card
+        text "Card title (h2)" (I42:723;42:172) · 76.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Best seller" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+        text "Subtitle" (I42:723;42:173) · 139.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="This week · by units sold" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+          text "Label" (I42:723;46:330;3:105) · 54.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="360° view" font=Lato/700/12.0/16.0 color=['#0f766e [color/text/info]']
+          text "Hint text" (I42:723;50:545;50:290) · 76.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Drag to rotate" font=Lato/700/12.0/16.0 color=['#ffffff [color/text/inverse]']
+        text "Product name" (I42:723;42:179) · 122.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Sky Hopper biplane" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+        text "Meta" (I42:723;42:180) · 169.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="TOY-2087 · 18 sold this week" font=Lato/400/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+          text "Label" (I42:723;42:212;3:96) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="In stock" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+    frame "Table card · Products" (6:301) · 1132.0x270.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+      frame "Card header" (6:302) · 1130.0x70.0 · flex-row gap=12.0 pad=[16.0, 20.0, 12.0, 20.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+        frame "Title group" (6:303) · 847.0x42.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+          text "Card title (h2)" (6:304) · 66.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Products" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+          text "Needs attention first · select a product to restock it" (23:985) · 290.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="Needs attention first · select a product to restock it" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+        frame "Filter · segmented control" (23:986) · 231.0x36.0 · flex-row gap=2.0 pad=[4.0, 4.0, 4.0, 4.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#eeeef4 [color/bg/muted]']
+          instance "Segment" (23:987) · 40.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#ffffff [color/bg/surface]'] · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Selected=True
+            text "Label" (I23:987;4:78) · 16.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="All" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+          instance "Segment" (23:989) · 83.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · -> Selected=False
+            text "Label" (I23:989;4:80) · 59.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Low stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+          instance "Segment" (23:991) · 96.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · -> Selected=False
+            text "Label" (I23:991;4:80) · 72.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Out of stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+      frame "Table (role=table)" (6:322) · 1130.0x198.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+        frame "Header row" (6:323) · 1130.0x42.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · bg=['#fbfbfd [color/bg/subtle]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 1.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+          instance "TH · Product" (6:324) · 366.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I6:324;4:113) · 43.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Product" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Category" (23:1002) · 140.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I23:1002;4:113) · 49.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Category" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Age" (23:1015) · 110.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I23:1015;4:113) · 21.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Age" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Stock" (6:353) · 100.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MAX cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Right, Sorted=Yes
+            text "Label" (I6:353;4:137) · 30.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Stock" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+          instance "TH · Price" (6:366) · 100.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MAX cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Right, Sorted=No
+            text "Label" (I6:366;4:129) · 27.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Price" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Status" (6:379) · 150.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I6:379;4:113) · 34.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Status" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Open" (6:387) · 40.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I6:387;4:113) · 0.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+        instance "Row · BOK-2210" (6:434) · 1130.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Default
+            text "Initial" (I6:434;5:65;4:148) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="B" font=Lato/700/13.0/18.0 color=['#0f766e [color/text/info]']
+          text "Product name" (I6:434;5:68) · 322.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Bedtime stories box set" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "SKU" (I6:434;5:69) · 84.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="SKU BOK-2210" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "Category" (I6:434;23:237) · 38.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="Books" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Age" (I6:434;23:239) · 61.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="3–6 years" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Stock" (I6:434;5:80) · 9.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="0" font=Lato/700/14.0/20.0 color=['#b91c1c [color/text/danger]']
+          text "Price" (I6:434;5:82) · 44.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="€34.50" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+            text "Label" (I6:434;5:84;3:102) · 67.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Out of stock" font=Lato/700/12.0/16.0 color=['#b91c1c [color/text/danger]']
+        instance "Row · TOY-1042" (6:395) · 1130.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Default
+            text "Initial" (I6:395;5:65;4:146) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#1d4ed8 [color/text/accent]']
+          text "Product name" (I6:395;5:68) · 322.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Rainbow stacking rings" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "SKU" (I6:395;5:69) · 81.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="SKU TOY-1042" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "Category" (I6:395;23:237) · 28.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="Toys" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Age" (I6:395;23:239) · 83.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="6–18 months" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Stock" (I6:395;5:80) · 9.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="4" font=Lato/700/14.0/20.0 color=['#b45309 [color/text/warning]']
+          text "Price" (I6:395;5:82) · 44.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="€18.95" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+            text "Label" (I6:395;5:84;3:99) · 54.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Low stock" font=Lato/700/12.0/16.0 color=['#b45309 [color/text/warning]']
+        instance "Row · TOY-2087" (63:1726) · 1130.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Default
+            text "Initial" (I63:1726;5:65;4:152) · 8.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="S" font=Lato/700/13.0/18.0 color=['#15803d [color/text/success]']
+          text "Product name" (I63:1726;5:68) · 322.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Sky Hopper biplane" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "SKU" (I63:1726;5:69) · 81.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="SKU TOY-2087" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "Category" (I63:1726;23:237) · 28.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="Toys" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Age" (I63:1726;23:239) · 52.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="3+ years" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Stock" (I63:1726;5:80) · 17.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="54" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "Price" (I63:1726;5:82) · 44.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="€24.95" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+            text "Label" (I63:1726;5:84;3:96) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="In stock" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+
+===== 02 · Product clicked → side panel open (7:565) =====
+frame "02 · Product clicked → side panel open" (7:565) · 1440.0x1024.0 · @(120.0,1408.0) · flex-row gap=12.0 pad=[12.0, 12.0, 12.0, 12.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED'] · bg=['#f6f6fa [color/bg/page]']
+  instance "Sidebar" (7:566) · 232.0x1000.0 · flex-col gap=2.0 pad=[16.0, 12.0, 16.0, 12.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FILL'] · radius=16.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> Sidebar
+    text "Little Lark" (I7:566;5:199) · 76.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Little Lark" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+    text "Kids store · Utrecht" (I7:566;5:200) · 102.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Kids store · Utrecht" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "Store" (I7:566;23:249) · 38.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Overline" · text="Store" font=Lato/700/11.0/16.0 ls=0.6599999999999999 case=UPPER color=['#686880 [color/text/tertiary]']
+      text "Label" (I7:566;5:203;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Overview" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+      text "Count label" (I7:566;5:203;3:121) · 0.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+      text "Label" (I7:566;5:218;3:139) · 121.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Inventory" font=Lato/700/14.0/20.0 color=['#1d4ed8 [color/text/accent]']
+      text "Count label" (I7:566;5:218;3:141) · 7.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="7" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+      text "Label" (I7:566;5:233;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Orders" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+      text "Count label" (I7:566;5:233;3:121) · 0.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+      text "Label" (I7:566;5:294;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Settings" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+      text "Count label" (I7:566;5:294;3:121) · 7.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="3" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+      text "Initials" (I7:566;23:312;3:111) · 16.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="RK" font=Lato/700/12.0/16.0 color=['#1d4ed8 [color/text/accent]']
+    text "Rosa Kramer" (I7:566;23:315) · 80.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Rosa Kramer" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+    text "Store manager" (I7:566;23:316) · 77.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Store manager" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+  frame "Main" (7:567) · 1172.0x1000.0 · flex-col gap=16.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+    frame "Page header" (7:568) · 1132.0x52.0 · flex-row gap=12.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+      frame "Title group" (7:569) · 1132.0x52.0 · flex-col gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+        text "Page title (h1)" (7:570) · 107.0x32.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Page" · text="Inventory" font=Playfair Display/600/24.0/32.0 color=['#16161f [color/text/primary]']
+        text "Subtitle" (7:571) · 239.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="128 products · Last synced today at 09:41" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    frame "KPI row" (7:575) · 1132.0x132.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      instance "KPI · Products" (7:576) · 271.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Accent
+        text "Label" (I7:576;5:158) · 193.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Products" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I7:576;5:159) · 49.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="128" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I7:576;5:160) · 229.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Across 4 categories" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Low stock" (7:577) · 271.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Warning
+        text "Label" (I7:577;5:170) · 193.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Low stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I7:577;5:171) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="7" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I7:577;5:172) · 229.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="At or below reorder point" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Out of stock" (7:578) · 271.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Danger
+        text "Label" (I7:578;5:182) · 193.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Out of stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I7:578;5:183) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="3" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I7:578;5:184) · 229.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Not available to sell" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Units sold this week" (23:1054) · 271.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Accent
+        text "Label" (I23:1054;5:158) · 193.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Units sold this week" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I23:1054;5:159) · 49.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="412" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I23:1054;5:160) · 229.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="+8% vs last week" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    frame "Chart row" (42:737) · 1132.0x466.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+      frame "Chart card · Units sold per week" (7:580) · 796.0x466.0 · flex-col gap=12.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+        frame "Card header" (7:581) · 754.0x42.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+          frame "Title group" (7:582) · 528.0x42.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+            text "Card title (h2)" (7:583) · 142.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Units sold per week" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+            text "Last 6 weeks · all categories" (7:584) · 158.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="Last 6 weeks · all categories" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+          frame "Legend" (23:1070) · 210.0x18.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+            frame "Legend · Units sold" (23:1071) · 80.0x18.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+              frame "Swatch" (23:1072) · 16.0x4.0 · size(h,v)=['FIXED', 'FIXED']
+              text "Units sold" (23:1074) · 58.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Units sold" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+            frame "Legend · 6-week average" (23:1075) · 114.0x18.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+              frame "Swatch" (23:1076) · 16.0x4.0 · size(h,v)=['FIXED', 'FIXED']
+              text "6-week average" (23:1078) · 92.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="6-week average" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        frame "Chart · Line (auto layout)" (18:983) · 754.0x378.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+          frame "Plot row" (18:984) · 754.0x356.0 · flex-row gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+            frame "Y axis" (18:985) · 32.0x356.0 · size(h,v)=['FIXED', 'FILL']
+              text "Y 250" (18:996) · 32.0x16.0 · @(0.0,342.0) · textStyle="Caption/Regular" · text="250" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+              text "Y 350" (18:998) · 32.0x16.0 · @(0.0,171.0) · textStyle="Caption/Regular" · text="350" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+              text "Y 450" (18:1000) · 32.0x16.0 · @(0.0,0.0) · textStyle="Caption/Regular" · text="450" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            frame "Lines" (18:986) · 714.0x356.0 · size(h,v)=['FILL', 'FILL']
+              rectangle "Grid 250" (18:997) · 714.0x1.0 · @(0.0,350.0) · bg=['#e2e2eb [color/chart/axis]']
+              rectangle "Grid 350" (18:999) · 714.0x1.0 · @(0.0,179.0) · bg=['#eeeef4 [color/chart/grid]']
+              rectangle "Grid 450" (18:1001) · 714.0x1.0 · @(0.0,8.0) · bg=['#eeeef4 [color/chart/grid]']
+              frame "Area (decorative)" (18:1002) · 714.0x356.0 · @(0.0,0.0)
+              frame "Line · units sold" (18:1006) · 714.0x356.0 · @(0.0,0.0)
+              frame "Average line (346)" (23:1084) · 714.0x1.7 · @(0.0,185.7)
+              frame "Points (one column per week)" (18:1008) · 714.0x356.0 · @(0.0,0.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED']
+                frame "Week 43" (44:667) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (44:668) · 6.0x6.0 · @(56.5,306.0) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 44" (44:664) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (44:665) · 6.0x6.0 · @(56.5,223.9) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 45" (18:1017) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (18:1018) · 6.0x6.0 · @(56.5,179.4) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 46" (18:1019) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (18:1020) · 6.0x6.0 · @(56.5,199.9) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 47" (18:1021) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point" (18:1022) · 6.0x6.0 · @(56.5,123.0) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+                frame "Week 48 (current)" (18:1023) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+                  ellipse "Point (current week)" (18:1024) · 10.0x10.0 · @(54.5,68.0) · bg=['#2563eb [color/chart/line]'] · stroke=['#ffffff [color/bg/surface]'] w=2.5 OUTSIDE
+                  instance "Chart tooltip (hover/focus state on W48)" (18:1025) · 141.0x52.0 · @(-67.0,6.0) · flex-col gap=2.0 pad=[8.0, 12.0, 8.0, 12.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#16161f [color/bg/inverse]'] · drop_shadow({'x': 0.0, 'y': 8.0},r=24.0,spread=-6.0) · drop_shadow({'x': 0.0, 'y': 2.0},r=6.0,spread=-2.0) · effectStyle="Elevation/Popover" · -> Chart tooltip
+                    text "Title" (I18:1025;5:187) · 117.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Week 48 · 23–29 Nov" font=Lato/400/12.0/16.0 color=['#8f8fa3 [color/text/disabled]']
+                    text "Value" (I18:1025;5:188) · 117.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="412 units sold · +8%" font=Lato/700/13.0/18.0 color=['#ffffff [color/text/inverse]']
+          frame "X labels" (18:987) · 754.0x16.0 · flex-row gap=0 pad=[0, 0, 0, 40.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+            text "X W43" (44:669) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W43" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W44" (44:666) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W44" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W45" (18:992) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W45" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W46" (18:993) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W46" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W47" (18:994) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W47" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "X W48" (18:995) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Medium" · text="W48 · this week" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+      instance "Best seller card" (42:738) · 320.0x466.0 · flex-col gap=12.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FILL'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Best seller card
+        text "Card title (h2)" (I42:738;42:172) · 76.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Best seller" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+        text "Subtitle" (I42:738;42:173) · 139.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="This week · by units sold" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+          text "Label" (I42:738;46:330;3:105) · 54.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="360° view" font=Lato/700/12.0/16.0 color=['#0f766e [color/text/info]']
+          text "Hint text" (I42:738;50:545;50:290) · 76.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Drag to rotate" font=Lato/700/12.0/16.0 color=['#ffffff [color/text/inverse]']
+        text "Product name" (I42:738;42:179) · 122.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Sky Hopper biplane" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+        text "Meta" (I42:738;42:180) · 169.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="TOY-2087 · 18 sold this week" font=Lato/400/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+          text "Label" (I42:738;42:212;3:96) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="In stock" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+    frame "Table card · Products" (7:622) · 1132.0x270.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+      frame "Card header" (7:623) · 1130.0x70.0 · flex-row gap=12.0 pad=[16.0, 20.0, 12.0, 20.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+        frame "Title group" (7:624) · 847.0x42.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+          text "Card title (h2)" (7:625) · 66.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Products" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+          text "Needs attention first · select a product to restock it" (23:1086) · 290.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="Needs attention first · select a product to restock it" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+        frame "Filter · segmented control" (23:1087) · 231.0x36.0 · flex-row gap=2.0 pad=[4.0, 4.0, 4.0, 4.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#eeeef4 [color/bg/muted]']
+          instance "Segment" (23:1088) · 40.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#ffffff [color/bg/surface]'] · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Selected=True
+            text "Label" (I23:1088;4:78) · 16.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="All" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+          instance "Segment" (23:1090) · 83.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · -> Selected=False
+            text "Label" (I23:1090;4:80) · 59.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Low stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+          instance "Segment" (23:1092) · 96.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · -> Selected=False
+            text "Label" (I23:1092;4:80) · 72.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Out of stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+      frame "Table (role=table)" (7:632) · 1130.0x198.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+        frame "Header row" (7:633) · 1130.0x42.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · bg=['#fbfbfd [color/bg/subtle]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 1.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+          instance "TH · Product" (7:634) · 366.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I7:634;4:113) · 43.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Product" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Category" (23:1100) · 140.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I23:1100;4:113) · 49.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Category" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Age" (23:1108) · 110.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I23:1108;4:113) · 21.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Age" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Stock" (7:637) · 100.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MAX cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Right, Sorted=Yes
+            text "Label" (I7:637;4:137) · 30.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Stock" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+          instance "TH · Price" (7:638) · 100.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MAX cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Right, Sorted=No
+            text "Label" (I7:638;4:129) · 27.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Price" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Status" (7:639) · 150.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I7:639;4:113) · 34.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Status" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          instance "TH · Open" (7:640) · 40.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · -> Align=Left, Sorted=No
+            text "Label" (I7:640;4:113) · 0.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+        instance "Row · BOK-2210" (7:641) · 1130.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Default
+            text "Initial" (I7:641;5:65;4:148) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="B" font=Lato/700/13.0/18.0 color=['#0f766e [color/text/info]']
+          text "Product name" (I7:641;5:68) · 322.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Bedtime stories box set" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "SKU" (I7:641;5:69) · 84.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="SKU BOK-2210" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "Category" (I7:641;23:237) · 38.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="Books" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Age" (I7:641;23:239) · 61.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="3–6 years" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Stock" (I7:641;5:80) · 9.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="0" font=Lato/700/14.0/20.0 color=['#b91c1c [color/text/danger]']
+          text "Price" (I7:641;5:82) · 44.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="€34.50" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+            text "Label" (I7:641;5:84;3:102) · 67.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Out of stock" font=Lato/700/12.0/16.0 color=['#b91c1c [color/text/danger]']
+        instance "Row · TOY-1042" (7:642) · 1130.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · bg=['#eff6ff [color/bg/selected]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Selected
+            text "Initial" (I7:642;5:121;4:146) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#1d4ed8 [color/text/accent]']
+          text "Product name" (I7:642;5:124) · 322.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Rainbow stacking rings" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "SKU" (I7:642;5:125) · 81.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="SKU TOY-1042" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "Category" (I7:642;23:245) · 28.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="Toys" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Age" (I7:642;23:247) · 83.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="6–18 months" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Stock" (I7:642;5:136) · 9.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="4" font=Lato/700/14.0/20.0 color=['#b45309 [color/text/warning]']
+          text "Price" (I7:642;5:138) · 44.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="€18.95" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+            text "Label" (I7:642;5:140;3:99) · 54.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Low stock" font=Lato/700/12.0/16.0 color=['#b45309 [color/text/warning]']
+        instance "Row · TOY-2087" (63:1856) · 1130.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Default
+            text "Initial" (I63:1856;5:65;4:152) · 8.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="S" font=Lato/700/13.0/18.0 color=['#15803d [color/text/success]']
+          text "Product name" (I63:1856;5:68) · 322.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Sky Hopper biplane" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "SKU" (I63:1856;5:69) · 81.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="SKU TOY-2087" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "Category" (I63:1856;23:237) · 28.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="Toys" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Age" (I63:1856;23:239) · 52.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="3+ years" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+          text "Stock" (I63:1856;5:80) · 17.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="54" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "Price" (I63:1856;5:82) · 44.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="€24.95" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+            text "Label" (I63:1856;5:84;3:96) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="In stock" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+  rectangle "Scrim (click to close)" (7:881) · 1440.0x1024.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#16161f52 [color/bg/scrim]']
+  instance "Side panel · Restock product" (7:882) · 440.0x1000.0 · ABS · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED'] · radius=16.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 16.0},r=48.0,spread=-12.0) · drop_shadow({'x': 0.0, 'y': 4.0},r=12.0,spread=-4.0) · effectStyle="Elevation/Panel" · -> Side panel · Restock product
+      text "Initial" (I7:882;7:168;4:146) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#1d4ed8 [color/text/accent]']
+    text "Meta" (I7:882;7:171) · 278.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="SKU TOY-1042 · Toys · 6–18 months" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "Title (id=panel-title)" (I7:882;7:172) · 278.0x26.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Heading/Panel" · text="Rainbow stacking rings" font=Playfair Display/600/18.0/26.0 color=['#16161f [color/text/primary]']
+    text "Description (id=panel-desc)" (I7:882;7:173) · 278.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Order more stock from the supplier." font=Lato/400/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+    text "In stock" (I7:882;7:186) · 46.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="In stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+    text "Value" (I7:882;7:187) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="4" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+    text "Sold, last 4 weeks" (I7:882;23:323) · 103.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Sold, last 4 weeks" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+    text "Value" (I7:882;23:324) · 33.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="38" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+    text "Note" (I7:882;23:325) · 155.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="About 10 a week" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+      text "Label" (I7:882;7:194;4:89) · 102.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Quantity to order" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+      text "Value" (I7:882;7:194;4:91) · 323.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Regular" · text="36" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+      text "Suffix" (I7:882;7:194;4:92) · 31.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="units" font=Lato/400/14.0/20.0 color=['#686880 [color/text/tertiary]']
+      text "Helper" (I7:882;7:194;4:93) · 390.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Suggested: 36 units." font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    text "Label" (I7:882;28:996) · 48.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Supplier" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+      text "Value" (I7:882;28:997;4:50) · 316.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Tiny Steps Toys BV · delivers in 5–7 days" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+      text "Label" (I7:882;7:239;3:31) · 42.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Cancel" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+      text "Label" (I7:882;7:248;3:7) · 83.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Place reorder" font=Lato/700/14.0/20.0 color=['#ffffff [color/text/on-accent]']
+
+===== 03 · Mobile · Inventory (393, fluid 320–480) (14:921) =====
+frame "03 · Mobile · Inventory (393, fluid 320–480)" (14:921) · 393.0x1581.0 · @(120.0,184.0) · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · bg=['#f6f6fa [color/bg/page]']
+  frame "App bar (sticky)" (14:922) · 393.0x53.0 · flex-row gap=8.0 pad=[8.0, 12.0, 8.0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+    instance "Menu (opens navigation drawer)" (14:923) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+    frame "Logo" (14:933) · 28.0x28.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffd54a [color/bg/highlight]']
+      icon Icon/smile (14:934) 16px
+    text "Little Lark" (14:940) · 289.0x24.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Heading/Card" · text="Little Lark" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+  frame "Content" (14:947) · 393.0x1528.0 · flex-col gap=16.0 pad=[16.0, 16.0, 16.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+    frame "Title group" (14:948) · 361.0x52.0 · flex-col gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      text "Inventory" (14:949) · 361.0x32.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Heading/Page" · text="Inventory" font=Playfair Display/600/24.0/32.0 color=['#16161f [color/text/primary]']
+      text "128 products · Synced today at 09:41" (14:950) · 361.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="128 products · Synced today at 09:41" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    frame "KPI grid (wraps)" (14:959) · 361.0x294.0 · flex-row gap=12.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      instance "KPI · Products" (14:960) · 174.5x132.0 · flex-col gap=8.0 pad=[16.0, 16.0, 16.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Accent
+        text "Label" (I14:960;5:158) · 104.5x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Products" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I14:960;5:159) · 49.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="128" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I14:960;5:160) · 140.5x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Across 4 categories" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Low stock" (14:977) · 174.5x150.0 · flex-col gap=8.0 pad=[16.0, 16.0, 16.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Warning
+        text "Label" (I14:977;5:170) · 104.5x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Low stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I14:977;5:171) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="7" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I14:977;5:172) · 140.5x36.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="At or below reorder point" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Out of stock" (14:993) · 174.5x132.0 · flex-col gap=8.0 pad=[16.0, 16.0, 16.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Danger
+        text "Label" (I14:993;5:182) · 104.5x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Out of stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I14:993;5:183) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="3" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I14:993;5:184) · 140.5x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Not available to sell" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      instance "KPI · Sold this week" (23:1138) · 174.5x132.0 · flex-col gap=8.0 pad=[16.0, 16.0, 16.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Tone=Accent
+        text "Label" (I23:1138;5:158) · 104.5x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Sold this week" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (I23:1138;5:159) · 49.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="412" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Caption" (I23:1138;5:160) · 140.5x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="+8% vs last week" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    frame "Chart card · Units sold per week" (14:1025) · 361.0x268.0 · flex-col gap=12.0 pad=[16.0, 16.0, 16.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+      frame "Card header" (14:1026) · 327.0x42.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+        text "Units sold per week" (14:1027) · 327.0x24.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Heading/Card" · text="Units sold per week" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+        text "Last 6 weeks · all categories" (14:1028) · 327.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Last 6 weeks · all categories" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+      frame "Chart · Line (auto layout)" (18:1028) · 327.0x180.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FIXED']
+        frame "Plot row" (18:1029) · 327.0x158.0 · flex-row gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+          frame "Y axis" (18:1030) · 26.0x158.0 · size(h,v)=['FIXED', 'FILL']
+            text "Y 250" (18:1041) · 26.0x16.0 · @(0.0,144.0) · textStyle="Caption/Regular" · text="250" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "Y 350" (18:1043) · 26.0x16.0 · @(0.0,72.0) · textStyle="Caption/Regular" · text="350" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "Y 450" (18:1045) · 26.0x16.0 · @(0.0,0.0) · textStyle="Caption/Regular" · text="450" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          frame "Lines" (18:1031) · 293.0x158.0 · size(h,v)=['FILL', 'FILL']
+            rectangle "Grid 250" (18:1042) · 293.0x1.0 · @(0.0,152.0) · bg=['#e2e2eb [color/chart/axis]']
+            rectangle "Grid 350" (18:1044) · 293.0x1.0 · @(0.0,80.0) · bg=['#eeeef4 [color/chart/grid]']
+            rectangle "Grid 450" (18:1046) · 293.0x1.0 · @(0.0,8.0) · bg=['#eeeef4 [color/chart/grid]']
+            frame "Area (decorative)" (18:1047) · 293.0x158.0 · @(0.0,0.0)
+            frame "Line · units sold" (18:1051) · 293.0x158.0 · @(0.0,0.0)
+            frame "Average line (346)" (23:1174) · 293.0x2.0 · @(0.0,82.2)
+            frame "Points (one column per week)" (18:1053) · 293.0x158.0 · @(0.0,0.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED']
+              frame "Week 43" (44:772) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+                ellipse "Point" (44:773) · 6.0x6.0 · @(21.4,131.7) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+              frame "Week 44" (44:769) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+                ellipse "Point" (44:770) · 6.0x6.0 · @(21.4,97.2) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+              frame "Week 45" (18:1062) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+                ellipse "Point" (18:1063) · 6.0x6.0 · @(21.4,78.4) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+              frame "Week 46" (18:1064) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+                ellipse "Point" (18:1065) · 6.0x6.0 · @(21.4,87.1) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+              frame "Week 47" (18:1066) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+                ellipse "Point" (18:1067) · 6.0x6.0 · @(21.4,54.7) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+              frame "Week 48 (current)" (18:1068) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+                ellipse "Point (current week)" (18:1069) · 10.0x10.0 · @(19.4,30.4) · bg=['#2563eb [color/chart/line]'] · stroke=['#ffffff [color/bg/surface]'] w=2.5 OUTSIDE
+        frame "X labels" (18:1032) · 327.0x16.0 · flex-row gap=0 pad=[0, 0, 0, 34.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+          text "X W43" (44:774) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="43" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "X W44" (44:771) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="44" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "X W45" (18:1037) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="45" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "X W46" (18:1038) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="46" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "X W47" (18:1039) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="47" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+          text "X W48" (18:1040) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Medium" · text="48" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+    instance "Best seller card" (42:752) · 361.0x420.0 · flex-col gap=12.0 pad=[16.0, 16.0, 16.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'FIXED'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Best seller card
+      text "Card title (h2)" (I42:752;42:172) · 76.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Best seller" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+      text "Subtitle" (I42:752;42:173) · 139.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="This week · by units sold" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+        text "Label" (I42:752;46:330;3:105) · 54.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="360° view" font=Lato/700/12.0/16.0 color=['#0f766e [color/text/info]']
+        text "Hint text" (I42:752;50:545;50:290) · 76.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Drag to rotate" font=Lato/700/12.0/16.0 color=['#ffffff [color/text/inverse]']
+      text "Product name" (I42:752;42:179) · 122.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Sky Hopper biplane" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+      text "Meta" (I42:752;42:180) · 169.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="TOY-2087 · 18 sold this week" font=Lato/400/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Label" (I42:752;42:212;3:96) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="In stock" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+    frame "Products card" (14:1035) · 361.0x398.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+      frame "Card header" (14:1036) · 359.0x122.0 · flex-col gap=12.0 pad=[16.0, 16.0, 16.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+        frame "Title group" (14:1037) · 327.0x42.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+          text "Products" (14:1038) · 327.0x24.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Heading/Card" · text="Products" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+          text "Needs attention first · tap to restock" (23:1159) · 327.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Needs attention first · tap to restock" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+        frame "Filter · segmented control" (23:1160) · 327.0x36.0 · flex-row gap=2.0 pad=[4.0, 4.0, 4.0, 4.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · radius=8.0 · bg=['#eeeef4 [color/bg/muted]']
+          instance "Segment" (23:1161) · 105.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=6.0 · bg=['#ffffff [color/bg/surface]'] · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card" · -> Selected=True
+            text "Label" (I23:1161;4:78) · 16.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="All" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+          instance "Segment" (23:1163) · 105.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=6.0 · -> Selected=False
+            text "Label" (I23:1163;4:80) · 59.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Low stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+          instance "Segment" (23:1165) · 105.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=6.0 · -> Selected=False
+            text "Label" (I23:1165;4:80) · 72.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Out of stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+      frame "List (role=list)" (14:1047) · 359.0x274.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 1.0, 'right': 0.0, 'bottom': 0.0, 'left': 0.0} INSIDE
+        instance "Item · BOK-2210" (14:1048) · 359.0x91.0 · flex-row gap=12.0 pad=[12.0, 12.0, 12.0, 16.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Default
+            text "Initial" (I14:1048;12:202;4:148) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="B" font=Lato/700/13.0/18.0 color=['#0f766e [color/text/info]']
+          text "Product name" (I14:1048;12:205) · 259.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Bedtime stories box set" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "Meta" (I14:1048;12:206) · 259.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="BOK-2210 · Books · €34.50" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "Label" (I14:1048;12:208;3:102) · 67.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Out of stock" font=Lato/700/12.0/16.0 color=['#b91c1c [color/text/danger]']
+        instance "Item · TOY-1042" (14:1070) · 359.0x91.0 · flex-row gap=12.0 pad=[12.0, 12.0, 12.0, 16.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Default
+            text "Initial" (I14:1070;12:202;4:146) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#1d4ed8 [color/text/accent]']
+          text "Product name" (I14:1070;12:205) · 259.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Rainbow stacking rings" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "Meta" (I14:1070;12:206) · 259.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="TOY-1042 · Toys · €18.95" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "Label" (I14:1070;12:208;3:99) · 54.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Low stock" font=Lato/700/12.0/16.0 color=['#b45309 [color/text/warning]']
+          text "Stock text" (I14:1070;12:211) · 51.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="4 in stock" font=Lato/400/12.0/16.0 color=['#b45309 [color/text/warning]']
+        instance "Item · TOY-2087" (63:1912) · 359.0x91.0 · flex-row gap=12.0 pad=[12.0, 12.0, 12.0, 16.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE · -> State=Default
+            text "Initial" (I63:1912;12:202;4:152) · 8.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="S" font=Lato/700/13.0/18.0 color=['#15803d [color/text/success]']
+          text "Product name" (I63:1912;12:205) · 259.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Sky Hopper biplane" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+          text "Meta" (I63:1912;12:206) · 259.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="TOY-2087 · Toys · €24.95" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+            text "Label" (I63:1912;12:208;3:96) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="In stock" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+          text "Stock text" (I63:1912;12:211) · 58.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="54 in stock" font=Lato/400/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+
+===== Chart · Line (auto layout) (18:936) =====
+frame "Chart · Line (auto layout)" (18:936) · 754.0x378.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+  frame "Plot row" (18:937) · 754.0x356.0 · flex-row gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+    frame "Y axis" (18:938) · 32.0x356.0 · size(h,v)=['FIXED', 'FILL']
+      text "Y 250" (18:949) · 32.0x16.0 · @(0.0,342.0) · textStyle="Caption/Regular" · text="250" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+      text "Y 350" (18:951) · 32.0x16.0 · @(0.0,171.0) · textStyle="Caption/Regular" · text="350" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+      text "Y 450" (18:953) · 32.0x16.0 · @(0.0,0.0) · textStyle="Caption/Regular" · text="450" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    frame "Lines" (18:939) · 714.0x356.0 · size(h,v)=['FILL', 'FILL']
+      rectangle "Grid 250" (18:950) · 714.0x1.0 · @(0.0,350.0) · bg=['#e2e2eb [color/chart/axis]']
+      rectangle "Grid 350" (18:952) · 714.0x1.0 · @(0.0,179.0) · bg=['#eeeef4 [color/chart/grid]']
+      rectangle "Grid 450" (18:954) · 714.0x1.0 · @(0.0,8.0) · bg=['#eeeef4 [color/chart/grid]']
+      frame "Area (decorative)" (18:955) · 714.0x356.0 · @(0.0,0.0)
+        vector "Vector" (18:956) · 595.0x277.0 · @(59.5,73.0) · bg=['#eff6ff [color/chart/area]']
+      frame "Line · units sold" (18:959) · 714.0x356.0 · @(0.0,0.0)
+        vector "Vector" (18:960) · 595.0x236.0 · @(59.5,73.0) · stroke=['#2563eb [color/chart/line]'] w=2.5 CENTER
+      frame "Average line (346)" (23:983) · 714.0x1.7 · @(0.0,185.7)
+        vector "Vector" (23:984) · 714.0x0.0 · @(0.0,1.0) · stroke=['#686880 [color/chart/average]'] w=1.5 CENTER · dash=[4.0, 3.0]
+      frame "Points (one column per week)" (18:961) · 714.0x356.0 · @(0.0,0.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED']
+        frame "Week 43" (44:324) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (44:325) · 6.0x6.0 · @(56.5,306.0) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 44" (44:321) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (44:322) · 6.0x6.0 · @(56.5,223.9) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 45" (18:970) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (18:971) · 6.0x6.0 · @(56.5,179.4) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 46" (18:972) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (18:973) · 6.0x6.0 · @(56.5,199.9) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 47" (18:974) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (18:975) · 6.0x6.0 · @(56.5,123.0) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 48 (current)" (18:976) · 119.0x356.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point (current week)" (18:977) · 10.0x10.0 · @(54.5,68.0) · bg=['#2563eb [color/chart/line]'] · stroke=['#ffffff [color/bg/surface]'] w=2.5 OUTSIDE
+          instance "Chart tooltip (hover/focus state on W48)" (18:978) · 141.0x52.0 · @(-67.0,6.0) · flex-col gap=2.0 pad=[8.0, 12.0, 8.0, 12.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#16161f [color/bg/inverse]'] · drop_shadow({'x': 0.0, 'y': 8.0},r=24.0,spread=-6.0) · drop_shadow({'x': 0.0, 'y': 2.0},r=6.0,spread=-2.0) · effectStyle="Elevation/Popover" · -> Chart tooltip
+            text "Title" (I18:978;5:187) · 117.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Week 48 · 23–29 Nov" font=Lato/400/12.0/16.0 color=['#8f8fa3 [color/text/disabled]']
+            text "Value" (I18:978;5:188) · 117.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="412 units sold · +8%" font=Lato/700/13.0/18.0 color=['#ffffff [color/text/inverse]']
+  frame "X labels" (18:940) · 754.0x16.0 · flex-row gap=0 pad=[0, 0, 0, 40.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+    text "X W43" (44:326) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W43" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W44" (44:323) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W44" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W45" (18:945) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W45" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W46" (18:946) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W46" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W47" (18:947) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="W47" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W48" (18:948) · 119.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Medium" · text="W48 · this week" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+
+===== Chart · Line (auto layout) (18:1028) =====
+frame "Chart · Line (auto layout)" (18:1028) · 327.0x180.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FIXED']
+  frame "Plot row" (18:1029) · 327.0x158.0 · flex-row gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+    frame "Y axis" (18:1030) · 26.0x158.0 · size(h,v)=['FIXED', 'FILL']
+      text "Y 250" (18:1041) · 26.0x16.0 · @(0.0,144.0) · textStyle="Caption/Regular" · text="250" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+      text "Y 350" (18:1043) · 26.0x16.0 · @(0.0,72.0) · textStyle="Caption/Regular" · text="350" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+      text "Y 450" (18:1045) · 26.0x16.0 · @(0.0,0.0) · textStyle="Caption/Regular" · text="450" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    frame "Lines" (18:1031) · 293.0x158.0 · size(h,v)=['FILL', 'FILL']
+      rectangle "Grid 250" (18:1042) · 293.0x1.0 · @(0.0,152.0) · bg=['#e2e2eb [color/chart/axis]']
+      rectangle "Grid 350" (18:1044) · 293.0x1.0 · @(0.0,80.0) · bg=['#eeeef4 [color/chart/grid]']
+      rectangle "Grid 450" (18:1046) · 293.0x1.0 · @(0.0,8.0) · bg=['#eeeef4 [color/chart/grid]']
+      frame "Area (decorative)" (18:1047) · 293.0x158.0 · @(0.0,0.0)
+        vector "Vector" (18:1048) · 244.2x116.6 · @(24.4,35.4) · bg=['#eff6ff [color/chart/area]']
+      frame "Line · units sold" (18:1051) · 293.0x158.0 · @(0.0,0.0)
+        vector "Vector" (18:1052) · 244.2x99.4 · @(24.4,35.4) · stroke=['#2563eb [color/chart/line]'] w=2.5 CENTER
+      frame "Average line (346)" (23:1174) · 293.0x2.0 · @(0.0,82.2)
+        vector "Vector" (23:1175) · 293.0x0.0 · @(0.0,1.0) · stroke=['#686880 [color/chart/average]'] w=1.5 CENTER · dash=[4.0, 3.0]
+      frame "Points (one column per week)" (18:1053) · 293.0x158.0 · @(0.0,0.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED']
+        frame "Week 43" (44:772) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (44:773) · 6.0x6.0 · @(21.4,131.7) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 44" (44:769) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (44:770) · 6.0x6.0 · @(21.4,97.2) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 45" (18:1062) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (18:1063) · 6.0x6.0 · @(21.4,78.4) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 46" (18:1064) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (18:1065) · 6.0x6.0 · @(21.4,87.1) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 47" (18:1066) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point" (18:1067) · 6.0x6.0 · @(21.4,54.7) · bg=['#ffffff [color/bg/surface]'] · stroke=['#2563eb [color/chart/line]'] w=2.0 INSIDE
+        frame "Week 48 (current)" (18:1068) · 48.8x158.0 · size(h,v)=['FILL', 'FILL']
+          ellipse "Point (current week)" (18:1069) · 10.0x10.0 · @(19.4,30.4) · bg=['#2563eb [color/chart/line]'] · stroke=['#ffffff [color/bg/surface]'] w=2.5 OUTSIDE
+  frame "X labels" (18:1032) · 327.0x16.0 · flex-row gap=0 pad=[0, 0, 0, 34.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+    text "X W43" (44:774) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="43" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W44" (44:771) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="44" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W45" (18:1037) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="45" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W46" (18:1038) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="46" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W47" (18:1039) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="47" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    text "X W48" (18:1040) · 48.8x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Medium" · text="48" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+
+===== Legend (23:969) =====
+frame "Legend" (23:969) · 210.0x18.0 · flex-row gap=16.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+  frame "Legend · Units sold" (23:970) · 80.0x18.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+    frame "Swatch" (23:971) · 16.0x4.0 · size(h,v)=['FIXED', 'FIXED']
+      vector "Vector" (23:972) · 14.0x0.0 · @(1.0,2.0) · stroke=['#2563eb [color/chart/line]'] w=2.5 CENTER
+    text "Units sold" (23:973) · 58.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Units sold" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+  frame "Legend · 6-week average" (23:974) · 114.0x18.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+    frame "Swatch" (23:975) · 16.0x4.0 · size(h,v)=['FIXED', 'FIXED']
+      vector "Vector" (23:976) · 14.0x0.0 · @(1.0,2.0) · stroke=['#686880 [color/chart/average]'] w=1.5 CENTER · dash=[3.0, 2.0]
+    text "6-week average" (23:977) · 92.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="6-week average" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']

@@ -1,0 +1,17 @@
+/* On bg/surface, where these components sit in the app: bg/hover is the same colour as
+   bg/page, so hover states would be invisible on the page background. */
+.grid {
+  display: grid;
+  width: max-content;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-surface);
+  gap: var(--space-4) var(--space-6);
+  align-items: center;
+}
+
+.heading {
+  color: var(--color-text-tertiary);
+  font: var(--type-caption-medium);
+}

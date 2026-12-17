@@ -1,0 +1,65 @@
+/* Figma "Button" (3:74): height 36, padding-x 16, gap 8, radius/md, Body/Medium. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  height: var(--size-control);
+  padding: 0 var(--space-4);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font: var(--type-body-medium);
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-fast) var(--ease-in),
+    border-color var(--duration-fast) var(--ease-in);
+}
+
+/* Pressed (DECISIONS D6): no darker token exists for primary and ghost, so the
+   press snaps to the hover colour instantly (no transition) to feel distinct. */
+.button:active:not(:disabled) {
+  transition: none;
+}
+
+/* Disabled: 45% opacity, not focusable (native disabled). */
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ── Primary ── */
+.primary {
+  background: var(--color-bg-accent);
+  color: var(--color-text-on-accent);
+}
+
+.primary:hover:not(:disabled),
+.primary:active:not(:disabled) {
+  background: var(--color-bg-accent-hover);
+}
+
+/* ── Secondary ── */
+.secondary {
+  background: var(--color-bg-surface);
+  border-color: var(--color-border-strong);
+  color: var(--color-text-primary);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--color-bg-hover);
+}
+
+.secondary:active:not(:disabled) {
+  background: var(--color-bg-muted);
+}
+
+/* ── Ghost ── */
+.ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+}
+
+.ghost:hover:not(:disabled),
+.ghost:active:not(:disabled) {
+  background: var(--color-bg-muted);
+}

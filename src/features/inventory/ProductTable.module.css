@@ -1,0 +1,161 @@
+/* Figma table (6:322) and "Product row" (5:148).
+   Cells are separated by a 16px gap (cell padding-right); rows have padding 20 left, 8 right. */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.table th,
+.table td {
+  padding: 0 var(--space-4) 0 0;
+  vertical-align: middle;
+}
+
+.table th:first-child,
+.table td:first-child {
+  padding-left: var(--space-5);
+}
+
+.table th:last-child,
+.table td:last-child {
+  padding-right: var(--space-2);
+}
+
+/* Fixed column widths from Figma, each plus the 16px gap. Product takes the rest. */
+.colCategory {
+  width: calc(140px + var(--space-4));
+}
+
+.colAge {
+  width: calc(110px + var(--space-4));
+}
+
+.colStock,
+.colPrice {
+  width: calc(100px + var(--space-4));
+}
+
+.colStatus {
+  width: calc(150px + var(--space-4));
+}
+
+.colOpen {
+  width: calc(40px + var(--space-2));
+}
+
+/* Header row: bg/subtle, 1px border top and bottom. */
+.headerRow {
+  border-block: 1px solid var(--color-border-default);
+  background: var(--color-bg-subtle);
+}
+
+/* ── Rows ─────────────────────────────────────────────────────────────── */
+.row {
+  position: relative;
+  height: var(--size-row);
+  border-bottom: 1px solid var(--color-border-default);
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  font: var(--type-body);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-in);
+}
+
+.row:hover {
+  background: var(--color-bg-hover);
+}
+
+/* Pressed (DECISIONS D6): one step darker than hover. */
+.row:active {
+  background: var(--color-bg-muted);
+  transition: none;
+}
+
+/* Selected: bg/selected + 3px border/accent bar on the left edge. */
+.selected,
+.selected:hover {
+  background: var(--color-bg-selected);
+}
+
+.selected td:first-child {
+  box-shadow: inset 3px 0 0 var(--color-border-accent);
+}
+
+/* Focus ring on the whole row. Drawn inside: the card clips anything outside it. */
+.row:has(.rowButton:focus-visible) {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: calc(-1 * var(--focus-ring-width));
+}
+
+.productCell {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.nameGroup {
+  min-width: 0;
+}
+
+/* The product name is the row's button; ::after stretches its hit area over the row. */
+.rowButton {
+  display: block;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: inherit;
+}
+
+.rowButton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.rowButton:focus-visible {
+  outline: none;
+}
+
+.sku {
+  color: var(--color-text-tertiary);
+}
+
+.secondary {
+  color: var(--color-text-secondary);
+}
+
+.numeric {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* Stock number: text/danger at 0, text/warning + alert icon when low. */
+.stock {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+}
+
+.out-of-stock {
+  color: var(--color-text-danger);
+}
+
+.low-stock {
+  color: var(--color-text-warning);
+}
+
+.chevronCell {
+  text-align: center;
+}
+
+.chevron {
+  color: var(--color-icon-secondary);
+  vertical-align: middle;
+}

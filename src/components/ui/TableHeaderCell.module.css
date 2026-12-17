@@ -1,0 +1,25 @@
+.cell {
+  height: 40px; /* header cell height from Figma 4:144 */
+  color: var(--color-text-tertiary);
+  font: var(--type-caption-medium);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.content {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.right {
+  text-align: right;
+}
+
+.sorted {
+  color: var(--color-text-primary);
+}
+
+.sortIcon {
+  color: var(--color-icon-primary);
+}

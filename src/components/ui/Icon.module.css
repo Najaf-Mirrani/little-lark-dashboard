@@ -1,0 +1,12 @@
+.icon {
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75px; /* Figma icon set: 1.75 stroke at every size */
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icon path {
+  vector-effect: non-scaling-stroke;
+}

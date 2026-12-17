@@ -1,0 +1,39 @@
+/* Figma "Product thumbnail" (4:153): radius/md, Small/Medium initial. */
+.thumbnail {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  font: var(--type-small-medium);
+}
+
+.md {
+  width: 32px;
+  height: 32px;
+}
+
+.lg {
+  width: 44px; /* side panel header (Figma 7:168) */
+  height: 44px;
+}
+
+.blue {
+  background: var(--color-bg-accent-subtle);
+  color: var(--color-text-accent);
+}
+
+.teal {
+  background: var(--color-bg-info-subtle);
+  color: var(--color-text-info);
+}
+
+.amber {
+  background: var(--color-bg-warning-subtle);
+  color: var(--color-text-warning);
+}
+
+.green {
+  background: var(--color-bg-success-subtle);
+  color: var(--color-text-success);
+}

@@ -1,0 +1,428 @@
+# Figma component specs (generated from the Figma REST API, file 7LZl511BiE5OcsI7scXkf8, 2026-12-17)
+# Format: type "name" (nodeId) · WxH · layout · fills [token] · strokes · effects · text style
+
+===== Sidebar (5:189) =====
+DESCRIPTION: App navigation. 232 wide, full height minus 12px inset, radius/xl, 1px border. Active link = current page. Inventory count = number of low-stock products.
+component "Sidebar" (5:189) · 232.0x876.0 · flex-col gap=2.0 pad=[16.0, 12.0, 16.0, 12.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED'] · radius=16.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE
+  frame "Brand" (5:190) · 206.0x60.0 · flex-row gap=12.0 pad=[0, 0, 20.0, 8.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+    frame "Logo" (5:191) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffd54a [color/bg/highlight]']
+      instance "Icon/smile" (5:192) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/smile
+    frame "Store" (5:198) · 102.0x40.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG']
+      text "Little Lark" (5:199) · 76.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Little Lark" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+      text "Kids store · Utrecht" (5:200) · 102.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Kids store · Utrecht" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+  frame "Section label" (23:248) · 206.0x30.0 · flex-col gap=0 pad=[8.0, 0, 6.0, 12.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+    text "Store" (23:249) · 38.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Overline" · text="Store" font=Lato/700/11.0/16.0 ls=0.6599999999999999 case=UPPER color=['#686880 [color/text/tertiary]']
+  instance "Nav · Overview" (5:203) · 206.0x36.0 · flex-row gap=12.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · -> State=Default
+    instance "Icon/layout-dashboard" (I5:203;3:113) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/layout-dashboard
+    text "Label" (I5:203;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Overview" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+    frame "Count" (I5:203;3:120) · 20.0x18.0 · flex-row gap=0 pad=[2.0, 6.0, 2.0, 6.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=999.0 · bg=['#eeeef4 [color/bg/muted]'] · HIDDEN
+      text "Count label" (I5:203;3:121) · 0.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+  instance "Nav · Inventory" (5:218) · 206.0x36.0 · flex-row gap=12.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · bg=['#eff6ff [color/bg/selected]'] · -> State=Active
+    instance "Icon" (I5:218;3:133) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/package
+    text "Label" (I5:218;3:139) · 121.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Inventory" font=Lato/700/14.0/20.0 color=['#1d4ed8 [color/text/accent]']
+    frame "Count" (I5:218;3:140) · 19.0x20.0 · flex-row gap=0 pad=[2.0, 6.0, 2.0, 6.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=999.0 · bg=['#ffffff [color/bg/surface]']
+      text "Count label" (I5:218;3:141) · 7.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="7" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+  instance "Nav · Orders" (5:233) · 206.0x36.0 · flex-row gap=12.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · -> State=Default
+    instance "Icon" (I5:233;3:113) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/shopping-bag
+    text "Label" (I5:233;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Orders" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+    frame "Count" (I5:233;3:120) · 20.0x18.0 · flex-row gap=0 pad=[2.0, 6.0, 2.0, 6.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=999.0 · bg=['#eeeef4 [color/bg/muted]'] · HIDDEN
+      text "Count label" (I5:233;3:121) · 0.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+  frame "Spacer" (5:293) · 206.0x545.0 · size(h,v)=['FILL', 'FILL']
+  instance "Nav · Settings" (5:294) · 206.0x36.0 · flex-row gap=12.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · -> State=Default
+    instance "Icon" (I5:294;3:113) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/settings
+    text "Label" (I5:294;3:119) · 152.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Settings" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+    frame "Count" (I5:294;3:120) · 20.0x18.0 · flex-row gap=0 pad=[2.0, 6.0, 2.0, 6.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=999.0 · bg=['#eeeef4 [color/bg/muted]'] · HIDDEN
+      text "Count label" (I5:294;3:121) · 7.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="3" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+  frame "Account" (23:311) · 206.0x49.0 · flex-row gap=12.0 pad=[12.0, 8.0, 0, 8.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 1.0, 'right': 0.0, 'bottom': 0.0, 'left': 0.0} INSIDE
+    instance "Avatar" (23:312) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=999.0 · bg=['#eff6ff [color/bg/accent-subtle]'] · -> Avatar
+      text "Initials" (I23:312;3:111) · 16.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="RK" font=Lato/700/12.0/16.0 color=['#1d4ed8 [color/text/accent]']
+    frame "Name" (23:314) · 116.0x36.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      text "Rosa Kramer" (23:315) · 80.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Rosa Kramer" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+      text "Store manager" (23:316) · 77.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Store manager" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    instance "Account menu" (23:317) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/more-horizontal
+
+===== Nav item (3:142) =====
+DESCRIPTION: Link in the sidebar. 208×36, padding-x 12, gap 12, radius/md. Active = current page (aria-current="page"). Count is optional, e.g. number of low-stock items.
+component_set "Nav item" (3:142) · 700.0x136.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "State=Default" (3:112) · 208.0x36.0 · flex-row gap=12.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0
+    instance "Icon" (3:113) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/layout-dashboard
+    text "Label" (3:119) · 154.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Overview" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+    frame "Count" (3:120) · 20.0x18.0 · flex-row gap=0 pad=[2.0, 6.0, 2.0, 6.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=999.0 · bg=['#eeeef4 [color/bg/muted]'] · HIDDEN
+      text "Count label" (3:121) · 7.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="3" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+  --- variant State=Hover (3:122) differs:
+  component "State=Hover" (3:122) · 208.0x36.0 · flex-row gap=12.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#f6f6fa [color/bg/hover]']
+    text "Label" (3:129) · 154.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Overview" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+  --- variant State=Active (3:132) differs:
+  component "State=Active" (3:132) · 208.0x36.0 · flex-row gap=12.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#eff6ff [color/bg/selected]']
+    text "Label" (3:139) · 154.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Overview" font=Lato/700/14.0/20.0 color=['#1d4ed8 [color/text/accent]']
+    frame "Count" (3:140) · 20.0x18.0 · flex-row gap=0 pad=[2.0, 6.0, 2.0, 6.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=999.0 · bg=['#ffffff [color/bg/surface]'] · HIDDEN
+
+===== Button (3:74) =====
+DESCRIPTION: Actions. Height 36, padding-x 16, gap 8, radius/md, label Body/Medium.
+Primary: one per view (main action). Secondary: other actions. Ghost: low-emphasis.
+States: Hover changes background (duration/fast). Focus-visible: 2px border/focus ring outside. Disabled: 45% opacity, not focusable. Loading: label stays, icon becomes a spinner, button disabled.
+component_set "Button" (3:74) · 600.0x136.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "Variant=Primary, State=Default" (3:2) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#2563eb [color/bg/accent]']
+    instance "Icon" (3:3) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/plus · HIDDEN
+    text "Label" (3:7) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#ffffff [color/text/on-accent]']
+  --- variant Variant=Primary, State=Hover (3:8) differs:
+  component "Variant=Primary, State=Hover" (3:8) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#1d4ed8 [color/bg/accent-hover]']
+  --- variant Variant=Primary, State=Focus (3:14) differs:
+  component "Variant=Primary, State=Focus" (3:14) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#2563eb [color/bg/accent]'] · stroke=['#3b82f6 [color/border/focus]'] w=2.0 OUTSIDE
+  --- variant Variant=Primary, State=Disabled (3:20) differs:
+  component "Variant=Primary, State=Disabled" (3:20) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#2563eb [color/bg/accent]'] · opacity=0.44999998807907104
+  --- variant Variant=Secondary, State=Default (3:26) differs:
+  component "Variant=Secondary, State=Default" (3:26) · 77.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#cbcbd8 [color/border/strong]'] w=1.0 INSIDE
+    text "Label" (3:31) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+  --- variant Variant=Secondary, State=Hover (3:32) differs:
+  component "Variant=Secondary, State=Hover" (3:32) · 77.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#f6f6fa [color/bg/hover]'] · stroke=['#cbcbd8 [color/border/strong]'] w=1.0 INSIDE
+    text "Label" (3:37) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+  --- variant Variant=Secondary, State=Focus (3:38) differs:
+  component "Variant=Secondary, State=Focus" (3:38) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#3b82f6 [color/border/focus]'] w=2.0 OUTSIDE
+    text "Label" (3:43) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+  --- variant Variant=Secondary, State=Disabled (3:44) differs:
+  component "Variant=Secondary, State=Disabled" (3:44) · 77.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#cbcbd8 [color/border/strong]'] w=1.0 INSIDE · opacity=0.44999998807907104
+    text "Label" (3:49) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+  --- variant Variant=Ghost, State=Default (3:50) differs:
+  component "Variant=Ghost, State=Default" (3:50) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0
+    text "Label" (3:55) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+  --- variant Variant=Ghost, State=Hover (3:56) differs:
+  component "Variant=Ghost, State=Hover" (3:56) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#eeeef4 [color/bg/muted]']
+    text "Label" (3:61) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+  --- variant Variant=Ghost, State=Focus (3:62) differs:
+  component "Variant=Ghost, State=Focus" (3:62) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · stroke=['#3b82f6 [color/border/focus]'] w=2.0 OUTSIDE
+    text "Label" (3:67) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+  --- variant Variant=Ghost, State=Disabled (3:68) differs:
+  component "Variant=Ghost, State=Disabled" (3:68) · 75.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · opacity=0.44999998807907104
+    text "Label" (3:73) · 43.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Button" font=Lato/700/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+
+===== Icon button (3:93) =====
+DESCRIPTION: Square 36×36 button with one icon (18px). Always needs an accessible name, e.g. “Notifications, 3 unread”. The badge dot is decorative; the count goes in the name.
+component_set "Icon button" (3:93) · 220.0x84.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "State=Default" (3:75) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE
+    instance "Icon" (3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/bell
+    ellipse "Badge" (3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+  --- variant State=Hover (3:81) differs:
+  component "State=Hover" (3:81) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#f6f6fa [color/bg/hover]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE
+  --- variant State=Focus (3:87) differs:
+  component "State=Focus" (3:87) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#3b82f6 [color/border/focus]'] w=2.0 OUTSIDE
+
+===== Badge (3:109) =====
+DESCRIPTION: Status tag. Stock tones show a 3-bar stock meter (3 = in stock, 1 = low, 0 = out). Info and Neutral show an icon instead. Radius sm, 22 high.
+component_set "Badge" (3:109) · 600.0x70.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "Tone=Success" (3:94) · 67.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#ecfdf3 [color/bg/success-subtle]']
+    frame "Stock meter" (48:932) · 13.0x10.0 · flex-row gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MAX · size(h,v)=['HUG', 'HUG']
+      rectangle "Bar (filled)" (48:933) · 3.0x6.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+      rectangle "Bar (filled)" (48:934) · 3.0x8.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+      rectangle "Bar (filled)" (48:935) · 3.0x10.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+    text "Label" (3:96) · 34.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Status" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+  --- variant Tone=Warning (3:97) differs:
+  component "Tone=Warning" (3:97) · 67.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#fff7e6 [color/bg/warning-subtle]']
+      rectangle "Bar (filled)" (48:937) · 3.0x6.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#f59e0b [color/status/warning]']
+      rectangle "Bar (empty)" (48:938) · 3.0x8.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#f59e0b [color/status/warning]'] · opacity=0.3
+      rectangle "Bar (empty)" (48:939) · 3.0x10.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#f59e0b [color/status/warning]'] · opacity=0.3
+    text "Label" (3:99) · 34.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Status" font=Lato/700/12.0/16.0 color=['#b45309 [color/text/warning]']
+  --- variant Tone=Danger (3:100) differs:
+  component "Tone=Danger" (3:100) · 67.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#fef2f2 [color/bg/danger-subtle]']
+      rectangle "Bar (empty)" (48:941) · 3.0x6.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#dc2626 [color/status/danger]'] · opacity=0.3
+      rectangle "Bar (empty)" (48:942) · 3.0x8.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#dc2626 [color/status/danger]'] · opacity=0.3
+      rectangle "Bar (empty)" (48:943) · 3.0x10.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#dc2626 [color/status/danger]'] · opacity=0.3
+    text "Label" (3:102) · 34.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Status" font=Lato/700/12.0/16.0 color=['#b91c1c [color/text/danger]']
+  --- variant Tone=Info (3:103) differs:
+  component "Tone=Info" (3:103) · 68.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#ccfbf1 [color/bg/info-subtle]']
+    instance "Icon" (48:944) · 14.0x14.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-3d
+    text "Label" (3:105) · 34.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Status" font=Lato/700/12.0/16.0 color=['#0f766e [color/text/info]']
+  --- variant Tone=Neutral (3:106) differs:
+  component "Tone=Neutral" (3:106) · 68.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#eeeef4 [color/bg/muted]']
+    instance "Icon" (48:949) · 14.0x14.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-3d
+    text "Label" (3:108) · 34.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Status" font=Lato/700/12.0/16.0 color=['#4c4c62 [color/text/secondary]']
+
+===== Avatar (3:110) =====
+DESCRIPTION: 32px circle with initials. Decorative next to a visible name; on its own it needs an accessible name.
+component "Avatar" (3:110) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=999.0 · bg=['#eff6ff [color/bg/accent-subtle]']
+  text "Initials" (3:111) · 16.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="RK" font=Lato/700/12.0/16.0 color=['#1d4ed8 [color/text/accent]']
+
+===== Select (4:76) =====
+DESCRIPTION: Select trigger (height 36). A native select element is fine. The open menu uses Elevation/Popover and is not part of this assignment.
+component_set "Select" (4:76) · 600.0x84.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "State=Default" (4:43) · 155.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#8f8fa3 [color/border/control]'] w=1.0 INSIDE
+    instance "Icon" (4:44) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/calendar
+    text "Value" (4:50) · 81.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Last 6 weeks" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+    instance "Icon/chevron-down" (4:51) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/chevron-down
+  --- variant State=Hover (4:54) differs:
+  component "State=Hover" (4:54) · 155.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#f6f6fa [color/bg/hover]'] · stroke=['#8f8fa3 [color/border/control]'] w=1.0 INSIDE
+  --- variant State=Focus (4:65) differs:
+  component "State=Focus" (4:65) · 157.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#3b82f6 [color/border/focus]'] w=2.0 INSIDE
+
+===== Segment (4:81) =====
+DESCRIPTION: One option of a segmented control. Container: bg/muted, padding 3, radius/md, gap 2. Behaves as a radio group: arrow keys move the selection.
+component_set "Segment" (4:81) · 260.0x76.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "Selected=True" (4:77) · 55.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#ffffff [color/bg/surface]'] · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+    text "Label" (4:78) · 31.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Units" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+  --- variant Selected=False (4:79) differs:
+  component "Selected=False" (4:79) · 55.0x28.0 · flex-row gap=0 pad=[0, 12.0, 0, 12.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0
+    text "Label" (4:80) · 31.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Units" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+
+===== Input field (4:106) =====
+DESCRIPTION: Text or number input with label, optional unit suffix and helper text. Control 36px high, radius/md, 1px border/control (3.2:1). Focus: 2px border/focus. Error: 2px border/danger, helper turns into the error message (text/danger) and is linked to the input. Disabled: bg/muted, text/disabled.
+component_set "Input field" (4:106) · 1520.0x232.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "State=Default" (4:82) · 360.0x84.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG']
+    text "Label" (4:83) · 31.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Label" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+    frame "Control" (4:84) · 360.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#8f8fa3 [color/border/control]'] w=1.0 INSIDE
+      text "Value" (4:85) · 295.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Regular" · text="Value" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+      text "Suffix" (4:86) · 31.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="units" font=Lato/400/14.0/20.0 color=['#686880 [color/text/tertiary]']
+    text "Helper" (4:87) · 360.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Helper text" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+  --- variant State=Focus (4:88) differs:
+  component "State=Focus" (4:88) · 360.0x84.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG']
+    frame "Control" (4:90) · 360.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#3b82f6 [color/border/focus]'] w=2.0 INSIDE
+      text "Value" (4:91) · 293.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Regular" · text="Value" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+  --- variant State=Error (4:94) differs:
+  component "State=Error" (4:94) · 360.0x84.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG']
+    frame "Control" (4:96) · 360.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#dc2626 [color/border/danger]'] w=2.0 INSIDE
+      text "Value" (4:97) · 293.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Regular" · text="Value" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+    text "Helper" (4:99) · 360.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Helper text" font=Lato/400/13.0/18.0 color=['#b91c1c [color/text/danger]']
+  --- variant State=Disabled (4:100) differs:
+  component "State=Disabled" (4:100) · 360.0x84.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG']
+    frame "Control" (4:102) · 360.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · bg=['#eeeef4 [color/bg/muted]'] · stroke=['#8f8fa3 [color/border/control]'] w=1.0 INSIDE
+      text "Value" (4:103) · 295.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Regular" · text="Value" font=Lato/400/14.0/20.0 color=['#8f8fa3 [color/text/disabled]']
+
+===== Table header cell (4:144) =====
+DESCRIPTION: Column header. Height 40, Caption/Medium, text/tertiary. Numbers are right-aligned (Align=Right). Sorted column: label in text/primary + sort icon, aria-sort on the th.
+component_set "Table header cell" (4:144) · 640.0x88.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "Align=Left, Sorted=No" (4:112) · 120.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+    text "Label" (4:113) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Column" font=Lato/700/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    instance "Sort icon" (4:114) · 14.0x14.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/arrow-up-down · HIDDEN
+  --- variant Align=Left, Sorted=Yes (4:120) differs:
+  component "Align=Left, Sorted=Yes" (4:120) · 120.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+    text "Label" (4:121) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Column" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+    instance "Sort icon" (4:122) · 14.0x14.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/arrow-up-down
+  --- variant Align=Right, Sorted=No (4:128) differs:
+  component "Align=Right, Sorted=No" (4:128) · 120.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MAX cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+  --- variant Align=Right, Sorted=Yes (4:136) differs:
+  component "Align=Right, Sorted=Yes" (4:136) · 120.0x40.0 · flex-row gap=4.0 pad=[0, 0, 0, 0] main=MAX cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+    text "Label" (4:137) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Column" font=Lato/700/12.0/16.0 color=['#16161f [color/text/primary]']
+    instance "Sort icon" (4:138) · 14.0x14.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/arrow-up-down
+
+===== Product thumbnail (4:153) =====
+DESCRIPTION: Placeholder for a product photo: first letter of the product name on a tone per category (Toys = Blue, Books = Teal, Clothing = Amber, Baby care = Green). Decorative.
+component_set "Product thumbnail" (4:153) · 300.0x80.0 · flex-row gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=5.0
+  component "Tone=Blue" (4:145) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#eff6ff [color/bg/accent-subtle]']
+    text "Initial" (4:146) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#1d4ed8 [color/text/accent]']
+  --- variant Tone=Teal (4:147) differs:
+  component "Tone=Teal" (4:147) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ccfbf1 [color/bg/info-subtle]']
+    text "Initial" (4:148) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#0f766e [color/text/info]']
+  --- variant Tone=Amber (4:149) differs:
+  component "Tone=Amber" (4:149) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#fff7e6 [color/bg/warning-subtle]']
+    text "Initial" (4:150) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#b45309 [color/text/warning]']
+  --- variant Tone=Green (4:151) differs:
+  component "Tone=Green" (4:151) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ecfdf3 [color/bg/success-subtle]']
+    text "Initial" (4:152) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#15803d [color/text/success]']
+
+===== Product row (5:148) =====
+DESCRIPTION: One product in the inventory table. Height 52, padding-left 20, cell gap 16, 1px bottom border.
+Columns: Product (fills) · Category 140 · Age 110 · Stock 100 right · Price 100 right · Status 150 · chevron 40.
+The whole row opens the side panel. Hover → bg/hover. Selected → bg/selected + 3px border/accent bar.
+component_set "Product row" (5:148) · 1180.0x236.0 · flex-col gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=5.0
+  component "State=Default" (5:63) · 1132.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+    frame "Cell · Product" (5:64) · 368.0x36.0 · flex-row gap=12.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+      instance "Thumbnail" (5:65) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#eff6ff [color/bg/accent-subtle]'] · -> Tone=Blue
+        text "Initial" (I5:65;4:146) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#1d4ed8 [color/text/accent]']
+      frame "Name + SKU" (5:67) · 324.0x36.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+        text "Product name" (5:68) · 324.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Rainbow stacking rings" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+        text "SKU" (5:69) · 81.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="SKU TOY-1042" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    frame "Cell · Category" (23:236) · 140.0x52.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+      text "Category" (23:237) · 28.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="Toys" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+    frame "Cell · Age" (23:238) · 110.0x52.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+      text "Age" (23:239) · 83.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="6–18 months" font=Lato/400/14.0/20.0 color=['#4c4c62 [color/text/secondary]']
+    frame "Cell · Stock" (5:74) · 100.0x52.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MAX cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+      instance "Low stock icon" (5:75) · 14.0x14.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/alert-triangle · HIDDEN
+      text "Stock" (5:80) · 17.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="42" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+    frame "Cell · Price" (5:81) · 100.0x52.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MAX cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+      text "Price" (5:82) · 44.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="€18.95" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+    frame "Cell · Status" (5:83) · 150.0x52.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+      instance "Status badge" (5:84) · 75.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#ecfdf3 [color/bg/success-subtle]'] · -> Tone=Success
+        frame "Stock meter" (I5:84;48:932) · 13.0x10.0 · flex-row gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MAX · size(h,v)=['HUG', 'HUG']
+          rectangle "Bar (filled)" (I5:84;48:933) · 3.0x6.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+          rectangle "Bar (filled)" (I5:84;48:934) · 3.0x8.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+          rectangle "Bar (filled)" (I5:84;48:935) · 3.0x10.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+        text "Label" (I5:84;3:96) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="In stock" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+    frame "Cell · Open" (5:87) · 40.0x52.0 · flex-row gap=6.0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED']
+      instance "Chevron (decorative)" (5:88) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/chevron-right
+  --- variant State=Hover (5:91) differs:
+  component "State=Hover" (5:91) · 1132.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · bg=['#f6f6fa [color/bg/hover]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+  --- variant State=Selected (5:119) differs:
+  component "State=Selected" (5:119) · 1132.0x52.0 · flex-row gap=16.0 pad=[0, 8.0, 0, 20.0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · bg=['#eff6ff [color/bg/selected]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+    rectangle "Selected indicator" (5:147) · 3.0x52.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#2563eb [color/border/accent]']
+
+===== Product list item (12:230) =====
+DESCRIPTION: Mobile replacement for the Product row (below 1280px). Fluid width; works down to 320px. Layout: thumbnail · name (max 2 lines) / meta (SKU · category · price) / status badge + stock text · chevron. The whole item is one tap target and opens the Restock side panel (full width on mobile). Stock text: text/warning when low, hidden when out of stock (the badge says it).
+component_set "Product list item" (12:230) · 406.0x246.0 · flex-col gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=5.0
+  component "State=Default" (12:201) · 358.0x91.0 · flex-row gap=12.0 pad=[12.0, 12.0, 12.0, 16.0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'HUG'] · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+    instance "Thumbnail" (12:202) · 32.0x32.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#eff6ff [color/bg/accent-subtle]'] · -> Tone=Blue
+      text "Initial" (I12:202;4:146) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#1d4ed8 [color/text/accent]']
+    frame "Name + meta" (12:204) · 258.0x66.0 · flex-col gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      text "Product name" (12:205) · 258.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Rainbow stacking rings" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+      text "Meta" (12:206) · 258.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="TOY-1042 · Toys · €18.95" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+      frame "Status + stock" (12:207) · 146.0x26.0 · flex-row gap=8.0 pad=[4.0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG']
+        instance "Status badge" (12:208) · 87.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#fff7e6 [color/bg/warning-subtle]'] · -> Tone=Warning
+          frame "Stock meter" (I12:208;48:936) · 13.0x10.0 · flex-row gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MAX · size(h,v)=['HUG', 'HUG']
+            rectangle "Bar (filled)" (I12:208;48:937) · 3.0x6.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#f59e0b [color/status/warning]']
+            rectangle "Bar (empty)" (I12:208;48:938) · 3.0x8.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#f59e0b [color/status/warning]'] · opacity=0.3
+            rectangle "Bar (empty)" (I12:208;48:939) · 3.0x10.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#f59e0b [color/status/warning]'] · opacity=0.3
+          text "Label" (I12:208;3:99) · 54.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Low stock" font=Lato/700/12.0/16.0 color=['#b45309 [color/text/warning]']
+        text "Stock text" (12:211) · 51.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="4 in stock" font=Lato/400/12.0/16.0 color=['#b45309 [color/text/warning]']
+    instance "Chevron (decorative)" (12:212) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/chevron-right
+  --- variant State=Selected (12:215) differs:
+  component "State=Selected" (12:215) · 358.0x91.0 · flex-row gap=12.0 pad=[12.0, 12.0, 12.0, 16.0] main=MIN cross=CENTER · size(h,v)=['FIXED', 'HUG'] · bg=['#eff6ff [color/bg/selected]'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+    rectangle "Selected indicator" (12:229) · 3.0x88.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#2563eb [color/border/accent]']
+
+===== KPI card (5:185) =====
+DESCRIPTION: Summary number. Padding 16/20, gap 8, radius/lg, Elevation/Card. Tone only changes the icon tile (Accent = neutral info, Warning = needs attention soon, Danger = needs action now). Value uses tabular figures.
+component_set "KPI card" (5:185) · 308.0x476.0 · flex-col gap=16.0 pad=[24.0, 24.0, 24.0, 24.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=5.0
+  component "Tone=Accent" (5:149) · 260.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+    frame "Header" (5:150) · 218.0x28.0 · flex-row gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+      frame "Icon tile" (5:151) · 28.0x28.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#eff6ff [color/bg/accent-subtle]']
+        instance "Icon" (5:152) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/package
+      text "Label" (5:158) · 182.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Medium" · text="Label" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+    text "Value" (5:159) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="0" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+    text "Caption" (5:160) · 218.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Caption" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+  --- variant Tone=Warning (5:161) differs:
+  component "Tone=Warning" (5:161) · 260.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+      frame "Icon tile" (5:163) · 28.0x28.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#fff7e6 [color/bg/warning-subtle]']
+  --- variant Tone=Danger (5:173) differs:
+  component "Tone=Danger" (5:173) · 260.0x132.0 · flex-col gap=8.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'HUG'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+      frame "Icon tile" (5:175) · 28.0x28.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#fef2f2 [color/bg/danger-subtle]']
+
+===== Chart tooltip (5:186) =====
+DESCRIPTION: Shows on hover and keyboard focus of a week on the line chart, next to the point. Fade in duration/fast. role="tooltip".
+component "Chart tooltip" (5:186) · 141.0x52.0 · flex-col gap=2.0 pad=[8.0, 12.0, 8.0, 12.0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#16161f [color/bg/inverse]'] · drop_shadow({'x': 0.0, 'y': 8.0},r=24.0,spread=-6.0) · drop_shadow({'x': 0.0, 'y': 2.0},r=6.0,spread=-2.0) · effectStyle="Elevation/Popover"
+  text "Title" (5:187) · 117.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Regular" · text="Week 48 · 23–29 Nov" font=Lato/400/12.0/16.0 color=['#8f8fa3 [color/text/disabled]']
+  text "Value" (5:188) · 82.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="412 units sold" font=Lato/700/13.0/18.0 color=['#ffffff [color/text/inverse]']
+
+===== Side panel · Restock product (7:165) =====
+DESCRIPTION: Restock panel for one product: current stock, sales and one quantity field. Opens from a table row. 440 wide, full height minus 12px inset, radius/xl, Elevation/Panel. Behaves as a modal dialog.
+component "Side panel · Restock product" (7:165) · 440.0x876.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED'] · radius=16.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 16.0},r=48.0,spread=-12.0) · drop_shadow({'x': 0.0, 'y': 4.0},r=12.0,spread=-4.0) · effectStyle="Elevation/Panel"
+  frame "Header" (7:167) · 438.0x105.0 · flex-row gap=16.0 pad=[20.0, 24.0, 20.0, 24.0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 0.0, 'right': 0.0, 'bottom': 1.0, 'left': 0.0} INSIDE
+    instance "Thumbnail" (7:168) · 44.0x44.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#eff6ff [color/bg/accent-subtle]'] · -> Tone=Blue
+      text "Initial" (I7:168;4:146) · 9.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="R" font=Lato/700/13.0/18.0 color=['#1d4ed8 [color/text/accent]']
+    frame "Text" (7:170) · 278.0x64.0 · flex-col gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      text "Meta" (7:171) · 278.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="SKU TOY-1042 · Toys · 6–18 months" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+      text "Title (id=panel-title)" (7:172) · 278.0x26.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Heading/Panel" · text="Rainbow stacking rings" font=Playfair Display/600/18.0/26.0 color=['#16161f [color/text/primary]']
+      text "Description (id=panel-desc)" (7:173) · 278.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Order more stock from the supplier." font=Lato/400/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+    instance "Close" (7:174) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+      instance "Icon" (I7:174;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/x
+      ellipse "Badge" (I7:174;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+  frame "Body" (7:183) · 438.0x700.0 · flex-col gap=20.0 pad=[20.0, 24.0, 20.0, 24.0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL']
+    frame "Stock summary" (7:184) · 390.0x104.0 · flex-row gap=12.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      frame "Tile · In stock" (7:185) · 189.0x104.0 · flex-col gap=4.0 pad=[12.0, 16.0, 12.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL'] · radius=12.0 · bg=['#fbfbfd [color/bg/subtle]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE
+        text "In stock" (7:186) · 46.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="In stock" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (7:187) · 17.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="4" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+      frame "Tile · Sold, last 4 weeks" (23:322) · 189.0x104.0 · flex-col gap=4.0 pad=[12.0, 16.0, 12.0, 16.0] main=MIN cross=MIN · size(h,v)=['FILL', 'FILL'] · radius=12.0 · bg=['#fbfbfd [color/bg/subtle]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE
+        text "Sold, last 4 weeks" (23:323) · 103.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Sold, last 4 weeks" font=Lato/700/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+        text "Value" (23:324) · 33.0x36.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Metric/Large" · text="38" font=Lato/700/28.0/36.0 ls=-0.28 case= color=['#16161f [color/text/primary]']
+        text "Note" (23:325) · 155.0x16.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Caption/Regular" · text="About 10 a week" font=Lato/400/12.0/16.0 color=['#686880 [color/text/tertiary]']
+    instance "Field · Quantity" (7:194) · 390.0x84.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG'] · -> State=Focus
+      text "Label" (I7:194;4:89) · 102.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Quantity to order" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+      frame "Control" (I7:194;4:90) · 390.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#3b82f6 [color/border/focus]'] w=2.0 INSIDE
+        text "Value" (I7:194;4:91) · 323.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Regular" · text="36" font=Lato/400/14.0/20.0 color=['#16161f [color/text/primary]']
+        text "Suffix" (I7:194;4:92) · 31.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Regular" · text="units" font=Lato/400/14.0/20.0 color=['#686880 [color/text/tertiary]']
+      text "Helper" (I7:194;4:93) · 390.0x18.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Small/Regular" · text="Suggested: 36 units." font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    frame "Field · Supplier" (28:995) · 390.0x60.0 · flex-col gap=6.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      text "Label" (28:996) · 48.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Medium" · text="Supplier" font=Lato/700/13.0/18.0 color=['#16161f [color/text/primary]']
+      instance "Supplier select" (28:997) · 390.0x36.0 · flex-row gap=8.0 pad=[0, 12.0, 0, 12.0] main=MIN cross=CENTER · size(h,v)=['FILL', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#8f8fa3 [color/border/control]'] w=1.0 INSIDE · -> State=Default
+        instance "Icon" (I28:997;4:44) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/truck
+        text "Value" (I28:997;4:50) · 316.0x20.0 · size(h,v)=['FILL', 'HUG'] · textStyle="Body/Medium" · text="Tiny Steps Toys BV · delivers in 5–7 days" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+        instance "Icon/chevron-down" (I28:997;4:51) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/chevron-down
+  frame "Footer" (7:238) · 438.0x69.0 · flex-row gap=8.0 pad=[16.0, 24.0, 16.0, 24.0] main=MAX cross=CENTER · size(h,v)=['FILL', 'HUG'] · stroke=['#e2e2eb [color/border/default]'] w={'top': 1.0, 'right': 0.0, 'bottom': 0.0, 'left': 0.0} INSIDE
+    instance "Cancel" (7:239) · 76.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#cbcbd8 [color/border/strong]'] w=1.0 INSIDE · -> Variant=Secondary, State=Default
+      instance "Icon" (I7:239;3:27) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/plus · HIDDEN
+      text "Label" (I7:239;3:31) · 42.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Cancel" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+    instance "Place reorder" (7:248) · 115.0x36.0 · flex-row gap=8.0 pad=[0, 16.0, 0, 16.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=8.0 · bg=['#2563eb [color/bg/accent]'] · -> Variant=Primary, State=Default
+      instance "Icon" (I7:248;3:3) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/plus · HIDDEN
+      text "Label" (I7:248;3:7) · 83.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Place reorder" font=Lato/700/14.0/20.0 color=['#ffffff [color/text/on-accent]']
+
+===== Best seller card (42:170) =====
+DESCRIPTION: Best seller of the week with an interactive 3D viewer: drag to rotate 360°, or use the rotate buttons (45° steps); zoom with scroll, pinch or + and − (1x to 2x). No auto-rotate. Fixed 320 wide on desktop; full width on mobile.
+component "Best seller card" (42:170) · 320.0x518.0 · flex-col gap=12.0 pad=[16.0, 20.0, 16.0, 20.0] main=MIN cross=MIN · size(h,v)=['FIXED', 'FIXED'] · radius=12.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · drop_shadow({'x': 0.0, 'y': 1.0},r=2.0,spread=0) · drop_shadow({'x': 0.0, 'y': 1.0},r=3.0,spread=0) · effectStyle="Elevation/Card"
+  frame "Card header" (46:329) · 278.0x44.0 · flex-row gap=12.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+    frame "Title group" (46:328) · 198.0x44.0 · flex-col gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      text "Card title (h2)" (42:172) · 76.0x24.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Heading/Card" · text="Best seller" font=Playfair Display/600/16.0/24.0 color=['#16161f [color/text/primary]']
+      text "Subtitle" (42:173) · 139.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="This week · by units sold" font=Lato/400/13.0/18.0 color=['#686880 [color/text/tertiary]']
+    instance "Chip · 360° view" (46:330) · 68.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#ccfbf1 [color/bg/info-subtle]'] · -> Tone=Info
+      instance "Icon" (I46:330;48:944) · 14.0x14.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-3d · HIDDEN
+      text "Label" (I46:330;3:105) · 54.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="360° view" font=Lato/700/12.0/16.0 color=['#0f766e [color/text/info]']
+  frame "Stage · 3D viewer" (42:174) · 278.0x376.0 · flex-col gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FILL', 'FILL'] · radius=8.0 · bg=['#eff6ff [color/bg/accent-subtle]']
+    instance "3D viewer" (50:545) · 278.0x376.0 · size(h,v)=['FILL', 'FILL'] · -> Angle=0°, Zoom=Fit
+      ellipse "Orbit ring (decorative)" (I50:545;50:281) · 236.0x50.0 · @(21.0,231.0) · stroke=['#2563eb [color/chart/line]'] w=1.5 INSIDE · dash=[5.0, 5.0] · opacity=0.5
+      vector "Orbit arrow (decorative)" (I50:545;50:282) · 12.0x7.0 · @(251.0,254.0) · stroke=['#2563eb [color/chart/line]'] w=1.75 CENTER · opacity=0.800000011920929
+      rectangle "Toy · 3D render 0°" (I50:545;50:283) · 240.0x240.0 · @(19.0,58.0) · bg=['IMAGE']
+      frame "Hint · Drag to rotate" (I50:545;50:284) · 116.0x28.0 · @(81.0,330.0) · flex-row gap=6.0 pad=[6.0, 10.0, 6.0, 8.0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#16161f [color/bg/inverse]']
+        instance "Icon · rotate-3d" (I50:545;50:285) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-3d
+        text "Hint text" (I50:545;50:290) · 76.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Drag to rotate" font=Lato/700/12.0/16.0 color=['#ffffff [color/text/inverse]']
+      instance "Rotate left" (I50:545;50:291) · 36.0x36.0 · @(12.0,328.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+        instance "Icon" (I50:545;50:291;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-ccw
+        ellipse "Badge" (I50:545;50:291;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+      instance "Rotate right" (I50:545;50:300) · 36.0x36.0 · @(230.0,328.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+        instance "Icon" (I50:545;50:300;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-cw
+        ellipse "Badge" (I50:545;50:300;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+      frame "Zoom controls" (I50:545;63:338) · 36.0x80.0 · @(230.0,12.0) · flex-col gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG']
+        instance "Zoom in" (I50:545;63:339) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+          instance "Icon" (I50:545;63:339;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/zoom-in
+          ellipse "Badge" (I50:545;63:339;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+        instance "Zoom out" (I50:545;63:350) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · opacity=0.4000000059604645 · -> State=Default
+          instance "Icon" (I50:545;63:350;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/zoom-out
+          ellipse "Badge" (I50:545;63:350;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+  frame "Product info" (42:177) · 278.0x40.0 · flex-row gap=12.0 pad=[0, 0, 0, 0] main=MIN cross=CENTER · size(h,v)=['FILL', 'HUG']
+    frame "Text" (42:178) · 191.0x40.0 · flex-col gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['FILL', 'HUG']
+      text "Product name" (42:179) · 122.0x20.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Body/Medium" · text="Sky Hopper biplane" font=Lato/700/14.0/20.0 color=['#16161f [color/text/primary]']
+      text "Meta" (42:180) · 169.0x18.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Small/Regular" · text="TOY-2087 · 18 sold this week" font=Lato/400/13.0/18.0 color=['#4c4c62 [color/text/secondary]']
+    instance "Status badge" (42:212) · 75.0x22.0 · flex-row gap=6.0 pad=[3.0, 8.0, 3.0, 6.0] main=CENTER cross=CENTER · size(h,v)=['HUG', 'FIXED'] · radius=6.0 · bg=['#ecfdf3 [color/bg/success-subtle]'] · -> Tone=Success
+      frame "Stock meter" (I42:212;48:932) · 13.0x10.0 · flex-row gap=2.0 pad=[0, 0, 0, 0] main=MIN cross=MAX · size(h,v)=['HUG', 'HUG']
+        rectangle "Bar (filled)" (I42:212;48:933) · 3.0x6.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+        rectangle "Bar (filled)" (I42:212;48:934) · 3.0x8.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+        rectangle "Bar (filled)" (I42:212;48:935) · 3.0x10.0 · size(h,v)=['FIXED', 'FIXED'] · radius=1.0 · bg=['#16a34a [color/status/success]']
+      text "Label" (I42:212;3:96) · 42.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="In stock" font=Lato/700/12.0/16.0 color=['#15803d [color/text/success]']
+
+===== Angle=0°, Zoom=Fit (50:280) =====
+component "Angle=0°, Zoom=Fit" (50:280) · 280.0x320.0 · size(h,v)=['FIXED', 'FIXED']
+  ellipse "Orbit ring (decorative)" (50:281) · 236.0x50.0 · @(22.0,203.0) · stroke=['#2563eb [color/chart/line]'] w=1.5 INSIDE · dash=[5.0, 5.0] · opacity=0.5
+  vector "Orbit arrow (decorative)" (50:282) · 12.0x7.0 · @(252.0,226.0) · stroke=['#2563eb [color/chart/line]'] w=1.75 CENTER · opacity=0.800000011920929
+  rectangle "Toy · 3D render 0°" (50:283) · 240.0x240.0 · @(20.0,30.0) · bg=['IMAGE']
+  frame "Hint · Drag to rotate" (50:284) · 116.0x28.0 · @(82.0,274.0) · flex-row gap=6.0 pad=[6.0, 10.0, 6.0, 8.0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#16161f [color/bg/inverse]']
+    instance "Icon · rotate-3d" (50:285) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-3d
+    text "Hint text" (50:290) · 76.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Drag to rotate" font=Lato/700/12.0/16.0 color=['#ffffff [color/text/inverse]']
+  instance "Rotate left" (50:291) · 36.0x36.0 · @(12.0,272.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+    instance "Icon" (I50:291;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-ccw
+    ellipse "Badge" (I50:291;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+  instance "Rotate right" (50:300) · 36.0x36.0 · @(232.0,272.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+    instance "Icon" (I50:300;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-cw
+    ellipse "Badge" (I50:300;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+  frame "Zoom controls" (63:338) · 36.0x80.0 · @(232.0,12.0) · flex-col gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG']
+    instance "Zoom in" (63:339) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+      instance "Icon" (I63:339;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/zoom-in
+      ellipse "Badge" (I63:339;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+    instance "Zoom out" (63:350) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · opacity=0.4000000059604645 · -> State=Default
+      instance "Icon" (I63:350;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/zoom-out
+      ellipse "Badge" (I63:350;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+
+===== Angle=0°, Zoom=2x (63:514) =====
+component "Angle=0°, Zoom=2x" (63:514) · 280.0x320.0 · size(h,v)=['FIXED', 'FIXED']
+  ellipse "Orbit ring (decorative)" (63:515) · 236.0x50.0 · @(22.0,203.0) · stroke=['#2563eb [color/chart/line]'] w=1.5 INSIDE · dash=[5.0, 5.0] · opacity=0.0
+  vector "Orbit arrow (decorative)" (63:516) · 12.0x7.0 · @(252.0,226.0) · stroke=['#2563eb [color/chart/line]'] w=1.75 CENTER · opacity=0.0
+  rectangle "Toy · 3D render 0°" (63:517) · 456.0x456.0 · @(-88.0,-68.0) · bg=['IMAGE']
+  frame "Hint · Drag to rotate" (63:518) · 116.0x28.0 · @(82.0,274.0) · flex-row gap=6.0 pad=[6.0, 10.0, 6.0, 8.0] main=MIN cross=CENTER · size(h,v)=['HUG', 'HUG'] · radius=8.0 · bg=['#16161f [color/bg/inverse]']
+    instance "Icon · rotate-3d" (63:519) · 16.0x16.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-3d
+    text "Hint text" (63:520) · 76.0x16.0 · size(h,v)=['HUG', 'HUG'] · textStyle="Caption/Medium" · text="Drag to rotate" font=Lato/700/12.0/16.0 color=['#ffffff [color/text/inverse]']
+  instance "Rotate left" (63:521) · 36.0x36.0 · @(12.0,272.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+    instance "Icon" (I63:521;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-ccw
+    ellipse "Badge" (I63:521;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+  instance "Rotate right" (63:522) · 36.0x36.0 · @(232.0,272.0) · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+    instance "Icon" (I63:522;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/rotate-cw
+    ellipse "Badge" (I63:522;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+  frame "Zoom controls" (63:523) · 36.0x80.0 · @(232.0,12.0) · flex-col gap=8.0 pad=[0, 0, 0, 0] main=MIN cross=MIN · size(h,v)=['HUG', 'HUG']
+    instance "Zoom in" (63:524) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · opacity=0.4000000059604645 · -> State=Default
+      instance "Icon" (I63:524;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/zoom-in
+      ellipse "Badge" (I63:524;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN
+    instance "Zoom out" (63:525) · 36.0x36.0 · flex-row gap=0 pad=[0, 0, 0, 0] main=CENTER cross=CENTER · size(h,v)=['FIXED', 'FIXED'] · radius=8.0 · bg=['#ffffff [color/bg/surface]'] · stroke=['#e2e2eb [color/border/default]'] w=1.0 INSIDE · -> State=Default
+      instance "Icon" (I63:525;3:76) · 18.0x18.0 · size(h,v)=['FIXED', 'FIXED'] · -> Icon/zoom-out
+      ellipse "Badge" (I63:525;3:80) · 8.0x8.0 · ABS · size(h,v)=['FIXED', 'FIXED'] · bg=['#dc2626 [color/status/danger]'] · stroke=['#ffffff [color/bg/surface]'] w=2.0 OUTSIDE · HIDDEN

@@ -1,0 +1,46 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Icon tile: 28px, radius/md, 16px icon. Colour per tone. */
+.iconTile {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 28px; /* icon tile size from Figma 5:151 */
+  height: 28px;
+  border-radius: var(--radius-md);
+}
+
+.accent {
+  background: var(--color-bg-accent-subtle);
+  color: var(--color-icon-accent);
+}
+
+.warning {
+  background: var(--color-bg-warning-subtle);
+  color: var(--color-icon-warning);
+}
+
+.danger {
+  background: var(--color-bg-danger-subtle);
+  color: var(--color-icon-danger);
+}
+
+.label {
+  color: var(--color-text-secondary);
+}
+
+.caption {
+  color: var(--color-text-tertiary);
+}

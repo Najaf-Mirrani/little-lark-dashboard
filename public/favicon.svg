@@ -1,0 +1,10 @@
+<!-- Little Lark logo: 32px tile in bg/highlight (#ffd54a), radius/md (8), smile icon at 18px in icon/on-highlight (#16161f). Matches the sidebar logo (Figma 5:191). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#ffd54a"/>
+  <g transform="translate(7 7) scale(0.9)" stroke="#16161f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18.3333 10C18.3333 14.6024 14.6024 18.3333 10 18.3333C5.39762 18.3333 1.66666 14.6024 1.66666 10C1.66666 5.39762 5.39762 1.66666 10 1.66666C14.6024 1.66666 18.3333 5.39762 18.3333 10Z"/>
+    <path d="M6.66666 11.6667C6.66666 11.6667 7.91666 13.3333 10 13.3333C12.0833 13.3333 13.3333 11.6667 13.3333 11.6667"/>
+    <path d="M7.5 7.5H7.50833"/>
+    <path d="M12.5 7.5H12.5083"/>
+  </g>
+</svg>

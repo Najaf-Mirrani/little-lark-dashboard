@@ -1,0 +1,61 @@
+/* Container (Figma 23:986): bg/muted, padding 4, gap 2, radius/md. */
+.group {
+  position: relative;
+  display: inline-flex;
+  gap: var(--space-0-5);
+  padding: var(--space-1);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-muted);
+}
+
+.fullWidth {
+  display: flex;
+}
+
+/* Segment (4:81): 28 high, padding-x 12, radius/sm, Small/Medium. */
+.segment {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px; /* segment height from Figma, not a token */
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  font: var(--type-small-medium);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition: color var(--duration-fast) var(--ease-in);
+}
+
+.fullWidth .segment {
+  flex: 1;
+}
+
+/* Hover isn't drawn in Figma: unselected labels darken to the selected text colour. */
+.segment:hover,
+.segment[data-selected='true'] {
+  color: var(--color-text-primary);
+}
+
+.segment:has(input:focus-visible) {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+}
+
+/* Selected background: bg/surface + Elevation/Card, slides between segments. */
+.indicator {
+  position: absolute;
+  top: var(--space-1);
+  left: 0;
+  width: var(--indicator-width);
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-surface);
+  box-shadow: var(--elevation-card);
+  translate: var(--indicator-x) 0;
+  transition:
+    translate var(--duration-base) var(--ease-in),
+    width var(--duration-base) var(--ease-in);
+}

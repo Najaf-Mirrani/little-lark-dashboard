@@ -1,0 +1,31 @@
+/* Figma "Icon button" (3:93): 36×36, bg/surface, 1px border/default, radius/md, icon/primary. */
+.iconButton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--size-control);
+  height: var(--size-control);
+  padding: 0;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-surface);
+  color: var(--color-icon-primary);
+  transition: background-color var(--duration-fast) var(--ease-in);
+}
+
+.iconButton:hover:not(:disabled) {
+  background: var(--color-bg-hover);
+}
+
+/* Pressed (DECISIONS D6): one step darker than hover. */
+.iconButton:active:not(:disabled) {
+  background: var(--color-bg-muted);
+  transition: none;
+}
+
+/* The 3D viewer's zoom buttons show 40% opacity at their limit (Figma 50:280, 63:514). */
+.iconButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

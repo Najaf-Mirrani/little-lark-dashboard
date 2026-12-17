@@ -1,0 +1,156 @@
+/*
+ * Design tokens: Little Lark design system.
+ *
+ * Source: Figma "🎨 Foundations" page (file 7LZl511BiE5OcsI7scXkf8).
+ * Variable names match the ones Figma shows next to each token, e.g. bg/page → --color-bg-page.
+ * Full table with Figma names: docs/TOKENS.md.
+ *
+ * Rule: component CSS uses these variables only. No raw hex, px spacing, shadows or durations.
+ */
+
+:root {
+  /* ── Colour · background ─────────────────────────────── */
+  --color-bg-page: #f6f6fa;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #fbfbfd;
+  --color-bg-muted: #eeeef4;
+  --color-bg-hover: #f6f6fa;
+  --color-bg-selected: #eff6ff;
+  --color-bg-accent: #2563eb;
+  --color-bg-accent-hover: #1d4ed8;
+  --color-bg-accent-subtle: #eff6ff;
+  --color-bg-info-subtle: #ccfbf1;
+  --color-bg-success-subtle: #ecfdf3;
+  --color-bg-warning-subtle: #fff7e6;
+  --color-bg-danger-subtle: #fef2f2;
+  --color-bg-inverse: #16161f;
+  --color-bg-scrim: #16161f52;
+  --color-bg-highlight: #ffd54a;
+
+  /* ── Colour · border ─────────────────────────────────── */
+  --color-border-default: #e2e2eb;
+  --color-border-strong: #cbcbd8;
+  --color-border-control: #8f8fa3;
+  --color-border-focus: #3b82f6;
+  --color-border-accent: #2563eb;
+  --color-border-danger: #dc2626;
+
+  /* ── Colour · chart ──────────────────────────────────── */
+  --color-chart-line: #2563eb;
+  --color-chart-area: #eff6ff;
+  --color-chart-average: #686880;
+  --color-chart-grid: #eeeef4;
+  --color-chart-axis: #e2e2eb;
+
+  /* ── Colour · effect ─────────────────────────────────── */
+  --color-effect-shadow: #16161f14;
+
+  /* ── Colour · icon ───────────────────────────────────── */
+  --color-icon-primary: #36364a;
+  --color-icon-secondary: #686880;
+  --color-icon-accent: #2563eb;
+  --color-icon-on-accent: #ffffff;
+  --color-icon-warning: #b45309;
+  --color-icon-danger: #b91c1c;
+  --color-icon-on-highlight: #16161f;
+
+  /* ── Colour · status ─────────────────────────────────── */
+  --color-status-success: #16a34a;
+  --color-status-warning: #f59e0b;
+  --color-status-danger: #dc2626;
+
+  /* ── Colour · text ───────────────────────────────────── */
+  --color-text-primary: #16161f;
+  --color-text-secondary: #4c4c62;
+  --color-text-tertiary: #686880;
+  --color-text-disabled: #8f8fa3;
+  --color-text-on-accent: #ffffff;
+  --color-text-inverse: #ffffff;
+  --color-text-accent: #1d4ed8;
+  --color-text-info: #0f766e;
+  --color-text-success: #15803d;
+  --color-text-warning: #b45309;
+  --color-text-danger: #b91c1c;
+
+  /* ── Typography ──────────────────────────────────────── */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Lato', system-ui, sans-serif;
+
+  /* One `font` shorthand per Figma text style: weight size/line-height family.
+     Tracking and text-transform live in the matching .text-* class (global.css). */
+  --type-heading-page: 600 24px / 32px var(--font-heading);
+  --type-heading-panel: 600 18px / 26px var(--font-heading);
+  --type-heading-card: 600 16px / 24px var(--font-heading);
+  --type-metric-large: 700 28px / 36px var(--font-body);
+  --type-body: 400 14px / 20px var(--font-body);
+  --type-body-medium: 700 14px / 20px var(--font-body);
+  --type-small: 400 13px / 18px var(--font-body);
+  --type-small-medium: 700 13px / 18px var(--font-body);
+  --type-caption: 400 12px / 16px var(--font-body);
+  --type-caption-medium: 700 12px / 16px var(--font-body);
+  --type-overline: 700 11px / 16px var(--font-body);
+
+  /* Figma letter spacing is a percentage of the font size. */
+  --tracking-metric-large: -0.01em; /* −1% */
+  --tracking-overline: 0.06em; /* 6% */
+
+  /* ── Spacing (4px base) ──────────────────────────────── */
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* ── Radius ──────────────────────────────────────────── */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  /* ── Elevation (Figma effect styles) ─────────────────── */
+  --elevation-card: 0 1px 2px 0 var(--color-effect-shadow), 0 1px 3px 0 var(--color-effect-shadow);
+  --elevation-popover:
+    0 8px 24px -6px var(--color-effect-shadow), 0 2px 6px -2px var(--color-effect-shadow);
+  --elevation-panel:
+    0 16px 48px -12px var(--color-effect-shadow), 0 4px 12px -4px var(--color-effect-shadow);
+
+  /* ── Motion ──────────────────────────────────────────── */
+  --duration-fast: 120ms; /* hover, press, focus, colour changes */
+  --duration-base: 200ms; /* side panel + scrim, segmented control */
+  --duration-slow: 280ms; /* chart first draw */
+  /* Figma's names. "In" is a decelerate curve for things entering;
+     "out" is an accelerate curve for things leaving. */
+  --ease-in: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.4, 0, 1, 1);
+
+  /* ── Size ────────────────────────────────────────────── */
+  --size-control: 36px; /* buttons, inputs, select, icon buttons, nav items */
+  --size-row: 52px; /* table row */
+  --size-sidebar: 232px;
+  --size-panel: 440px;
+
+  /* ── Focus ring (Button/Icon button "Focus" variants: 2px border/focus, outside) */
+  --focus-ring-width: 2px;
+  --focus-ring-color: var(--color-border-focus);
+
+  /*
+   * Breakpoint: 1280px. At or above, the desktop layout; below, the mobile layout
+   * (designed at 393, fluid 320–480). CSS variables can't be used in @media, so
+   * write it literally: @media (width >= 1280px). JS: src/lib/breakpoints.ts.
+   */
+}
+
+/* Respect reduced motion everywhere: every transition built on the duration
+   tokens becomes instant. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

@@ -1,0 +1,90 @@
+/* Figma "Sidebar" (5:189): 232 wide, padding 16/12, gap 2, radius/xl, 1px border. */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-0-5);
+  height: 100%;
+  padding: var(--space-4) var(--space-3);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  background: var(--color-bg-surface);
+}
+
+/* Brand: gap 12, padding-bottom 20, padding-left 8. */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0 0 var(--space-5) var(--space-2);
+}
+
+/* Logo tile: 32px, bg/highlight, radius/md, 18px smile in icon/on-highlight. */
+.logo {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-highlight);
+  color: var(--color-icon-on-highlight);
+}
+
+.location,
+.role,
+.sectionLabel {
+  color: var(--color-text-tertiary);
+}
+
+.nav {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-0-5);
+}
+
+/* "STORE" label: padding 8 top, 6 bottom, 12 left. */
+.sectionLabel {
+  padding: var(--space-2) 0 var(--space-1-5) var(--space-3);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-0-5);
+}
+
+/* Settings sits at the bottom, above the account row (Figma spacer). */
+.bottomList {
+  margin-top: auto;
+}
+
+/* Account: top border, padding 12 top, 8 sides, gap 12. */
+.account {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-2) 0;
+  border-top: 1px solid var(--color-border-default);
+}
+
+.accountName {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Visual-only menu trigger (DECISIONS D15): the bare 18px icon from Figma, focusable. */
+.accountMenu {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--color-icon-secondary);
+  transition: color var(--duration-fast) var(--ease-in);
+}
+
+.accountMenu:hover {
+  color: var(--color-icon-primary);
+}

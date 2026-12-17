@@ -1,0 +1,138 @@
+@import './tokens.css';
+
+/* ── Reset ─────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font: var(--type-body);
+  color: var(--color-text-primary);
+  background: var(--color-bg-page);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ── Focus ─────────────────────────────────────────────── */
+/* One focus ring for every interactive element, keyboard focus only. */
+:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: 0;
+}
+
+/* ── Reduced motion ────────────────────────────────────── */
+/* The duration tokens drop to 0 in tokens.css; this also stops keyframe
+   animations and smooth scrolling that don't use the tokens. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Text styles (one class per Figma text style) ──────── */
+.text-heading-page {
+  font: var(--type-heading-page);
+}
+
+.text-heading-panel {
+  font: var(--type-heading-panel);
+}
+
+.text-heading-card {
+  font: var(--type-heading-card);
+}
+
+.text-metric-large {
+  font: var(--type-metric-large);
+  letter-spacing: var(--tracking-metric-large);
+  font-variant-numeric: tabular-nums; /* KPI card: "Value uses tabular figures" */
+}
+
+.text-body {
+  font: var(--type-body);
+}
+
+.text-body-medium {
+  font: var(--type-body-medium);
+}
+
+.text-small {
+  font: var(--type-small);
+}
+
+.text-small-medium {
+  font: var(--type-small-medium);
+}
+
+.text-caption {
+  font: var(--type-caption);
+}
+
+.text-caption-medium {
+  font: var(--type-caption-medium);
+}
+
+.text-overline {
+  font: var(--type-overline);
+  letter-spacing: var(--tracking-overline);
+  text-transform: uppercase;
+}
+
+/* ── Utilities ─────────────────────────────────────────── */
+/* Visually hidden but read by screen readers. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

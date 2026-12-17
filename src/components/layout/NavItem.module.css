@@ -1,0 +1,61 @@
+/* Figma "Nav item" (3:142). */
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  height: var(--size-control);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  font: var(--type-body-medium);
+  text-decoration: none;
+  transition:
+    background-color var(--duration-fast) var(--ease-in),
+    color var(--duration-fast) var(--ease-in);
+}
+
+.icon {
+  color: var(--color-icon-secondary);
+}
+
+.label {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Count pill: padding 2/6, radius/full, Caption/Medium. */
+.count {
+  padding: var(--space-0-5) var(--space-1-5);
+  border-radius: var(--radius-full);
+  background: var(--color-bg-muted);
+  color: var(--color-text-secondary);
+  font: var(--type-caption-medium);
+}
+
+/* Hover: bg/hover, label turns text/primary. */
+.navItem:hover {
+  background: var(--color-bg-hover);
+  color: var(--color-text-primary);
+}
+
+/* Pressed (DECISIONS D6): one step darker than hover. */
+.navItem:active {
+  background: var(--color-bg-muted);
+  transition: none;
+}
+
+/* Active = current page. */
+.active,
+.active:hover,
+.active:active {
+  background: var(--color-bg-selected);
+  color: var(--color-text-accent);
+}
+
+.active .icon {
+  color: var(--color-icon-accent);
+}
+
+.active .count {
+  background: var(--color-bg-surface);
+}

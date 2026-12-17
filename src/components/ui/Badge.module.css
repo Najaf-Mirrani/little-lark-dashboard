@@ -1,0 +1,71 @@
+/* Figma "Badge" (3:109): 22 high, padding 3/8/3/6, gap 6, radius/sm, Caption/Medium. */
+.badge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--space-1-5);
+  height: 22px; /* component height from Figma, not a token */
+  padding: 0 var(--space-2) 0 var(--space-1-5);
+  border-radius: var(--radius-sm);
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  font: var(--type-caption-medium);
+  white-space: nowrap;
+}
+
+.success {
+  --badge-bg: var(--color-bg-success-subtle);
+  --badge-text: var(--color-text-success);
+  --badge-meter: var(--color-status-success);
+}
+
+.warning {
+  --badge-bg: var(--color-bg-warning-subtle);
+  --badge-text: var(--color-text-warning);
+  --badge-meter: var(--color-status-warning);
+}
+
+.danger {
+  --badge-bg: var(--color-bg-danger-subtle);
+  --badge-text: var(--color-text-danger);
+  --badge-meter: var(--color-status-danger);
+}
+
+.info {
+  --badge-bg: var(--color-bg-info-subtle);
+  --badge-text: var(--color-text-info);
+}
+
+.neutral {
+  --badge-bg: var(--color-bg-muted);
+  --badge-text: var(--color-text-secondary);
+}
+
+/* Stock meter: three 3px bars, 6/8/10 high, bottom-aligned, gap 2. Empty bars at 30%. */
+.meter {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-0-5);
+}
+
+.bar {
+  width: 3px;
+  border-radius: 1px;
+  background: var(--badge-meter);
+}
+
+.bar:nth-child(1) {
+  height: 6px;
+}
+
+.bar:nth-child(2) {
+  height: 8px;
+}
+
+.bar:nth-child(3) {
+  height: 10px;
+}
+
+.bar[data-filled='false'] {
+  opacity: 0.3;
+}
