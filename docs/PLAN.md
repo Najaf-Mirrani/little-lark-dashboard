@@ -40,7 +40,7 @@ Finish every component from the Figma Components page before assembling sections
 Set up Storybook (React + Vite) and write a story per component with every variant and state, so each one can be reviewed in isolation.
 **Check:** `npm run storybook` shows every component; the stories match the Figma component renders.
 
-### 4 · KPI cards
+### 4 · KPI cards (done 2026-12-17)
 
 The KPI row (4 equal columns, 16 gap) built from `KpiCard`.
 **Check:** against `component-kpi-card.png` and the dashboard: 28px icon tile colours per tone, Metric/Large tabular numbers, 16/20 padding, card shadow. Same row height at 1280.

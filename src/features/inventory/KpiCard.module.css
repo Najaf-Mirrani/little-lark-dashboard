@@ -37,10 +37,34 @@
   color: var(--color-icon-danger);
 }
 
+/* Overrides the tone's icon colour; the tile keeps its tone background. */
+.neutralIcon {
+  color: var(--color-icon-primary);
+}
+
 .label {
   color: var(--color-text-secondary);
 }
 
 .caption {
   color: var(--color-text-tertiary);
+}
+
+.mobileOnly {
+  display: none;
+}
+
+/* Mobile (Figma 14:959): padding 16 all round, short label. */
+@media (width < 1280px) {
+  .card {
+    padding: var(--space-4);
+  }
+
+  .desktopOnly {
+    display: none;
+  }
+
+  .mobileOnly {
+    display: inline;
+  }
 }

@@ -104,6 +104,10 @@ The mobile menu button, the account "more" button and the Overview / Orders / Se
 
 The Stock header is drawn as **Sorted** (text/primary + sort icon) and the rows are in ascending stock order. Render it statically with `aria-sort="ascending"`. Sorting doesn't work (out of scope).
 
+### D17 · Products KPI icon colour (decided 2026-12-17: follow Figma)
+
+The KPI card component (5:185) colours the icon by tone (Accent → icon/accent, blue). On the dashboard, the **Products** card instance (6:220 desktop, 14:960 mobile) overrides its icon to **icon/primary** (#36364A) on the blue tile. The other three cards keep their tone colour, including "Units sold this week" (also Accent, blue icon). Checked in both the original file and the copy. Built as `KpiCard neutralIcon`. It reads as "neutral info" versus the sales card; if it's an unintended override, removing the prop restores the blue.
+
 ## B. Library choices (nothing installed yet)
 
 ### L1 · Chart (decided 2026-12-17: recommendation accepted)

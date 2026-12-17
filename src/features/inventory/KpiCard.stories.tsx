@@ -21,6 +21,9 @@ type Story = StoryObj<typeof meta>
 
 export const Accent: Story = {}
 
+/** As the Products card on the dashboard: blue tile, icon in icon/primary (Figma 6:220). */
+export const NeutralIcon: Story = { args: { neutralIcon: true } }
+
 export const Warning: Story = {
   args: {
     icon: 'alert-triangle',
@@ -39,43 +42,6 @@ export const Danger: Story = {
     caption: 'Not available to sell',
     tone: 'danger',
   },
-}
-
-/** The dashboard's KPI row. */
-export const Row: Story = {
-  decorators: [(Story) => Story()],
-  render: () => (
-    <div
-      style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(4, 1fr)',
-        gap: 'var(--space-4)',
-        width: 1160,
-      }}
-    >
-      <KpiCard icon="package" label="Products" value={128} caption="Across 4 categories" />
-      <KpiCard
-        icon="alert-triangle"
-        tone="warning"
-        label="Low stock"
-        value={7}
-        caption="At or below reorder point"
-      />
-      <KpiCard
-        icon="alert-triangle"
-        tone="danger"
-        label="Out of stock"
-        value={3}
-        caption="Not available to sell"
-      />
-      <KpiCard
-        icon="shopping-bag"
-        label="Units sold this week"
-        value={412}
-        caption="+8% vs last week"
-      />
-    </div>
-  ),
 }
 
 // ── Tests ────────────────────────────────────────────────────────────────

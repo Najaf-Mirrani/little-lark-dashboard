@@ -1,0 +1,14 @@
+/* Desktop: 4 equal columns, gap 16. */
+.row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+/* Mobile: 2×2, gap 12. Grid rows stretch, so both cards in a row share one height (D4). */
+@media (width < 1280px) {
+  .row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+}

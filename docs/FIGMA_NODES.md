@@ -1,6 +1,7 @@
 # Figma node map
 
 File key: **`7LZl511BiE5OcsI7scXkf8`** ("Children's Store Inventory – FE Assignment (Copy)").
+The original file is **`JBWpcHefCBRbXHnIM6eMDZ`** ("Children's Store Inventory – FE Assignment"). Node IDs are the same in both; the KPI nodes were compared on 2026-12-17 and match.
 Use these IDs with `get_design_context` / `get_screenshot` (MCP) or `GET /v1/files/:key/nodes?ids=…` (REST).
 
 > **Figma access:** the account is on the Starter plan and the MCP call quota ran out during the first session.
