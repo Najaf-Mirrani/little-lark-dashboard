@@ -1,0 +1,47 @@
+/* Figma 6:301: no padding (the table runs edge to edge); the card clips the rows' corners. */
+.card {
+  overflow: hidden;
+}
+
+/* Header (6:302): title group left, filter right; padding 16 / 20 / 12 / 20, gap 12. */
+.header {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-4) var(--space-5) var(--space-3);
+}
+
+.titleGroup {
+  flex: 1;
+  min-width: 0;
+}
+
+.subtitle {
+  color: var(--color-text-tertiary);
+}
+
+.mobileOnly {
+  display: none;
+}
+
+/* Mobile (14:1035): header stacks with padding 16 and gap 12; full-width filter with equal
+   segments; the list has a top border and the table is hidden. */
+@media (width < 1280px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    padding: var(--space-4);
+  }
+
+  .desktopOnly {
+    display: none;
+  }
+
+  .mobileOnly {
+    display: revert;
+  }
+
+  .list {
+    border-top: 1px solid var(--color-border-default);
+  }
+}

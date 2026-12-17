@@ -34,6 +34,17 @@
   flex: 1;
 }
 
+/* Mobile products card (23:1160): full width with 3 equal segments below 1280px. */
+@media (width < 1280px) {
+  .fullWidthMobile {
+    display: flex;
+  }
+
+  .fullWidthMobile .segment {
+    flex: 1;
+  }
+}
+
 /* Hover isn't drawn in Figma: unselected labels darken to the selected text colour. */
 .segment:hover,
 .segment[data-selected='true'] {

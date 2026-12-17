@@ -13,8 +13,8 @@ interface SegmentedControlProps<T extends string> {
   options: SegmentOption<T>[]
   value: T
   onChange: (value: T) => void
-  /** Stretch to the container with equal segments (mobile layout). */
-  fullWidth?: boolean
+  /** Stretch to the container with equal segments: always, or only below 1280px ('mobile'). */
+  fullWidth?: boolean | 'mobile'
   className?: string
 }
 
@@ -69,7 +69,12 @@ export function SegmentedControl<T extends string>({
       ref={groupRef}
       role="radiogroup"
       aria-label={label}
-      className={cn(styles.group, fullWidth && styles.fullWidth, className)}
+      className={cn(
+        styles.group,
+        fullWidth === true && styles.fullWidth,
+        fullWidth === 'mobile' && styles.fullWidthMobile,
+        className,
+      )}
     >
       {indicator && <span className={styles.indicator} style={indicatorStyle} aria-hidden="true" />}
       {options.map((option) => {

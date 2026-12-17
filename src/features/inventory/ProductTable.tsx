@@ -7,12 +7,14 @@ interface ProductTableProps {
   products: Product[]
   selectedSku?: string
   onSelect: (product: Product) => void
+  /** Id of the heading that names the table. */
+  labelledBy?: string
 }
 
 /** Desktop products table (Figma 6:322): header row on bg/subtle, then one ProductRow each. */
-export function ProductTable({ products, selectedSku, onSelect }: ProductTableProps) {
+export function ProductTable({ products, selectedSku, onSelect, labelledBy }: ProductTableProps) {
   return (
-    <table className={styles.table}>
+    <table className={styles.table} aria-labelledby={labelledBy}>
       <colgroup>
         <col />
         <col className={styles.colCategory} />

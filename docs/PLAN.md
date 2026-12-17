@@ -56,7 +56,7 @@ Needs: L1, D8, D12.
 Card header with the "360° view" chip, viewer stage (bg/accent-subtle, radius/md) showing the 0° render as a placeholder, rotate and zoom buttons in their positions, "Drag to rotate" hint, product info row with badge. The chart row is the chart card (fluid) + this card (320).
 **Check:** against `component-best-seller-card.png`: button positions (zoom stack top-right, rotate buttons bottom corners, hint centred at the bottom), zoom-out at 40% opacity at 1×.
 
-### 7 · Products table
+### 7 · Products table (done 2026-12-17)
 
 Table card header + `SegmentedControl` (radio group, arrow keys, animated selection), `TableHeaderCell` (Stock sorted, `aria-sort`), `ProductRow` with hover, focus, pressed and selected states. Rows are focusable and activate with Enter/Space. Column widths from the component description.
 Needs: D2, D16.
