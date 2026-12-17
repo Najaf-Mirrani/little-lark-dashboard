@@ -1,0 +1,12 @@
+/* Gap 16; the best seller stays 320 wide and both cards share the row's height (DECISIONS D13). */
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px; /* best seller width from Figma */
+  gap: var(--space-4);
+}
+
+@media (width < 1280px) {
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

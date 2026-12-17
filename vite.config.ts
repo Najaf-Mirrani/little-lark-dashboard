@@ -10,4 +10,8 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
+  build: {
+    // <model-viewer> (with three.js) is one ~1 MB chunk, loaded lazily by the best seller card.
+    chunkSizeWarningLimit: 1100,
+  },
 })

@@ -42,9 +42,9 @@ src/
   lib/                 Pure helpers
   styles/              Design tokens and global styles
   assets/icons/        Icons exported from Figma (Lucide)
-public/
-  models/              toy-biplane.glb (best seller 3D model)
-  renders/             8 renders of the biplane (poster and fallback)
+  assets/models/       toy-biplane.glb (best seller 3D model, shown with <model-viewer>)
+  assets/renders/      8 renders of the biplane (poster while loading, fallback without WebGL)
+  types/               Type declarations (the <model-viewer> JSX element)
 docs/                  Spec, tokens, components, decisions, plan, Figma exports
 scripts/               Helpers that turn the Figma file JSON into the specs in docs/figma/
 ```

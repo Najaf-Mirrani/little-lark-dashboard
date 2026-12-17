@@ -1,6 +1,6 @@
+import { ChartRow } from './ChartRow'
 import { KpiRow } from './KpiRow'
 import { PageHeader } from './PageHeader'
-import { SalesChartCard } from './SalesChartCard'
 
 /** The inventory dashboard page. Sections are added step by step (docs/PLAN.md). */
 export function InventoryPage() {
@@ -8,7 +8,7 @@ export function InventoryPage() {
     <>
       <PageHeader />
       <KpiRow />
-      <SalesChartCard />
+      <ChartRow />
     </>
   )
 }

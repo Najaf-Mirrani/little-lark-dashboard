@@ -51,7 +51,7 @@ The KPI row (4 equal columns, 16 gap) built from `KpiCard`.
 Needs: L1, D8, D12.
 **Check:** overlay against `screen-01-dashboard.png`: point positions (W48 point near the top, W43 near the bottom), average line slightly below the 350 gridline, the "W48 · this week" label in bold, tooltip position and content, legend dash pattern. Reduced motion turns off the draw animation.
 
-### 6 · Best seller card (static shell)
+### 6 · Best seller card (static shell) (done 2026-12-17)
 
 Card header with the "360° view" chip, viewer stage (bg/accent-subtle, radius/md) showing the 0° render as a placeholder, rotate and zoom buttons in their positions, "Drag to rotate" hint, product info row with badge. The chart row is the chart card (fluid) + this card (320).
 **Check:** against `component-best-seller-card.png`: button positions (zoom stack top-right, rotate buttons bottom corners, hint centred at the bottom), zoom-out at 40% opacity at 1×.
@@ -74,7 +74,7 @@ App bar (sticky), 2×2 KPI grid (12 gap, 16 padding), stacked chart card (no leg
 Needs: D3, D4, D5, D14.
 **Check:** against `screen-03-mobile.png` at 393; nothing overflows at 320; correct behaviour at 480 and at 1279 (D3). Tapping a list item opens the panel; tapping a chart week shows its tooltip.
 
-### 10 · 3D viewer
+### 10 · 3D viewer (done 2026-12-17, pulled forward into step 6)
 
 Replace the placeholder with the real viewer (as decided in L2), lazy-loaded with the poster. Drag rotates horizontally through 360°; the buttons rotate ±45° (animated); zoom 1×–2× via scroll, pinch and ±; the zoom buttons disable at their limits; no auto-rotate; the orbit ring fades out when zoomed. Buttons have accessible names, and the stage has an `alt`/label.
 Needs: L2.

@@ -1,0 +1,51 @@
+/* Figma 42:170: padding 16/20, gap 12; the viewer stage fills the remaining height. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+}
+
+/* Title group left, chip right (gap 12). */
+.header {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+
+.titleGroup {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-0-5);
+}
+
+.subtitle {
+  color: var(--color-text-tertiary);
+}
+
+/* Name and meta left, status badge right (gap 12, centred). */
+.info {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-0-5);
+  min-width: 0;
+}
+
+.meta {
+  color: var(--color-text-secondary);
+}
+
+/* Mobile (42:752): padding 16. */
+@media (width < 1280px) {
+  .card {
+    padding: var(--space-4);
+  }
+}

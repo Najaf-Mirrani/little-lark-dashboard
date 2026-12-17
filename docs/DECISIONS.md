@@ -108,7 +108,16 @@ The Stock header is drawn as **Sorted** (text/primary + sort icon) and the rows 
 
 The KPI card component (5:185) colours the icon by tone (Accent → icon/accent, blue). On the dashboard, the **Products** card instance (6:220 desktop, 14:960 mobile) overrides its icon to **icon/primary** (#36364A) on the blue tile. The other three cards keep their tone colour, including "Units sold this week" (also Accent, blue icon). Checked in both the original file and the copy. Built as `KpiCard neutralIcon`. It reads as "neutral info" versus the sales card; if it's an unintended override, removing the prop restores the blue.
 
-## B. Library choices (nothing installed yet)
+### D18 · 3D viewer details (decided 2026-12-17, while building L2)
+
+- **Assets** live in `src/assets/models/` and `src/assets/renders/` (moved from `public/`, same files as the `toy-biplane-assets` zip), so Vite bundles them with hashed names.
+- **Model colours:** the `.glb` stores its base colours as sRGB (the fuselage is #2563EB ÷ 255), but glTF reads them as linear, so it rendered washed out. They're converted to linear once on load; the file itself is untouched.
+- **Camera,** matched by eye to the renders: theta 30° and phi 70° frame it like `Angle=0°, Zoom=Fit`, at 115% of model-viewer's framing distance (about 180px wide, as in Figma). Theta goes down as the render angle goes up. Vertical tilt is locked, so drag only turns the plane.
+- **Zoom** narrows the field of view (the camera doesn't move); 2× is exactly half the tangent, measured from model-viewer's actual fit angle. The zoom buttons jump to Fit or 2× (the two designed states); scroll and pinch go anywhere in between.
+- **Rotate buttons** snap to the 8 render angles (±45° from the nearest one after a drag), so the status line can say "45°".
+- **Loading and fallback:** the 0° render is the poster. The buttons already work on the renders while the model loads, and the model opens at that angle and zoom. Without WebGL, or if loading fails, the renders stay and the "Drag to rotate" hint is hidden.
+
+## B. Library choices
 
 ### L1 · Chart (decided 2026-12-17: recommendation accepted)
 
@@ -132,6 +141,8 @@ The Handoff is explicit: **"load toy-biplane.glb"**, drag rotates 360°, 45° bu
 | Image sequence (the 8 renders)                                        | Tiny, no WebGL                                                                                                                                                                                                                             | Only 45° steps, so drag is choppy; contradicts "load the .glb"                            |
 
 **Recommendation:** `<model-viewer>`, lazy-loaded. Use `toy-biplane-000.png` from the zip as the `poster`, so the card looks right before the model loads. Keep the 8 renders as a fallback if WebGL is unavailable.
+
+**Installed 2026-12-17:** `@google/model-viewer` 4.4 and its peer `three` 0.183. Details in D18.
 
 ### L3 · Side panel and dropdown accessibility (decided 2026-12-17: recommendation accepted)
 

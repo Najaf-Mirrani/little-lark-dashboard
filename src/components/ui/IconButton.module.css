@@ -14,18 +14,20 @@
   transition: background-color var(--duration-fast) var(--ease-in);
 }
 
-.iconButton:hover:not(:disabled) {
+.iconButton:hover:not(:disabled, [aria-disabled='true']) {
   background: var(--color-bg-hover);
 }
 
 /* Pressed (DECISIONS D6): one step darker than hover. */
-.iconButton:active:not(:disabled) {
+.iconButton:active:not(:disabled, [aria-disabled='true']) {
   background: var(--color-bg-muted);
   transition: none;
 }
 
-/* The 3D viewer's zoom buttons show 40% opacity at their limit (Figma 50:280, 63:514). */
-.iconButton:disabled {
+/* The 3D viewer's zoom buttons show 40% opacity at their limit (Figma 50:280, 63:514).
+   aria-disabled keeps such a button focusable, so focus isn't lost when it reaches the limit. */
+.iconButton:disabled,
+.iconButton[aria-disabled='true'] {
   opacity: 0.4;
   cursor: not-allowed;
 }

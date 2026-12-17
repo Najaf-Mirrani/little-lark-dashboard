@@ -21,3 +21,9 @@ export const stockSummary = {
   /** Change vs last week, in percent. */
   soldChangePercent: 8,
 } as const
+
+/** Best seller this week (Figma 42:170). Name and stock come from the product list. */
+export const bestSeller = {
+  sku: 'TOY-2087',
+  soldThisWeek: 18,
+} as const

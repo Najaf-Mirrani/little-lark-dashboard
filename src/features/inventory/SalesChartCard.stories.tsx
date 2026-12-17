@@ -60,7 +60,7 @@ export const ArrowKeysMoveBetweenWeeks: Story = {
     await userEvent.tab()
     await userEvent.keyboard('{ArrowLeft}')
     await expect(weekButtons(canvas)[4]).toHaveFocus()
-    await expect(canvas.getByRole('tooltip')).toHaveTextContent(
+    await expect(await canvas.findByRole('tooltip')).toHaveTextContent(
       'Week 47 · 16–22 Nov381 units sold · +13%',
     )
 
