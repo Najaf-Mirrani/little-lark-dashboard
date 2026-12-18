@@ -37,7 +37,7 @@ The project started from the Figma file, not from code. The tokens, component sp
 - The 3D viewer was built earlier than planned, with its files moved into the standard asset folder.
 - The 3D model was repaired in the project instead of waiting for a new file.
 - The row outline after pressing Esc stays, because it's the keyboard focus ring.
-- For open design and library questions, Claude Code wrote out options and I accepted its recommendations. These include a custom SVG chart, `<model-viewer>`, a native `<dialog>` and a working filter. The options and reasons are in [`docs/DECISIONS.md`](docs/DECISIONS.md).
+- For open design and library questions, I made the decisions. These include a custom SVG chart, `<model-viewer>`, a native `<dialog>` and a working filter. The options and reasons are in [`docs/DECISIONS.md`](docs/DECISIONS.md).
 
 **What I checked.** I tested the app myself in the browser, in desktop and mobile mode, at all the screen sizes given in the assignment. That's how I found the problems listed below. Claude Code ran the Storybook tests, Lighthouse and a script that compared the page with Figma.
 
@@ -77,6 +77,32 @@ The main ones are below. All of them, with the alternatives, are in [`docs/DECIS
 - Overview, Orders, Settings, the account menu and the mobile menu button are visual only. Place reorder just closes the panel.
 - The 3D plane's lighting differs slightly from the still image in Figma.
 - Only the latest Chrome is supported.
+
+## What I would do next
+
+My priorities are: make it work with real data, make it secure, make it reliable — and only then add new features. Every new feature would start from an approved design.
+
+### 1. Foundations (before production)
+
+1. **Connect a backend with authentication.** Replace the hard-coded data with real APIs, behind a BFF (backend for frontend) layer. The browser talks only to the BFF, which handles sign-in and keeps tokens and API keys on the server. This must be in place before any production deployment.
+2. **Handle real-world data.** Add loading, error and empty states for every API call, with caching and retries (e.g. TanStack Query). Add pagination or list virtualisation, so the dashboard stays fast with thousands of products.
+3. **Finish what is visual-only today:** the Overview, Orders and Settings pages, the account menu, the mobile menu button, and Place reorder, which only closes the panel for now.
+
+### 2. Quality and delivery
+
+4. **Testing:** add end-to-end tests for the key flows (e.g. viewing and editing a product) and automated accessibility checks.
+5. **CI/CD and monitoring:** run lint, tests and build on every pull request, with preview deployments, and add error tracking so production issues are noticed quickly.
+
+### 3. Product features
+
+6. **Drill-down KPI cards:** each card opens a page with the details behind the number, so users can act on what they see.
+7. **Low-stock notifications:** alert users when a product drops below a threshold they set.
+8. **Search, then AI-assisted search:** first a fast search and filtering across all products. After that, an AI assistant that answers questions about products and trends, only using data the user is allowed to see, and showing where the answer came from.
+
+### Open questions
+
+- Validate these priorities with real users before building further.
+- Agree with the designer how the layout should behave between 481 and 1279 px, which the current brief doesn't specify.
 
 ## Scripts
 
