@@ -58,6 +58,12 @@
   background: var(--color-bg-hover);
 }
 
+/* Pressed (DECISIONS D6): one step darker than hover. */
+.select:active:not(:disabled) {
+  background: var(--color-bg-muted);
+  transition: none;
+}
+
 /* Focus: 2px border/focus, drawn inside (border + 1px inset shadow, no layout shift). */
 .select:focus-visible {
   outline: none;
@@ -151,6 +157,11 @@
   .option:focus-visible {
     outline: none;
     background: var(--color-bg-hover);
+  }
+
+  .option:active {
+    background: var(--color-bg-muted);
+    transition: none;
   }
 
   .option:checked {

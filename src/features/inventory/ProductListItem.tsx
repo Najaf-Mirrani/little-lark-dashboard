@@ -30,7 +30,11 @@ export function ProductListItem({ product, selected = false, onSelect }: Product
         aria-haspopup="dialog"
         onClick={() => onSelect(product)}
       >
-        <ProductThumbnail name={product.name} category={product.category} />
+        <ProductThumbnail
+          name={product.name}
+          category={product.category}
+          tone={product.thumbnailTone}
+        />
         <span className={styles.body}>
           <span className={`text-body-medium ${styles.name}`}>{product.name}</span>
           <span className={`text-caption ${styles.meta}`}>

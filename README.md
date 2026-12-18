@@ -1,15 +1,82 @@
 # Little Lark · Inventory dashboard
 
-Front-end assignment: an inventory dashboard for a children's store, built with React and TypeScript from a Figma design.
+Front-end assignment: an inventory dashboard for a children's store, built with React and TypeScript from a Figma design. One page, for desktop (1280px and up) and mobile (below 1280px).
 
-> Work in progress. The full README (choices, write-up and how Claude Code was used) is written in the last step of `docs/PLAN.md`.
+![The dashboard on desktop](docs/media/desktop.png)
+
+See it move: [desktop clip](docs/media/interactions-desktop.mp4) · [mobile clip](docs/media/interactions-mobile.mp4) (about 23 seconds each).
 
 ## Getting started
+
+You need a recent Node.js (built with Node 26) and the latest Chrome, the browser named in the brief.
 
 ```bash
 npm install
 npm run dev        # http://localhost:5173
+npm run storybook  # component library, http://localhost:6006
 ```
+
+## Write-up
+
+The project started from the Figma file, not from code. The tokens, component specs and handoff notes were first written down in `docs/`, with options for every open question. The page was then built in small steps: tokens, components with Storybook, KPI cards, chart, best seller, table, side panel, mobile layout and accessibility. Where possible it uses what the browser already offers, such as `<dialog>`, a customisable `<select>` and CSS transitions, because that gives keyboard support and focus handling with less code.
+
+## How I used Claude Code
+
+**My approach.** Claude Code generated the boilerplate, component code, tests and documentation, while I owned the sequencing, the final architecture and edge-case decisions, manual QA and the git commits. I had it write a spec before any feature code and then build one step at a time.
+
+**What I asked it to do**
+
+- Extract the tokens, component specs and handoff notes from Figma into `docs/`, without guessing: _"Don't guess a value you couldn't read from Figma. Mark it `TODO(verify)`."_
+- Build the components with all their states, then Storybook stories and basic tests, and only then the page.
+- Build the page in steps: KPI cards, chart, best seller, products table, side panel, mobile layout.
+- Compare the finished page with Figma and report before changing anything: _"check every small detail first and tell me."_
+
+**What I decided**
+
+- All components had to be finished, including hover and selected states, before work on the page began.
+- The 3D viewer was built earlier than planned, with its files moved into the standard asset folder.
+- The 3D model was repaired in the project instead of waiting for a new file.
+- The row outline after pressing Esc stays, because it's the keyboard focus ring.
+- For open design and library questions, Claude Code wrote out options and I accepted its recommendations. These include a custom SVG chart, `<model-viewer>`, a native `<dialog>` and a working filter. The options and reasons are in [`docs/DECISIONS.md`](docs/DECISIONS.md).
+
+**What I checked.** I tested the app myself in the browser, in desktop and mobile mode, at all the screen sizes given in the assignment. That's how I found the problems listed below. Claude Code ran the Storybook tests, Lighthouse and a script that compared the page with Figma.
+
+**What I had corrected**
+
+- **Products icon:** I noticed that its colour on the dashboard didn't match Figma and had it corrected. Figma uses a darker icon on that one card, which Claude Code had missed.
+- **3D plane:** it looked hollow. The supplied file had most of its parts inside out. I raised this with the assignment giver, and later had the file repaired.
+- **Table columns:** they moved when the side panel opened. Claude Code's first fix made the whole page 15px too narrow, which the Figma comparison later caught.
+- **Filter labels on mobile:** they scrolled over the top bar.
+
+**What I'd do differently.** I would test with a visible scrollbar from the start, because that's where the moving columns came from.
+
+## Choices
+
+The main ones are below. All of them, with the alternatives, are in [`docs/DECISIONS.md`](docs/DECISIONS.md).
+
+**Technical**
+
+- **Chart:** custom SVG. Six points don't need a chart library, and it can follow Figma's curve exactly. Every week can be reached with the keyboard.
+- **3D viewer:** Google's `<model-viewer>`, loaded separately so it doesn't hold up the page. The Figma render shows while it loads, and stays if WebGL isn't available.
+- **Side panel and supplier list:** a native `<dialog>` and a native `<select>`, styled and animated with CSS.
+- **Motion:** CSS only, using Figma's duration and easing tokens. With reduced motion turned on, changes are instant.
+
+**Where the design left room**
+
+- **Focus ring on table rows is intentional.** When the panel closes, focus returns to the row that opened it. After closing with Esc, the browser shows our 2px focus ring there, so keyboard users can see where they are. Figma doesn't draw a focus state for rows, so they use the same ring as the buttons.
+- **The filter works.** The handoff says it isn't needed, but tabs that select and change nothing feel broken.
+- **Pressed states** aren't in Figma. They use the next darker background token.
+- **Between 480 and 1280px** the mobile layout stays 480px wide and centred, as the design only covers 320 to 480.
+- **Mobile KPI cards** in a row have equal heights. In Figma the first two are uneven, which looks like a side effect of its layout.
+- **On mobile the side panel fills the screen,** and the quantity field isn't focused automatically, so the keyboard doesn't cover it.
+- **Sky Hopper's thumbnail is green,** as on every Figma screen, although the component's description says toys are blue.
+- **The 3D model was repaired.** In the supplied file most parts were inside out, so the plane looked hollow. `scripts/repair-model.mjs` fixed that without changing its shape.
+
+## Known gaps
+
+- Overview, Orders, Settings, the account menu and the mobile menu button are visual only. Place reorder just closes the panel.
+- The 3D plane's lighting differs slightly from the still image in Figma.
+- Only the latest Chrome is supported.
 
 ## Scripts
 
@@ -26,9 +93,13 @@ npm run dev        # http://localhost:5173
 | `npm run build-storybook` | Static build of the component library   |
 | `npm run icons`           | Regenerate `iconPaths.ts` from the SVGs |
 
+## Testing
+
+The component tests are Storybook `play` functions next to each component. They check behaviour and accessibility: names and roles, keyboard use, the stock rule, filtering and the side panel. Open a story to see its results in the Interactions panel.
+
 ## Stack
 
-Vite · React 19 · TypeScript (strict) · CSS Modules with design tokens from Figma as CSS custom properties. No UI or chart libraries.
+Vite · React 19 · TypeScript (strict) · CSS Modules, with the Figma design tokens as CSS custom properties · `<model-viewer>` with three.js for the 3D plane · Storybook. No UI or chart libraries.
 
 ## Project structure
 
@@ -46,7 +117,7 @@ src/
   assets/renders/      8 renders of the biplane (poster while loading, fallback without WebGL)
   types/               Type declarations (the <model-viewer> JSX element)
 docs/                  Spec, tokens, components, decisions, plan, Figma exports
-scripts/               Helpers that turn the Figma file JSON into the specs in docs/figma/
+scripts/               Figma JSON → specs in docs/figma/, icon generator, 3D model repair
 ```
 
 ## Docs

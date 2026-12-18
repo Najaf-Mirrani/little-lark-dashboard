@@ -14,8 +14,12 @@
     color var(--duration-fast) var(--ease-in);
 }
 
-.icon {
+.secondary {
   color: var(--color-icon-secondary);
+}
+
+.primary {
+  color: var(--color-icon-primary);
 }
 
 .label {

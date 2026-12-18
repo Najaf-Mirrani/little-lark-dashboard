@@ -24,6 +24,9 @@
   gap: var(--space-4);
   min-width: 0;
   padding: var(--space-4) var(--space-5);
+  /* Own stacking context: z-indexes inside the page (segment labels, chart tooltip) stay
+     below the sticky app bar. */
+  isolation: isolate;
 }
 
 .appBar {

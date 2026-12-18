@@ -4,13 +4,14 @@ Each item gives the conflict or gap, the options, and a recommendation. All reco
 
 ## A. Gaps or contradictions between the brief, the Handoff notes and Figma
 
-### D1 · Sky Hopper thumbnail colour (decided 2026-12-17: recommendation accepted)
+### D1 · Sky Hopper thumbnail colour (changed 2026-12-18: option (b), follow the screens)
 
 The thumbnail rule says **Toys = Blue**, but every screen draws Sky Hopper (Toys) with the **Green** tone ("S" on bg/success-subtle).
 
 - (a) Follow the rule (Blue). This is consistent, but differs from the screens graders compare against.
 - (b) Follow the screens (Green). Matches the screens pixel for pixel, but needs a per-product override.
 - **Recommendation:** (a), and say so in the README. Category drives the tone, and a rule beats a one-off. If you'd rather maximise visual match, pick (b).
+- **Changed:** (b). All three screens show green, and the screens are what the build is compared with. `thumbnailTone` on the product overrides the category's tone; the rule still applies to every other product.
 
 ### D2 · Segmented control: working filter or visual only? (decided 2026-12-17: recommendation accepted)
 
@@ -110,12 +111,16 @@ The KPI card component (5:185) colours the icon by tone (Accent → icon/accent,
 
 ### D18 · 3D viewer details (decided 2026-12-17, while building L2)
 
-- **Assets** live in `src/assets/models/` and `src/assets/renders/` (moved from `public/`, same files as the `toy-biplane-assets` zip), so Vite bundles them with hashed names.
-- **Model colours:** the `.glb` stores its base colours as sRGB (the fuselage is #2563EB ÷ 255), but glTF reads them as linear, so it rendered washed out. They're converted to linear once on load; the file itself is untouched.
+- **Assets** live in `src/assets/models/` and `src/assets/renders/` (moved from `public/`; from the `toy-biplane-assets` zip, with the model repaired as below), so Vite bundles them with hashed names.
+- **Model repair (2026-12-18):** the delivered `.glb` looked hollow and washed out. In 12 of its 16 meshes the triangles face inward, it has no vertex normals, and its base colours are sRGB (the fuselage is #2563EB ÷ 255) where glTF expects linear. `scripts/repair-model.mjs` fixed the file once: it turns the inside-out parts around, adds normals (smooth below 45°, sharp above) and converts the colours. The shapes are unchanged. The original is in git history (`f9e14a9`).
 - **Camera,** matched by eye to the renders: theta 30° and phi 70° frame it like `Angle=0°, Zoom=Fit`, at 115% of model-viewer's framing distance (about 180px wide, as in Figma). Theta goes down as the render angle goes up. Vertical tilt is locked, so drag only turns the plane.
 - **Zoom** narrows the field of view (the camera doesn't move); 2× is exactly half the tangent, measured from model-viewer's actual fit angle. The zoom buttons jump to Fit or 2× (the two designed states); scroll and pinch go anywhere in between.
 - **Rotate buttons** snap to the 8 render angles (±45° from the nearest one after a drag), so the status line can say "45°".
 - **Loading and fallback:** the 0° render is the poster. The buttons already work on the renders while the model loads, and the model opens at that angle and zoom. Without WebGL, or if loading fails, the renders stay and the "Drag to rotate" hint is hidden.
+
+### D19 · Focus ring on a row after the panel closes (decided 2026-12-18: keep it)
+
+Closing the panel returns focus to the row that opened it. After Esc the browser treats that as keyboard use and shows the focus ring; after a mouse click it normally doesn't. Figma has no focus state for rows. **Intentional:** keyboard users need to see where they are (WCAG 2.4.7), so rows use the same 2px `border/focus` ring as the buttons, drawn inside because the card clips anything outside.
 
 ## B. Library choices
 
@@ -129,6 +134,8 @@ The KPI card component (5:185) colours the icon by tone (Accent → icon/accent,
 | visx                                 | Low-level, flexible                                                                                                                                               | Still a dependency set; you assemble everything yourself anyway                           |
 
 **Recommendation:** custom SVG with a small hand-written monotone curve, or `d3-shape` if you prefer a proven curve. Six points and a fixed domain don't justify a charting library, and fidelity is graded.
+
+**Update 2026-12-18:** the monotone curve was replaced by Figma's exact one (control points halfway between two weeks, level with each point). It doesn't overshoot either, and it's less code (`src/lib/smoothPath.ts`).
 
 ### L2 · 360° viewer (decided 2026-12-17: recommendation accepted)
 

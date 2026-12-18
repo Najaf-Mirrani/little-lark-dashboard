@@ -39,7 +39,7 @@ export const States: Story = {
   decorators: [(Story) => Story()],
   render: () => (
     <StateGrid
-      states={['default', 'hover', 'focus', 'disabled']}
+      states={['default', 'hover', 'pressed', 'focus', 'disabled']}
       rows={[
         {
           label: 'select',

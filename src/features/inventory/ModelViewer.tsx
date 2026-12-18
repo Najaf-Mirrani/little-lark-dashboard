@@ -51,16 +51,18 @@ const fovFor = (zoom: number) => `${zoomedFov(FOV_FIT, zoom)}deg`
 const normalize = (degrees: number) => ((Math.round(degrees) % 360) + 360) % 360
 
 /**
- * The .glb stores its colours as sRGB (the fuselage is #2563eb / 255), but glTF reads them
- * as linear, so the model looks washed out next to the renders. Convert them once on load.
+ * Focus lands on an element inside <model-viewer>'s shadow DOM, which our global focus ring
+ * can't reach. This gives it the same ring (custom properties do inherit into it), drawn
+ * inside the stage.
  */
-function fixMaterialColours(viewer: ModelViewerElement) {
-  const toLinear = (c: number) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)
-  for (const material of viewer.model?.materials ?? []) {
-    const [r, g, b, a] = material.pbrMetallicRoughness.baseColorFactor
-    material.pbrMetallicRoughness.setBaseColorFactor([toLinear(r), toLinear(g), toLinear(b), a])
+const focusRingStyles = new CSSStyleSheet()
+focusRingStyles.replaceSync(`
+  :focus-visible {
+    outline: var(--focus-ring-width) solid var(--focus-ring-color);
+    outline-offset: calc(-1 * var(--focus-ring-width));
+    border-radius: var(--radius-md);
   }
-}
+`)
 
 interface ModelViewerProps {
   /** Describes the product, e.g. "Sky Hopper biplane". */
@@ -94,7 +96,7 @@ export function ModelViewer({ alt }: ModelViewerProps) {
     if (!viewer || !supportsWebGL()) return
 
     const onLoad = () => {
-      fixMaterialColours(viewer)
+      viewer.shadowRoot?.adoptedStyleSheets.push(focusRingStyles)
       const view = viewRef.current
       viewer.cameraOrbit = orbitFor(view.angle)
       viewer.fieldOfView = fovFor(view.zoomLevel)

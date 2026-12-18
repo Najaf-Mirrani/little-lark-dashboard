@@ -5,7 +5,8 @@
  * Variable names match the ones Figma shows next to each token, e.g. bg/page → --color-bg-page.
  * Full table with Figma names: docs/TOKENS.md.
  *
- * Rule: component CSS uses these variables only. No raw hex, px spacing, shadows or durations.
+ * Rule: component CSS uses these variables for colour, spacing, type, radius, shadow and motion.
+ * Component-specific sizes from Figma (an 18px icon, a 28px tile) are commented constants.
  */
 
 :root {
@@ -141,7 +142,7 @@
   /*
    * Breakpoint: 1280px. At or above, the desktop layout; below, the mobile layout
    * (designed at 393, fluid 320–480). CSS variables can't be used in @media, so
-   * write it literally: @media (width >= 1280px). JS: src/lib/breakpoints.ts.
+   * write it literally: @media (width >= 1280px).
    */
 }
 

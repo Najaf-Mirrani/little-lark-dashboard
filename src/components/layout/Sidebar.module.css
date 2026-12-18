@@ -74,10 +74,12 @@
   min-width: 0;
 }
 
-/* Visual-only menu trigger (DECISIONS D15): the bare 18px icon from Figma, focusable. */
+/* Visual-only menu trigger (DECISIONS D15): the bare 18px icon from Figma. The padding makes
+   the click target 26px (WCAG asks for 24px); the margin keeps the icon where Figma has it. */
 .accountMenu {
   display: inline-flex;
-  padding: 0;
+  margin: calc(-1 * var(--space-1));
+  padding: var(--space-1);
   border: 0;
   border-radius: var(--radius-sm);
   background: none;
@@ -87,4 +89,11 @@
 
 .accountMenu:hover {
   color: var(--color-icon-primary);
+}
+
+/* Pressed (DECISIONS D6). */
+.accountMenu:active {
+  background: var(--color-bg-muted);
+  color: var(--color-icon-primary);
+  transition: none;
 }

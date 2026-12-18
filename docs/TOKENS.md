@@ -4,7 +4,7 @@ Source: Figma **🎨 Foundations** page (node `18:1070` colours, `9:209` type, `
 Values were read with the Figma MCP `get_variable_defs` and cross-checked against the REST API file JSON on 2026-12-17.
 
 Figma already names the CSS variables (each colour swatch is labelled `var(--color-…)`), so code uses **those exact names**.
-Everything lives in `src/styles/tokens.css`. No raw hex, px or ms values in component CSS; if a value isn't here, it's `TODO(verify)`.
+Everything lives in `src/styles/tokens.css`. No raw hex or ms values, and no px spacing, in component CSS (component-specific sizes from Figma are commented constants); if a value isn't here, it's `TODO(verify)`.
 
 ## Colour (collection "Color", mode Light)
 
@@ -164,4 +164,4 @@ These sizes appear in the screens but aren't Foundations tokens. They're compone
 - `≥ 1280px`: desktop layout (sidebar, table)
 - `< 1280px`: mobile layout (app bar, 2×2 KPI grid, list). Designed at 393px and fluid from 320 to 480px.
 
-CSS custom properties can't be used inside `@media` queries, so the breakpoint lives as a documented constant (`1280px`) in one shared place: a `custom-media`-style comment in `tokens.css`, plus `BREAKPOINT_DESKTOP` in `src/lib/breakpoints.ts` for JS.
+CSS custom properties can't be used inside `@media` queries, so stylesheets write the breakpoint (`1280px`) literally; it's documented in a comment in `tokens.css`.

@@ -47,6 +47,17 @@ export function RestockPanel({ product, open, onClose }: RestockPanelProps) {
     }
   }, [open])
 
+  // The page can't scroll while the panel is open (see the CSS). If it had a scrollbar, keep
+  // that space reserved, so the page doesn't widen and shift under the panel.
+  useEffect(() => {
+    const page = document.documentElement
+    if (!open || page.scrollHeight <= page.clientHeight) return
+    page.style.scrollbarGutter = 'stable'
+    return () => {
+      page.style.scrollbarGutter = ''
+    }
+  }, [open])
+
   /** A click on the dialog element itself (not its content) is a click on the scrim. */
   function closeOnScrimClick(event: MouseEvent<HTMLDialogElement>) {
     if (event.target === event.currentTarget) onClose()
@@ -93,7 +104,12 @@ function RestockForm({ product, onDone }: RestockFormProps) {
   return (
     <form className={styles.form} onSubmit={placeReorder} noValidate>
       <header className={styles.header}>
-        <ProductThumbnail name={product.name} category={product.category} size="lg" />
+        <ProductThumbnail
+          name={product.name}
+          category={product.category}
+          tone={product.thumbnailTone}
+          size="lg"
+        />
         <div className={styles.headerText}>
           <p className={`text-caption ${styles.meta}`}>
             SKU {product.sku} · {product.category} · {product.ageRange}
@@ -105,7 +121,7 @@ function RestockForm({ product, onDone }: RestockFormProps) {
             Order more stock from the supplier.
           </p>
         </div>
-        <IconButton icon="x" label="Close" onClick={onDone} />
+        <IconButton icon="x" label="Close" className={styles.close} onClick={onDone} />
       </header>
 
       <div className={styles.body}>

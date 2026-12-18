@@ -14,8 +14,11 @@
   transition: background-color var(--duration-fast) var(--ease-in);
 }
 
-.iconButton:hover:not(:disabled, [aria-disabled='true']) {
-  background: var(--color-bg-hover);
+/* Only with a real pointer: on touch, :hover would stick after a tap. */
+@media (hover: hover) {
+  .iconButton:hover:not(:disabled, [aria-disabled='true']) {
+    background: var(--color-bg-hover);
+  }
 }
 
 /* Pressed (DECISIONS D6): one step darker than hover. */

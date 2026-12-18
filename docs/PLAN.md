@@ -80,12 +80,12 @@ Replace the placeholder with the real viewer (as decided in L2), lazy-loaded wit
 Needs: L2.
 **Check:** against the `component-viewer-3d.png` variants: the 0° framing looks like the `Angle=0°, Zoom=Fit` render, 2× zoom framing like `Zoom=2x`. Mouse drag, trackpad pinch and DevTools touch emulation all work. It never rotates on its own.
 
-### 11 · Microinteraction and accessibility pass
+### 11 · Microinteraction and accessibility pass (done 2026-12-18)
 
 Go through SPEC §6 row by row: hover, focus-visible and pressed on every interactive element; transition durations and easings from the tokens; `prefers-reduced-motion`; keyboard-only walkthrough (Tab order, Enter/Space on rows, arrows in the segmented control, Esc on the panel); a Lighthouse accessibility check; colour contrast of status text.
-**Check:** record a short screen capture of the interactions for the README.
+**Check:** record a short screen capture of the interactions for the README (`docs/media/`).
 
-### 12 · README and write-up
+### 12 · README and write-up (done 2026-12-18)
 
-Run instructions, stack and the decisions made (link to DECISIONS.md), known gaps, next improvements, and the 1–2 paragraph write-up including how Claude Code was used (from `AI_LOG.md`). Optional: deploy to Vercel or Netlify for a live demo.
+Run instructions, stack and the decisions made (link to DECISIONS.md), known gaps, next improvements, and the 1–2 paragraph write-up including how Claude Code was used. Optional: deploy to Vercel or Netlify for a live demo.
 **Check:** a fresh clone, then `npm install && npm run dev`, works.

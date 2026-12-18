@@ -6,13 +6,11 @@
   gap: var(--space-2);
   height: var(--size-control);
   padding: 0 var(--space-4);
-  border: 1px solid transparent;
+  border: 0;
   border-radius: var(--radius-md);
   font: var(--type-body-medium);
   white-space: nowrap;
-  transition:
-    background-color var(--duration-fast) var(--ease-in),
-    border-color var(--duration-fast) var(--ease-in);
+  transition: background-color var(--duration-fast) var(--ease-in);
 }
 
 /* Pressed (DECISIONS D6): no darker token exists for primary and ghost, so the
@@ -41,7 +39,7 @@
 /* ── Secondary ── */
 .secondary {
   background: var(--color-bg-surface);
-  border-color: var(--color-border-strong);
+  border: 1px solid var(--color-border-strong);
   color: var(--color-text-primary);
 }
 

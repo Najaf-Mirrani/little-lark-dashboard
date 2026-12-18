@@ -27,7 +27,11 @@ export function ProductRow({ product, selected = false, onSelect }: ProductRowPr
     >
       <td>
         <div className={styles.productCell}>
-          <ProductThumbnail name={product.name} category={product.category} />
+          <ProductThumbnail
+            name={product.name}
+            category={product.category}
+            tone={product.thumbnailTone}
+          />
           <div className={styles.nameGroup}>
             <button
               type="button"
@@ -53,7 +57,7 @@ export function ProductRow({ product, selected = false, onSelect }: ProductRowPr
       <td>
         <StatusBadge stock={product.stock} />
       </td>
-      <td className={styles.chevronCell}>
+      <td>
         <Icon name="chevron-right" size={16} className={styles.chevron} />
       </td>
     </tr>

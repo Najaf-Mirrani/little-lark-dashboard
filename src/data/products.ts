@@ -5,6 +5,9 @@
 
 export type Category = 'Toys' | 'Books' | 'Clothing' | 'Baby care'
 
+/** Colour of the thumbnail placeholder (Figma "Product thumbnail" 4:153). */
+export type ThumbnailTone = 'blue' | 'teal' | 'amber' | 'green'
+
 export interface Product {
   sku: string
   name: string
@@ -15,6 +18,8 @@ export interface Product {
   stock: number
   soldLast4Weeks: number
   suggestedOrder: number
+  /** Overrides the category's thumbnail tone. */
+  thumbnailTone?: ThumbnailTone
 }
 
 export const products: Product[] = [
@@ -47,5 +52,6 @@ export const products: Product[] = [
     stock: 54,
     soldLast4Weeks: 72,
     suggestedOrder: 20,
+    thumbnailTone: 'green', // green on every Figma screen, though Toys are blue (DECISIONS D1)
   },
 ]

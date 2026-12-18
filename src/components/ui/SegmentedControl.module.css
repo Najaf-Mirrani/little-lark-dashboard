@@ -51,6 +51,12 @@
   color: var(--color-text-primary);
 }
 
+/* Pressed (DECISIONS D6): the group is already bg/muted, so the label darkens instantly. */
+.segment:active {
+  color: var(--color-text-primary);
+  transition: none;
+}
+
 .segment:has(input:focus-visible) {
   outline: var(--focus-ring-width) solid var(--focus-ring-color);
 }

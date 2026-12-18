@@ -4,7 +4,7 @@ import { SALES_AXIS, SALES_YEAR, type WeekSales } from '@/data/sales'
 import { cn } from '@/lib/cn'
 import { formatPercentChange } from '@/lib/format'
 import { formatIsoWeekRange } from '@/lib/isoWeek'
-import { monotonePath } from '@/lib/smoothPath'
+import { smoothPath } from '@/lib/smoothPath'
 import { useElementSize } from '@/lib/useElementSize'
 import styles from './SalesChart.module.css'
 
@@ -63,7 +63,7 @@ export function SalesChart({ data, average }: SalesChartProps) {
   const crisp = (value: number) => Math.round(value) + 0.5
 
   const points = data.map((week, index) => ({ x: x(index), y: y(week.units) }))
-  const linePath = monotonePath(points)
+  const linePath = smoothPath(points)
   const areaPath =
     points.length > 0
       ? `${linePath}L${points[lastIndex].x},${bottom}L${points[0].x},${bottom}Z`

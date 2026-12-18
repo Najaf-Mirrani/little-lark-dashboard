@@ -2,7 +2,7 @@
    Cells are separated by a 16px gap (cell padding-right); rows have padding 20 left, 8 right. */
 .table {
   width: 100%;
-  border-collapse: collapse;
+  border-spacing: 0;
   table-layout: fixed;
 }
 
@@ -44,22 +44,29 @@
   width: calc(40px + var(--space-2));
 }
 
-/* Header row: bg/subtle, 1px border top and bottom. */
+/* Header row: bg/subtle, 40px cells plus a 1px border top and bottom (42 in all). */
 .headerRow {
-  border-block: 1px solid var(--color-border-default);
   background: var(--color-bg-subtle);
+}
+
+.headerRow th {
+  box-sizing: content-box;
+  border-block: 1px solid var(--color-border-default);
 }
 
 /* ── Rows ─────────────────────────────────────────────────────────────── */
 .row {
   position: relative;
   height: var(--size-row);
-  border-bottom: 1px solid var(--color-border-default);
   background: var(--color-bg-surface);
   color: var(--color-text-primary);
   font: var(--type-body);
   cursor: pointer;
   transition: background-color var(--duration-fast) var(--ease-in);
+}
+
+.row td {
+  border-bottom: 1px solid var(--color-border-default);
 }
 
 .row:hover {
@@ -141,6 +148,7 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-1-5);
+  vertical-align: top; /* same height with and without the icon */
 }
 
 .out-of-stock {
@@ -151,11 +159,7 @@
   color: var(--color-text-warning);
 }
 
-.chevronCell {
-  text-align: center;
-}
-
 .chevron {
+  margin-inline: auto;
   color: var(--color-icon-secondary);
-  vertical-align: middle;
 }

@@ -27,7 +27,7 @@ export function Sidebar() {
         </p>
         <ul aria-labelledby="nav-store" className={styles.list}>
           <li>
-            <NavItem icon="layout-dashboard" label="Overview" href="#overview" />
+            <NavItem icon="layout-dashboard" label="Overview" href="#overview" iconTone="primary" />
           </li>
           <li>
             <NavItem

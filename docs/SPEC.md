@@ -208,8 +208,8 @@ Layout: page bg `bg/page`, 12px inset, 12px gap.
 
 ## 7. Out of scope
 
-Backend, API or database · auth · working filters, search or sorting · notifications · the Revenue tab · Overview, Orders and Settings pages · real ordering · dark theme · automated tests · old browsers (latest Chrome only). The mobile menu button is visual only.
+Backend, API or database · auth · working filters (built anyway, DECISIONS D2), search or sorting · notifications · the Revenue tab · Overview, Orders and Settings pages · real ordering · dark theme · automated tests · old browsers (latest Chrome only). The mobile menu button is visual only.
 
 ## 8. Deliverables
 
-GitHub repo · README with run instructions and the choices made · a 1–2 paragraph write-up (process, choices, next improvements, how Claude Code was used: what was asked, what was checked or changed, and why; see `AI_LOG.md`) · optional live demo.
+GitHub repo · README with run instructions and the choices made · a 1–2 paragraph write-up (process, choices, next improvements, how Claude Code was used: what was asked, what was checked or changed, and why) · optional live demo.
