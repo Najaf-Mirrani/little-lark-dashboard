@@ -80,7 +80,7 @@ The main ones are below. All of them, with the alternatives, are in [`docs/DECIS
 
 ## What I would do next
 
-My priorities are: make it work with real data, make it secure, make it reliable — and only then add new features. Every new feature would start from an approved design.
+My priorities are: make it work with real data, make it secure, make it reliable and only then add new features. Every new feature would start from an approved design.
 
 ### 1. Foundations (before production)
 

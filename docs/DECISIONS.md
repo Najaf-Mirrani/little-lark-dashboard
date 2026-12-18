@@ -1,6 +1,6 @@
 # Decisions
 
-Each item gives the conflict or gap, the options, and a recommendation. All recommendations were accepted on 2026-12-17.
+Each item gives the conflict or gap, the options, and a recommendation. All items are decided. The recommended option was chosen unless the heading says otherwise.
 
 ## A. Gaps or contradictions between the brief, the Handoff notes and Figma
 
@@ -13,7 +13,7 @@ The thumbnail rule says **Toys = Blue**, but every screen draws Sky Hopper (Toys
 - **Recommendation:** (a), and say so in the README. Category drives the tone, and a rule beats a one-off. If you'd rather maximise visual match, pick (b).
 - **Changed:** (b). All three screens show green, and the screens are what the build is compared with. `thumbnailTone` on the product overrides the category's tone; the rule still applies to every other product.
 
-### D2 · Segmented control: working filter or visual only? (decided 2026-12-17: recommendation accepted)
+### D2 · Segmented control: working filter or visual only? (decided 2026-12-17)
 
 The brief says "All / Low stock / Out of stock segmented tabs". The Handoff says working filters are "not needed".
 
@@ -21,7 +21,7 @@ The brief says "All / Low stock / Out of stock segmented tabs". The Handoff says
 - (b) Make it filter: about 5 lines of code with 3 rows, and it needs an empty state (not designed).
 - **Recommendation:** (b). A control that visibly selects but does nothing feels broken. Each filter still matches one row, so no empty state is needed with this data.
 
-### D3 · Layout between 481 and 1279px (decided 2026-12-17: recommendation accepted)
+### D3 · Layout between 481 and 1279px (decided 2026-12-17)
 
 The mobile layout is used below 1280 and "stretches from 320 to 480". Nothing says what happens on a 768–1279 tablet.
 
@@ -29,7 +29,7 @@ The mobile layout is used below 1280 and "stretches from 320 to 480". Nothing sa
 - (b) Cap the content column at 480px and centre it.
 - **Recommendation:** (b). 480 comes from the note, so it's not an invented value. The app bar stays full width.
 
-### D4 · Mobile KPI card heights (decided 2026-12-17: recommendation accepted)
+### D4 · Mobile KPI card heights (decided 2026-12-17)
 
 In Figma the 2×2 grid cards keep their own heights ("Low stock" is 150, the others 132), so the first row is uneven.
 
@@ -37,7 +37,7 @@ In Figma the 2×2 grid cards keep their own heights ("Low stock" is 150, the oth
 - (b) Stretch each row to equal height (CSS grid's default).
 - **Recommendation:** (b). Probably just a side effect of Figma's wrap layout. It looks tidier and adds no values.
 
-### D5 · Side panel on mobile (decided 2026-12-17: recommendation accepted)
+### D5 · Side panel on mobile (decided 2026-12-17)
 
 "Opens the same side panel, full width." There's no mobile panel frame.
 
@@ -45,7 +45,7 @@ In Figma the 2×2 grid cards keep their own heights ("Low stock" is 150, the oth
 - (b) Full-bleed: 100% width and height, no inset, no radius.
 - **Recommendation:** (b). Reads as a native full-screen sheet and makes the most of a 320px screen.
 
-### D6 · Pressed states (decided 2026-12-17: recommendation accepted)
+### D6 · Pressed states (decided 2026-12-17)
 
 The brief explicitly wants pressed states on rows, buttons and nav items. Figma only has Default / Hover / Focus / Disabled.
 
@@ -53,7 +53,7 @@ The brief explicitly wants pressed states on rows, buttons and nav items. Figma 
 - (b) A transform such as `scale(0.98)`. That's an invented value.
 - **Recommendation:** (a) for surfaces (`bg/muted` is one step darker than `bg/hover`). Primary and Ghost buttons have no darker token than their hover colour, so pressed keeps the hover colour and drops the transition (the change is instant), so the press still feels distinct. Mark this `TODO(verify)` with the designer.
 
-### D7 · Supplier dropdown "opening and closing" (decided 2026-12-17: recommendation accepted)
+### D7 · Supplier dropdown "opening and closing" (decided 2026-12-17)
 
 Figma: "A native select is fine. The open menu … is not part of this assignment." The brief: the dropdown opening and closing is a wanted microinteraction.
 
@@ -62,20 +62,20 @@ Figma: "A native select is fine. The open menu … is not part of this assignmen
 - (c) A custom ARIA listbox. Full control, but much more code and accessibility risk.
 - **Recommendation:** (b).
 
-### D8 · Tooltip text for weeks 43–47 (decided 2026-12-17: recommendation accepted)
+### D8 · Tooltip text for weeks 43–47 (decided 2026-12-17)
 
 Figma only shows W48: "Week 48 · 23–29 Nov / 412 units sold · +8%". The W48 dates match ISO week 48 of **2026**, so the other weeks can be derived:
 W43 19–25 Oct (no % because there's no previous week shown), W44 26 Oct–1 Nov +18%, W45 2–8 Nov +8%, W46 9–15 Nov −3%, W47 16–22 Nov +13%, W48 23–29 Nov +8%.
 
 - **Recommendation:** use these, computed in code from the data. Leave out the % for W43. Use "−" (minus sign) for drops.
 
-### D9 · Supplier delivery times (decided 2026-12-17: recommendation accepted)
+### D9 · Supplier delivery times (decided 2026-12-17)
 
 Only "Tiny Steps Toys BV · delivers in 5–7 days" is known. The other two suppliers have no delivery time.
 
 - **Recommendation:** label the other options with the name only. Don't invent delivery times.
 
-### D10 · Quantity validation (decided 2026-12-17: recommendation accepted)
+### D10 · Quantity validation (decided 2026-12-17)
 
 Figma has an Error state for the input, but no rule or message.
 
@@ -124,7 +124,7 @@ Closing the panel returns focus to the row that opened it. After Esc the browser
 
 ## B. Library choices
 
-### L1 · Chart (decided 2026-12-17: recommendation accepted)
+### L1 · Chart (decided 2026-12-17)
 
 | Option                               | Pros                                                                                                                                                              | Cons                                                                                      |
 | ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
@@ -137,7 +137,7 @@ Closing the panel returns focus to the row that opened it. After Esc the browser
 
 **Update 2026-12-18:** the monotone curve was replaced by Figma's exact one (control points halfway between two weeks, level with each point). It doesn't overshoot either, and it's less code (`src/lib/smoothPath.ts`).
 
-### L2 · 360° viewer (decided 2026-12-17: recommendation accepted)
+### L2 · 360° viewer (decided 2026-12-17)
 
 The Handoff is explicit: **"load toy-biplane.glb"**, drag rotates 360°, 45° buttons, zoom 1×–2× with scroll, pinch or ±, never auto-rotates.
 
@@ -151,7 +151,7 @@ The Handoff is explicit: **"load toy-biplane.glb"**, drag rotates 360°, 45° bu
 
 **Installed 2026-12-17:** `@google/model-viewer` 4.4 and its peer `three` 0.183. Details in D18.
 
-### L3 · Side panel and dropdown accessibility (decided 2026-12-17: recommendation accepted)
+### L3 · Side panel and dropdown accessibility (decided 2026-12-17)
 
 | Option                                | Pros                                                                                                                                                                                                                                     | Cons                                                                         |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
@@ -161,7 +161,7 @@ The Handoff is explicit: **"load toy-biplane.glb"**, drag rotates 360°, 45° bu
 
 **Recommendation:** native `<dialog>` for the panel, and the customisable native `<select>` for the supplier (D7). Zero dependencies, best accessibility, and both fit "latest Chrome only".
 
-### L4 · Animation (decided 2026-12-17: recommendation accepted)
+### L4 · Animation (decided 2026-12-17)
 
 | Option                                                 | Pros                                                                               | Cons                                                                       |
 | ------------------------------------------------------ | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
