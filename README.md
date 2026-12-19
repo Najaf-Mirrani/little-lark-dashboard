@@ -56,6 +56,7 @@ The main ones are below. All of them, with the alternatives, are in [`docs/DECIS
 
 **Technical**
 
+- **No UI library:** all components are custom-built, because the handoff asks for your own components and a library's default styling would have to be overridden to match the design.
 - **Chart:** custom SVG. Six points don't need a chart library, and it can follow Figma's curve exactly. Every week can be reached with the keyboard.
 - **3D viewer:** Google's `<model-viewer>`, loaded separately so it doesn't hold up the page. The Figma render shows while it loads, and stays if WebGL isn't available.
 - **Side panel and supplier list:** a native `<dialog>` and a native `<select>`, styled and animated with CSS.
@@ -68,6 +69,7 @@ The main ones are below. All of them, with the alternatives, are in [`docs/DECIS
 - **Pressed states** aren't in Figma. They use the next darker background token.
 - **Between 480 and 1280px** the mobile layout stays 480px wide and centred, as the design only covers 320 to 480.
 - **Mobile KPI cards** in a row have equal heights. In Figma the first two are uneven, which looks like a side effect of its layout.
+- **Mobile KPI labels** are all centred next to their icon, as on desktop. In the mobile design only "Sold this week" is centred and the other three sit 5px higher, which looks like an inconsistency in the file.
 - **On mobile the side panel fills the screen,** and the quantity field isn't focused automatically, so the keyboard doesn't cover it.
 - **Sky Hopper's thumbnail is green,** as on every Figma screen, although the component's description says toys are blue.
 - **The 3D model was repaired.** In the supplied file most parts were inside out, so the plane looked hollow. `scripts/repair-model.mjs` fixed that without changing its shape.
@@ -76,6 +78,7 @@ The main ones are below. All of them, with the alternatives, are in [`docs/DECIS
 
 - Overview, Orders, Settings, the account menu and the mobile menu button are visual only. Place reorder just closes the panel.
 - The 3D plane's lighting differs slightly from the still image in Figma.
+- The filter tabs, stock badge and panel buttons are 1–3px off from Figma, because they are sized by their text and its width differs slightly in Chrome. The font, weight, size and letter-spacing are the same, so I left it rather than add widths that aren't in the design. What was measured and ruled out is in [`docs/AI_LOG.md`](docs/AI_LOG.md).
 - Only the latest Chrome is supported.
 
 ## What I would do next
@@ -123,6 +126,8 @@ My priorities are: make it work with real data, make it secure, make it reliable
 
 The component tests are Storybook `play` functions next to each component. They check behaviour and accessibility: names and roles, keyboard use, the stock rule, filtering and the side panel. Open a story to see its results in the Interactions panel.
 
+The assignment doesn't ask for automated tests. These are only here to check that each component works on its own, and Storybook also lets a reviewer look at the UI components one by one.
+
 ## Stack
 
 Vite · React 19 · TypeScript (strict) · CSS Modules, with the Figma design tokens as CSS custom properties · `<model-viewer>` with three.js for the 3D plane · Storybook. No UI or chart libraries.
@@ -153,3 +158,4 @@ scripts/               Figma JSON → specs in docs/figma/, icon generator, 3D m
 - [`docs/COMPONENTS.md`](docs/COMPONENTS.md): component inventory
 - [`docs/DECISIONS.md`](docs/DECISIONS.md): open questions and the decisions taken
 - [`docs/PLAN.md`](docs/PLAN.md): build order
+- [`docs/AI_LOG.md`](docs/AI_LOG.md): how the text width difference with Figma was investigated with Claude Code, and why it was left

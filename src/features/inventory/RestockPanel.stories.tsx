@@ -112,6 +112,16 @@ export const ScrimClickCloses: Story = {
   },
 }
 
+/** A close event that arrives late, after another row reopened the panel, doesn't close it again. */
+export const LateCloseEventIsIgnored: Story = {
+  play: async ({ canvas, userEvent }) => {
+    const row = await openRow(canvas, userEvent, 'Rainbow stacking rings')
+    dialog().dispatchEvent(new Event('close'))
+    await expect(dialog()).toHaveAttribute('open')
+    await expect(row.closest('tr')).toHaveAttribute('data-selected', 'true')
+  },
+}
+
 /** Quantity must be a whole number ≥ 1 (DECISIONS D10); otherwise the panel stays open. */
 export const QuantityValidation: Story = {
   play: async ({ canvas, userEvent }) => {

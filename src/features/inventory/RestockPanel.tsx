@@ -1,4 +1,11 @@
-import { useEffect, useRef, useState, type FormEvent, type MouseEvent } from 'react'
+import {
+  useEffect,
+  useRef,
+  useState,
+  type FormEvent,
+  type MouseEvent,
+  type SyntheticEvent,
+} from 'react'
 import { Button } from '@/components/ui/Button'
 import { IconButton } from '@/components/ui/IconButton'
 import { InputField } from '@/components/ui/InputField'
@@ -58,6 +65,14 @@ export function RestockPanel({ product, open, onClose }: RestockPanelProps) {
     }
   }, [open])
 
+  /**
+   * The browser sends `close` a moment after the dialog closes. If another row has reopened the
+   * panel by then, the event is out of date.
+   */
+  function handleClose(event: SyntheticEvent<HTMLDialogElement>) {
+    if (!event.currentTarget.open) onClose()
+  }
+
   /** A click on the dialog element itself (not its content) is a click on the scrim. */
   function closeOnScrimClick(event: MouseEvent<HTMLDialogElement>) {
     if (event.target === event.currentTarget) onClose()
@@ -69,7 +84,7 @@ export function RestockPanel({ product, open, onClose }: RestockPanelProps) {
       className={styles.panel}
       aria-labelledby="panel-title"
       aria-describedby="panel-desc"
-      onClose={onClose}
+      onClose={handleClose}
       onClick={closeOnScrimClick}
     >
       {/* Keyed so the form starts fresh for each product. */}

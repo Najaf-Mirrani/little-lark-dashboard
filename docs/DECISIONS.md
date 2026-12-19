@@ -122,6 +122,10 @@ The KPI card component (5:185) colours the icon by tone (Accent → icon/accent,
 
 Closing the panel returns focus to the row that opened it. After Esc the browser treats that as keyboard use and shows the focus ring; after a mouse click it normally doesn't. Figma has no focus state for rows. **Intentional:** keyboard users need to see where they are (WCAG 2.4.7), so rows use the same 2px `border/focus` ring as the buttons, drawn inside because the card clips anything outside.
 
+### D20 · Mobile KPI label alignment (decided 2026-12-19: centre all four)
+
+On mobile, Figma centres only "Sold this week" next to its icon. "Products", "Low stock" and "Out of stock" are aligned with the top of the icon, 5px higher. On desktop all four are centred, so this looks like an inconsistency in the file. We centre all four on mobile too. To confirm with the designer.
+
 ## B. Library choices
 
 ### L1 · Chart (decided 2026-12-17)
