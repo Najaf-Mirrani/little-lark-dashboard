@@ -105,6 +105,18 @@ export const HoverShowsTooltip: Story = {
   },
 }
 
+/** A click doesn't pin the tooltip: it still closes when the mouse leaves the chart. */
+export const ClickDoesNotPinTooltip: Story = {
+  decorators: Desktop.decorators,
+  play: async ({ canvas, userEvent }) => {
+    const week = weekButtons(canvas)[2]
+    await userEvent.click(week)
+    await expect(await canvas.findByRole('tooltip')).toHaveTextContent('Week 45')
+    await userEvent.unhover(week)
+    await waitFor(() => expect(canvas.queryByRole('tooltip')).not.toBeInTheDocument())
+  },
+}
+
 /** The card is a named region with the legend and an average for screen readers. */
 export const Structure: Story = {
   decorators: Desktop.decorators,

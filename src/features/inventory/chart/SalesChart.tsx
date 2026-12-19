@@ -1,4 +1,4 @@
-import { useId, useRef, useState, type KeyboardEvent } from 'react'
+import { useId, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
 import { ChartTooltip } from './ChartTooltip'
 import { SALES_AXIS, SALES_YEAR, type WeekSales } from '@/data/sales'
 import { cn } from '@/lib/cn'
@@ -87,6 +87,12 @@ export function SalesChart({ data, average }: SalesChartProps) {
     weekRefs.current[next]?.focus()
   }
 
+  /** A mouse click also focuses its week, so close the tooltip here unless the keyboard put it there. */
+  function handlePointerLeave(event: PointerEvent) {
+    setHoveredIndex(null)
+    if (event.pointerType === 'mouse' && !focusVisible) setDismissed(true)
+  }
+
   const ready = width > 0 && height > 0
 
   return (
@@ -100,7 +106,7 @@ export function SalesChart({ data, average }: SalesChartProps) {
           ))}
       </div>
 
-      <div ref={plotRef} className={styles.plot} onPointerLeave={() => setHoveredIndex(null)}>
+      <div ref={plotRef} className={styles.plot} onPointerLeave={handlePointerLeave}>
         {ready && (
           <svg className={styles.svg} width={width} height={height} aria-hidden="true">
             {SALES_AXIS.ticks.map((tick) => (
@@ -169,6 +175,8 @@ export function SalesChart({ data, average }: SalesChartProps) {
                 setFocusedIndex(null)
                 setFocusVisible(false)
               }}
+              // From here on the week is in use with a pointer, not the keyboard.
+              onPointerUp={() => setFocusVisible(false)}
               onKeyDown={(event) => moveFocus(event, index)}
             />
           ))}
