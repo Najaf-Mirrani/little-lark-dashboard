@@ -44,7 +44,7 @@ Backend, API or DB · auth · search, sorting, notifications · Overview, Orders
 ## File conventions
 
 - Named exports, one component per file, PascalCase; co-located `Component.module.css`.
-- `src/components/ui/`: generic pieces (Button, Badge, …). `src/components/layout/`: app shell. `src/features/inventory/`: dashboard-specific components. `src/data/`: hard-coded mock data. `src/lib/`: pure helpers.
+- `src/components/ui/`: generic pieces (Button, Badge, …). `src/components/layout/`: app shell. `src/features/inventory/`: dashboard-specific components, in a folder per section (`kpi`, `chart`, `best-seller`, `products`, `restock`). `src/data/`: hard-coded mock data. `src/lib/`: helpers and hooks.
 - Import with the `@/` alias.
 - Icons: `src/assets/icons/*.svg` are the Lucide SVGs exported from Figma. `npm run icons` turns them into `src/components/ui/iconPaths.ts`; use `<Icon name size>`, which draws inline SVG in `currentColor` with a fixed 1.75px stroke.
 - Never commit secrets. The Figma token lives outside the repo.

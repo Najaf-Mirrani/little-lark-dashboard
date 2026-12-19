@@ -6,7 +6,7 @@ import { ProductThumbnail } from './ProductThumbnail'
 const categories: Category[] = ['Toys', 'Books', 'Clothing', 'Baby care']
 
 const meta = {
-  title: 'UI/ProductThumbnail',
+  title: 'Inventory/ProductThumbnail',
   component: ProductThumbnail,
   args: { name: 'Rainbow stacking rings', category: 'Toys', size: 'md' },
   argTypes: {

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { expect, waitFor, within } from 'storybook/test'
 import { products, type Product } from '@/data/products'
-import { ProductsCard } from './ProductsCard'
+import { ProductsCard } from '@/features/inventory/products/ProductsCard'
 import { RestockPanel } from './RestockPanel'
 
 /** The products card and the panel, wired as on the page: a row opens its product. */

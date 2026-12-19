@@ -1,5 +1,5 @@
 import { getStockStatus, STOCK_STATUS_LABEL, type StockStatus } from '@/lib/stockStatus'
-import { Badge, type BadgeTone, type MeterLevel } from './Badge'
+import { Badge, type BadgeTone, type MeterLevel } from '@/components/ui/Badge'
 
 const TONE: Record<StockStatus, BadgeTone> = {
   'in-stock': 'success',

@@ -9,7 +9,7 @@ import {
 import { Button } from '@/components/ui/Button'
 import { IconButton } from '@/components/ui/IconButton'
 import { InputField } from '@/components/ui/InputField'
-import { ProductThumbnail } from '@/components/ui/ProductThumbnail'
+import { ProductThumbnail } from '@/features/inventory/products/ProductThumbnail'
 import { Select } from '@/components/ui/Select'
 import { StatTile } from '@/components/ui/StatTile'
 import type { Product } from '@/data/products'

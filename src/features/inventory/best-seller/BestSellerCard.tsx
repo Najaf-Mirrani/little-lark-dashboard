@@ -1,6 +1,6 @@
 import { Badge } from '@/components/ui/Badge'
 import { Card } from '@/components/ui/Card'
-import { StatusBadge } from '@/components/ui/StatusBadge'
+import { StatusBadge } from '@/features/inventory/products/StatusBadge'
 import { bestSeller } from '@/data/dashboard'
 import { products } from '@/data/products'
 import { ModelViewer } from './ModelViewer'

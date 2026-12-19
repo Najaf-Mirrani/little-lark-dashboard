@@ -1,10 +1,10 @@
 import { Icon } from '@/components/ui/Icon'
-import { ProductThumbnail } from '@/components/ui/ProductThumbnail'
-import { StatusBadge } from '@/components/ui/StatusBadge'
 import type { Product } from '@/data/products'
 import { cn } from '@/lib/cn'
 import { formatPrice } from '@/lib/format'
 import { getStockStatus } from '@/lib/stockStatus'
+import { ProductThumbnail } from './ProductThumbnail'
+import { StatusBadge } from './StatusBadge'
 import styles from './ProductListItem.module.css'
 
 interface ProductListItemProps {

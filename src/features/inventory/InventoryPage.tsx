@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import type { Product } from '@/data/products'
 import { ChartRow } from './ChartRow'
-import { KpiRow } from './KpiRow'
+import { KpiRow } from './kpi/KpiRow'
 import { PageHeader } from './PageHeader'
-import { ProductsCard } from './ProductsCard'
-import { RestockPanel } from './RestockPanel'
+import { ProductsCard } from './products/ProductsCard'
+import { RestockPanel } from './restock/RestockPanel'
 
-/** The inventory dashboard page. Sections are added step by step (docs/PLAN.md). */
+/** The inventory dashboard page. */
 export function InventoryPage() {
   const [panelProduct, setPanelProduct] = useState<Product>()
   const [panelOpen, setPanelOpen] = useState(false)

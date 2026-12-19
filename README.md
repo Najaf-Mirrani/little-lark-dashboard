@@ -139,9 +139,9 @@ src/
   app/                 App root
   components/ui/       Generic building blocks (Button, Badge, …)
   components/layout/   App shell (sidebar, app bar)
-  features/inventory/  Dashboard sections (KPI cards, chart, table, side panel, 3D viewer)
+  features/inventory/  The inventory page, with a folder per section: kpi, chart, best-seller, products, restock
   data/                Hard-coded mock data
-  lib/                 Pure helpers
+  lib/                 Helpers and hooks
   styles/              Design tokens and global styles
   assets/icons/        Icons exported from Figma (Lucide)
   assets/models/       toy-biplane.glb (best seller 3D model, shown with <model-viewer>)
