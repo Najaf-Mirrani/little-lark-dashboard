@@ -100,7 +100,7 @@ Reference renders: `docs/figma/screen-01-dashboard.png`, `screen-02-side-panel.p
 - **Tokens only:** colour, spacing, type, radius, elevation and motion from `TOKENS.md`. No invented values; mark unknowns `TODO(verify)`.
 - **Fonts:** Playfair Display (headings) and Lato (body), from Google Fonts.
 - **Status rule:** stock `0` → **Out of stock** (danger), `1–10` → **Low stock** (warning), `> 10` → **In stock** (success).
-- **Suppliers:** Tiny Steps Toys BV (default) · Happy Hands Trading · Nordic Play Supply. The selected label reads "Tiny Steps Toys BV · delivers in 5–7 days" (delivery text for the other two: TODO(verify), not in Figma).
+- **Suppliers:** Tiny Steps Toys BV (default) · Happy Hands Trading · Nordic Play Supply. The selected label reads "Tiny Steps Toys BV · delivers in 5–7 days" (the other two show the name only: their delivery times aren't in Figma, see DECISIONS D9).
 - **Breakpoint:** `≥ 1280px` desktop, `< 1280px` mobile layout.
 - **Browser:** latest Chrome only.
 - **Accessibility is polish:** semantic HTML, visible focus rings (2px `border/focus`, outside), keyboard support for rows, panel and dropdown, `prefers-reduced-motion`.
@@ -138,7 +138,7 @@ Reference renders: `docs/figma/screen-01-dashboard.png`, `screen-02-side-panel.p
 - 6-week average line at **346**, dashed. Legend: "Units sold" (solid) and "6-week average" (dashed).
 - X labels desktop: `W43 … W47`, and `W48 · this week` in Caption/Medium text/primary. Mobile: `43 … 48`, with 48 in bold.
 - Tooltip (W48 as designed): title "Week 48 · 23–29 Nov" (Caption/Regular, text/disabled), value "412 units sold · +8%" (Small/Medium, text/inverse).
-  The date ranges and % change for the other weeks aren't in Figma: derive the ISO-week date ranges for 2026 and the % vs previous week. TODO(verify) the format.
+  The date ranges and % change for the other weeks aren't in Figma: they're derived from the 2026 ISO weeks and the sales data, in the same format as W48 (DECISIONS D8).
 - The current week's point is larger (10px, filled chart/line, 2.5px white ring). Other points are 6px white fill with a 2px chart/line stroke. The line is a smooth curve with a chart/area fill under it, running from W43 to W48.
 
 ### Best seller
@@ -187,7 +187,7 @@ Layout: page bg `bg/page`, 12px inset, 12px gap.
   3. Chart card (padding 16): header without a legend, plot 158 high, short x labels, average line, area. No tooltip is drawn, but note 05 says **tap** shows it.
   4. Best seller card (full width, padding 16).
   5. Products card: header stacks the title, then a full-width segmented control (3 equal segments). Then the list of product items (91px each), with a top border on the list.
-- Tapping a list item opens the same side panel at **full width**. TODO(verify) whether the 12px inset and radius stay on mobile; Figma has no mobile panel frame.
+- Tapping a list item opens the same side panel at **full width**. Figma has no mobile panel frame, so it fills the screen, without the 12px inset and radius (DECISIONS D5).
 
 ## 6. Microinteractions (required)
 
@@ -197,7 +197,7 @@ Layout: page bg `bg/page`, 12px inset, 12px gap.
 | Buttons            | default / hover / focus / disabled (45% opacity); colour transitions over duration/fast                                 | Button component                      |
 | Icon buttons       | default / hover (bg/hover) / focus (2px border/focus)                                                                   | Icon button component                 |
 | Table row          | default / hover (bg/hover) / selected (bg/selected + accent bar) / focus-visible                                        | Product row component                 |
-| List item (mobile) | default / selected; hover and pressed TODO(verify)                                                                      | Product list item component           |
+| List item (mobile) | default / selected; hover (bg/hover) and pressed (bg/muted) aren't in Figma (DECISIONS D6)                              | Product list item component           |
 | Segmented control  | selected segment (bg/surface + Elevation/Card) moves, duration/base; arrow-key navigation                               | Segment component, Foundations motion |
 | Side panel         | slides in and out, scrim fades, duration/base, ease-in to enter and ease-out to leave                                   | Foundations motion                    |
 | Chart              | line first draw (duration/slow); tooltip fades in (duration/fast) on hover or keyboard focus per week; tap on mobile    | Chart tooltip, Notes 01 #5            |

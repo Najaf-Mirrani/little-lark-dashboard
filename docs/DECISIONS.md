@@ -51,7 +51,7 @@ The brief explicitly wants pressed states on rows, buttons and nav items. Figma 
 
 - (a) Pressed = the next-stronger existing token: Secondary buttons, rows, nav and list items → `bg/muted`. Ghost buttons already use `bg/muted` on hover, and Primary already uses `bg/accent-hover` on hover (see below).
 - (b) A transform such as `scale(0.98)`. That's an invented value.
-- **Recommendation:** (a) for surfaces (`bg/muted` is one step darker than `bg/hover`). Primary and Ghost buttons have no darker token than their hover colour, so pressed keeps the hover colour and drops the transition (the change is instant), so the press still feels distinct. Mark this `TODO(verify)` with the designer.
+- **Recommendation:** (a) for surfaces (`bg/muted` is one step darker than `bg/hover`). Primary and Ghost buttons have no darker token than their hover colour, so pressed keeps the hover colour and drops the transition (the change is instant), so the press still feels distinct. Not in Figma; to confirm with the designer.
 
 ### D7 · Supplier dropdown "opening and closing" (decided 2026-12-17)
 
@@ -79,7 +79,7 @@ Only "Tiny Steps Toys BV · delivers in 5–7 days" is known. The other two supp
 
 Figma has an Error state for the input, but no rule or message.
 
-- **Recommendation:** whole number ≥ 1. If invalid, show the Error state with the message "Enter a quantity of at least 1." (copy is `TODO(verify)`), and don't let Place reorder close the panel. Light polish only; no other rules.
+- **Recommendation:** whole number ≥ 1. If invalid, show the Error state with the message "Enter a quantity of at least 1." (our wording, not in Figma; to confirm with the designer), and don't let Place reorder close the panel. Light polish only; no other rules.
 
 ### D11 · Segment container padding (decided: follow the screens)
 
