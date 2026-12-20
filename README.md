@@ -2,6 +2,13 @@
 
 Front-end assignment: an inventory dashboard for a children's store, built from a Figma design. One page, for desktop (1280px and up) and mobile (below 1280px).
 
+## Live links
+
+- **Live demo:** https://little-lark-dashboard.vercel.app (desktop at 1280px and wider, mobile layout below 1280px; try it at phone width or in Chrome DevTools)
+- **Storybook:** https://little-lark-storybook.vercel.app (every component with its variants, hover, pressed and focus states side by side, and the interaction tests in the Interactions panel)
+
+Both are deployed on Vercel from the `main` branch and update automatically on every push.
+
 ![The dashboard on desktop](docs/media/desktop.png)
 
 See it move: [desktop clip](docs/media/interactions-desktop.mp4) · [mobile clip](docs/media/interactions-mobile.mp4) (about 23 seconds each).
@@ -88,6 +95,8 @@ My priorities are: make it work with real data, make it secure, make it reliable
 | `npm run format` / `format:check` | Format with Prettier, or only check     |
 | `npm run build-storybook`         | Static build of the component library   |
 | `npm run icons`                   | Regenerate `iconPaths.ts` from the SVGs |
+
+The deployed Storybook is at https://little-lark-storybook.vercel.app.
 
 ## Testing
 
