@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import { KpiCard } from './KpiCard'
 
 const meta = {
@@ -41,17 +40,5 @@ export const Danger: Story = {
     value: 3,
     caption: 'Not available to sell',
     tone: 'danger',
-  },
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** Label as a heading, the value with tabular figures, and the caption. */
-export const Content: Story = {
-  play: async ({ canvas }) => {
-    await expect(canvas.getByRole('heading', { name: 'Products' })).toBeInTheDocument()
-    const value = canvas.getByText('128')
-    await expect(getComputedStyle(value).fontVariantNumeric).toContain('tabular-nums')
-    await expect(canvas.getByText('Across 4 categories')).toBeInTheDocument()
   },
 }

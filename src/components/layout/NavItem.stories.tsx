@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import { StateGrid } from '@/stories/StateGrid'
 import { pseudoStateParameters } from '@/stories/states'
 import { NavItem } from './NavItem'
@@ -47,27 +46,4 @@ export const States: Story = {
       ]}
     />
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** The current page is marked aria-current; the count is announced with its meaning. */
-export const ActiveIsCurrentPage: Story = {
-  args: { active: true, count: 7, countLabel: 'low-stock products' },
-  play: async ({ canvas }) => {
-    const link = canvas.getByRole('link', { name: 'Inventory 7 low-stock products' })
-    await expect(link).toHaveAttribute('aria-current', 'page')
-    await expect(link).toHaveAttribute('href', '#')
-  },
-}
-
-/** Other items are plain links, reachable with Tab. */
-export const InactiveIsALink: Story = {
-  args: { icon: 'layout-dashboard', label: 'Overview' },
-  play: async ({ canvas, userEvent }) => {
-    const link = canvas.getByRole('link', { name: 'Overview' })
-    await expect(link).not.toHaveAttribute('aria-current')
-    await userEvent.tab()
-    await expect(link).toHaveFocus()
-  },
 }

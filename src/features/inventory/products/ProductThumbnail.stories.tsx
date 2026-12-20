@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import type { Category } from '@/data/products'
 import { ProductThumbnail } from './ProductThumbnail'
 
@@ -37,16 +36,4 @@ export const Tones: Story = {
       )}
     </div>
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** Shows the first letter, upper-cased, and is decorative. */
-export const InitialAndDecorative: Story = {
-  args: { name: 'sky Hopper biplane' },
-  play: async ({ canvasElement }) => {
-    const thumbnail = canvasElement.querySelector('span')!
-    await expect(thumbnail).toHaveTextContent(/^S$/)
-    await expect(thumbnail).toHaveAttribute('aria-hidden', 'true')
-  },
 }

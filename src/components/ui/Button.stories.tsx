@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect, fn } from 'storybook/test'
+import { fn } from 'storybook/test'
 import { StateGrid } from '@/stories/StateGrid'
 import { pseudoStateParameters } from '@/stories/states'
 import { Button, type ButtonVariant } from './Button'
@@ -41,45 +41,4 @@ export const States: Story = {
       }))}
     />
   ),
-}
-
-// ── Tests (run in the Interactions panel) ───────────────────────────────
-
-/** Click and keyboard (Enter, Space) both fire onClick once each. */
-export const ClickAndKeyboard: Story = {
-  args: { onClick: fn() },
-  play: async ({ canvas, userEvent, args }) => {
-    const button = canvas.getByRole('button', { name: 'Place reorder' })
-    await userEvent.tab()
-    await expect(button).toHaveFocus()
-    await userEvent.keyboard('{Enter}')
-    await userEvent.keyboard(' ')
-    await expect(args.onClick).toHaveBeenCalledTimes(2)
-
-    await userEvent.click(button)
-    await expect(args.onClick).toHaveBeenCalledTimes(3)
-  },
-}
-
-/** A disabled button can't be clicked or focused. */
-export const DisabledDoesNothing: Story = {
-  args: { onClick: fn(), disabled: true },
-  play: async ({ canvas, userEvent, args }) => {
-    const button = canvas.getByRole('button', { name: 'Place reorder' })
-    await expect(button).toBeDisabled()
-    await userEvent.click(button)
-    await userEvent.tab()
-    await expect(button).not.toHaveFocus()
-    await expect(args.onClick).not.toHaveBeenCalled()
-  },
-}
-
-/** Defaults to type="button" so it never submits a form by accident; the icon is decorative. */
-export const TypeAndIcon: Story = {
-  args: { icon: 'truck', children: 'With icon' },
-  play: async ({ canvas }) => {
-    const button = canvas.getByRole('button', { name: 'With icon' })
-    await expect(button).toHaveAttribute('type', 'button')
-    await expect(button.querySelector('svg')).toHaveAttribute('aria-hidden', 'true')
-  },
 }

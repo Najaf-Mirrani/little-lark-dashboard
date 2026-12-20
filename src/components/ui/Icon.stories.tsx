@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import { Icon, type IconName } from './Icon'
 import { iconPaths } from './iconPaths'
 
@@ -49,33 +48,4 @@ export const Sizes: Story = {
       ))}
     </div>
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** Every icon renders a decorative, non-focusable SVG at the requested size. */
-export const RendersEveryIcon: Story = {
-  render: AllIcons.render,
-  play: async ({ canvasElement }) => {
-    const svgs = canvasElement.querySelectorAll('svg')
-    await expect(svgs).toHaveLength(names.length)
-    for (const svg of svgs) {
-      await expect(svg).toHaveAttribute('aria-hidden', 'true')
-      await expect(svg).toHaveAttribute('focusable', 'false')
-      await expect(svg.querySelectorAll('path').length).toBeGreaterThan(0)
-    }
-  },
-}
-
-/** The stroke stays 1.75px at 14px (non-scaling stroke), as in Figma. */
-export const StrokeDoesNotScale: Story = {
-  args: { name: 'truck', size: 14 },
-  play: async ({ canvasElement }) => {
-    const svg = canvasElement.querySelector('svg')!
-    await expect(svg).toHaveAttribute('width', '14')
-    await expect(getComputedStyle(svg).strokeWidth).toBe('1.75px')
-    await expect(getComputedStyle(svg.querySelector('path')!).vectorEffect).toBe(
-      'non-scaling-stroke',
-    )
-  },
 }

@@ -21,10 +21,7 @@ export function ProductRow({ product, selected = false, onSelect }: ProductRowPr
   const status = getStockStatus(product.stock)
 
   return (
-    <tr
-      className={cn(styles.row, selected && styles.selected)}
-      data-selected={selected || undefined}
-    >
+    <tr className={cn(styles.row, selected && styles.selected)}>
       <td>
         <div className={styles.productCell}>
           <ProductThumbnail

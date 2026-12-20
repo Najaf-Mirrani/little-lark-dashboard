@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import { StatTile } from './StatTile'
 
 const meta = {
@@ -29,15 +28,4 @@ export const Pair: Story = {
       </div>
     </div>
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** Label, value and caption are all shown; the caption is optional. */
-export const ShowsLabelValueCaption: Story = {
-  play: async ({ canvas }) => {
-    await expect(canvas.getByText('Sold, last 4 weeks')).toBeInTheDocument()
-    await expect(canvas.getByText('38')).toBeInTheDocument()
-    await expect(canvas.getByText('About 10 a week')).toBeInTheDocument()
-  },
 }

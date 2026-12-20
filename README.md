@@ -5,7 +5,7 @@ Front-end assignment: an inventory dashboard for a children's store, built from 
 ## Live links
 
 - **Live demo:** https://little-lark-dashboard.vercel.app (desktop at 1280px and wider, mobile layout below 1280px; try it at phone width or in Chrome DevTools)
-- **Storybook:** https://little-lark-storybook.vercel.app (every component with its variants, hover, pressed and focus states side by side, and the interaction tests in the Interactions panel)
+- **Storybook:** https://little-lark-storybook.vercel.app (every component with its variants, hover, pressed and focus states side by side)
 
 Both are deployed on Vercel from the `main` branch and update automatically on every push.
 
@@ -29,7 +29,7 @@ The project started from the Figma file, not from code. The tokens, component sp
 
 ## How I used Claude Code
 
-Claude Code generated the boilerplate, component code, tests and documentation, while I owned the sequencing, the final architecture and edge-case decisions, manual QA and the git commits. I had it build one step at a time, and I reviewed the work side by side as it was being developed. I told it not to guess values it couldn't read from Figma, and to report differences before changing anything.
+Claude Code generated the boilerplate, component code and documentation, while I owned the sequencing, the final architecture and edge-case decisions, manual QA and the git commits. I had it build one step at a time, and I reviewed the work side by side as it was being developed. I told it not to guess values it couldn't read from Figma, and to report differences before changing anything.
 
 **What I decided**
 
@@ -100,7 +100,7 @@ The deployed Storybook is at https://little-lark-storybook.vercel.app.
 
 ## Testing
 
-The assignment doesn't ask for automated tests. The Storybook tests check that each component works on its own, including keyboard use and accessibility. Open a story to see its results in the Interactions panel.
+The assignment doesn't ask for automated tests, so there are none. Storybook shows each component on its own, with its states side by side.
 
 ## Stack
 

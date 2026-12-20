@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect, within } from 'storybook/test'
 import { Card } from '@/components/ui/Card'
 import { products } from '@/data/products'
 import { pseudoStateParameters } from '@/stories/states'
@@ -42,49 +41,5 @@ export const RowStates: Story = {
       active: ['tbody tr:nth-child(2)'],
       focusVisible: ['tbody tr:nth-child(3) button'],
     },
-  },
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** Header + one row per product; stock is sorted ascending (needs attention first). */
-export const Structure: Story = {
-  play: async ({ canvas }) => {
-    await expect(canvas.getAllByRole('row')).toHaveLength(4)
-    await expect(canvas.getByRole('columnheader', { name: 'Stock' })).toHaveAttribute(
-      'aria-sort',
-      'ascending',
-    )
-    const rows = canvas.getAllByRole('row').slice(1)
-    await expect(within(rows[0]).getByText('0')).toBeInTheDocument()
-    await expect(within(rows[0]).getByText('Out of stock')).toBeInTheDocument()
-    await expect(within(rows[1]).getByText('Low stock')).toBeInTheDocument()
-    await expect(within(rows[2]).getByText('In stock')).toBeInTheDocument()
-  },
-}
-
-/** Clicking a product selects its row (and only that row). */
-export const ClickSelectsRow: Story = {
-  play: async ({ canvas, userEvent }) => {
-    const button = canvas.getByRole('button', { name: 'Sky Hopper biplane' })
-    await expect(button).toHaveAttribute('aria-haspopup', 'dialog')
-    await userEvent.click(button)
-    await expect(button.closest('tr')).toHaveAttribute('data-selected', 'true')
-    const selectedRows = canvas
-      .getAllByRole('row')
-      .filter((row) => row.hasAttribute('data-selected'))
-    await expect(selectedRows).toHaveLength(1)
-  },
-}
-
-/** Keyboard: Tab reaches each row, Enter selects it. */
-export const KeyboardSelectsRow: Story = {
-  play: async ({ canvas, userEvent }) => {
-    await userEvent.tab()
-    await userEvent.tab()
-    const button = canvas.getByRole('button', { name: 'Rainbow stacking rings' })
-    await expect(button).toHaveFocus()
-    await userEvent.keyboard('{Enter}')
-    await expect(button.closest('tr')).toHaveAttribute('data-selected', 'true')
   },
 }

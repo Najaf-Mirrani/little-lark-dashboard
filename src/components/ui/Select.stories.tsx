@@ -1,6 +1,5 @@
 import { useState, type ComponentProps } from 'react'
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import { StateGrid } from '@/stories/StateGrid'
 import { pseudoStateParameters } from '@/stories/states'
 import { Select, type SelectOption } from './Select'
@@ -57,34 +56,4 @@ export const States: Story = {
       ]}
     />
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** The label names the select; choosing an option changes the value. */
-export const ChooseSupplier: Story = {
-  play: async ({ canvas, userEvent }) => {
-    const select = canvas.getByLabelText('Supplier')
-    await expect(select).toHaveValue('tiny-steps')
-    await expect(canvas.getAllByRole('option')).toHaveLength(3)
-
-    await userEvent.selectOptions(select, 'Nordic Play Supply')
-    await expect(select).toHaveValue('nordic-play')
-  },
-}
-
-/** Keyboard: the select is reachable with Tab. */
-export const KeyboardFocus: Story = {
-  play: async ({ canvas, userEvent }) => {
-    await userEvent.tab()
-    await expect(canvas.getByLabelText('Supplier')).toHaveFocus()
-  },
-}
-
-/** Disabled: the value can't change. */
-export const DisabledCannotChange: Story = {
-  args: { disabled: true },
-  play: async ({ canvas }) => {
-    await expect(canvas.getByLabelText('Supplier')).toBeDisabled()
-  },
 }

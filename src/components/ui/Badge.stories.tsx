@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import { Badge } from './Badge'
 
 const meta = {
@@ -39,15 +38,4 @@ export const Tones: Story = {
       <Badge tone="info">360° view</Badge>
     </div>
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** The meter is decorative: the label alone carries the meaning. */
-export const MeterIsDecorative: Story = {
-  play: async ({ canvasElement }) => {
-    const hidden = canvasElement.querySelectorAll('[aria-hidden="true"]')
-    await expect(hidden.length).toBeGreaterThan(0)
-    await expect(canvasElement).toHaveTextContent('In stock')
-  },
 }

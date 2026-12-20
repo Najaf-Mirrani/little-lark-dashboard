@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import { Card } from './Card'
 
 const meta = {
@@ -20,16 +19,4 @@ export const Default: Story = {
       </p>
     </Card>
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** A card is a section with the card shadow. */
-export const IsASection: Story = {
-  render: Default.render,
-  play: async ({ canvasElement }) => {
-    const card = canvasElement.querySelector('section')!
-    await expect(card).toBeInTheDocument()
-    await expect(getComputedStyle(card).boxShadow).not.toBe('none')
-  },
 }

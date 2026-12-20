@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect, fn } from 'storybook/test'
 import { StateGrid } from '@/stories/StateGrid'
 import { pseudoStateParameters } from '@/stories/states'
 import { IconButton } from './IconButton'
@@ -41,31 +40,4 @@ export const States: Story = {
       ]}
     />
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** The label becomes the accessible name; the button works with the mouse and keyboard. */
-export const AccessibleNameAndClick: Story = {
-  args: { onClick: fn() },
-  play: async ({ canvas, userEvent, args }) => {
-    const button = canvas.getByRole('button', { name: 'Close' })
-    await expect(button).toHaveAttribute('type', 'button')
-    await userEvent.tab()
-    await expect(button).toHaveFocus()
-    await userEvent.keyboard('{Enter}')
-    await userEvent.click(button)
-    await expect(args.onClick).toHaveBeenCalledTimes(2)
-  },
-}
-
-/** Disabled (the zoom-out button at 1×): no click. */
-export const DisabledDoesNothing: Story = {
-  args: { icon: 'zoom-out', label: 'Zoom out', disabled: true, onClick: fn() },
-  play: async ({ canvas, userEvent, args }) => {
-    const button = canvas.getByRole('button', { name: 'Zoom out' })
-    await expect(button).toBeDisabled()
-    await userEvent.click(button)
-    await expect(args.onClick).not.toHaveBeenCalled()
-  },
 }

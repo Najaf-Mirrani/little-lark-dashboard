@@ -26,7 +26,6 @@ export function ProductListItem({ product, selected = false, onSelect }: Product
       <button
         type="button"
         className={cn(styles.item, selected && styles.selected)}
-        data-selected={selected || undefined}
         aria-haspopup="dialog"
         onClick={() => onSelect(product)}
       >

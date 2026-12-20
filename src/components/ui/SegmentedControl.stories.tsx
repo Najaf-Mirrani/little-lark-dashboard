@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect } from 'storybook/test'
 import { SegmentedControl, type SegmentOption } from './SegmentedControl'
 
 type Filter = 'all' | 'low' | 'out'
@@ -62,34 +61,4 @@ export const HoverAndFocus: Story = {
       </div>
     </div>
   ),
-}
-
-// ── Tests ────────────────────────────────────────────────────────────────
-
-/** A named radio group; clicking an option selects it and only it. */
-export const ClickSelects: Story = {
-  play: async ({ canvas, userEvent }) => {
-    const group = canvas.getByRole('radiogroup', { name: 'Filter products' })
-    await expect(group).toBeInTheDocument()
-    await expect(canvas.getByRole('radio', { name: 'All' })).toBeChecked()
-
-    await userEvent.click(canvas.getByText('Low stock'))
-    await expect(canvas.getByRole('radio', { name: 'Low stock' })).toBeChecked()
-    await expect(canvas.getByRole('radio', { name: 'All' })).not.toBeChecked()
-  },
-}
-
-/** Keyboard: Tab enters the group on the selected option, arrow keys move the selection. */
-export const ArrowKeysMoveSelection: Story = {
-  play: async ({ canvas, userEvent }) => {
-    await userEvent.tab()
-    await expect(canvas.getByRole('radio', { name: 'All' })).toHaveFocus()
-
-    await userEvent.keyboard('{ArrowRight}')
-    await expect(canvas.getByRole('radio', { name: 'Low stock' })).toBeChecked()
-    await userEvent.keyboard('{ArrowRight}')
-    await expect(canvas.getByRole('radio', { name: 'Out of stock' })).toBeChecked()
-    await userEvent.keyboard('{ArrowLeft}')
-    await expect(canvas.getByRole('radio', { name: 'Low stock' })).toBeChecked()
-  },
 }

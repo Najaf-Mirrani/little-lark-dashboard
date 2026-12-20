@@ -24,8 +24,6 @@ Vite + React 19 + TypeScript (strict), CSS Modules, npm.
 
 Every component has a co-located `Component.stories.tsx`. "States" stories use `StateGrid` (`src/stories/`) and storybook-addon-pseudo-states to show hover, pressed and focus side by side. Add or update the story when you add or change a component.
 
-Component tests are Storybook `play` functions in the same story files (under a `// ── Tests` divider), written with `storybook/test` (`expect`, `fn`, `userEvent`, `within`; no extra dependencies). They check behaviour and accessibility (roles, names, keyboard, the stock rule), not pixels. Results show in the Interactions panel of each story. Rows and list items expose `data-selected` for tests.
-
 ## Rules
 
 - **Tokens only, no magic numbers.** Colours, spacing, type, radius, shadows and motion come from CSS variables in `src/styles/tokens.css`. Never invent a value: if it can't be read from Figma, write `TODO(verify)`. Component-specific sizes (icon 18px, tile 28px, …) are allowed as commented constants.
@@ -39,7 +37,7 @@ Component tests are Storybook `play` functions in the same story files (under a 
 
 ## Out of scope (don't build)
 
-Backend, API or DB · auth · search, sorting, notifications · Overview, Orders and Settings pages · real ordering (Place reorder just closes the panel) · dark theme · test suites beyond the Storybook interaction tests · old browsers. The mobile menu button is visual only.
+Backend, API or DB · auth · search, sorting, notifications · Overview, Orders and Settings pages · real ordering (Place reorder just closes the panel) · dark theme · automated tests (the brief doesn't ask for them) · old browsers. The mobile menu button is visual only.
 
 ## File conventions
 
